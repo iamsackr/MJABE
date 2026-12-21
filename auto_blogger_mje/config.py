@@ -46,10 +46,13 @@ NICHE_KEYWORDS = [
 ]
 
 DIRECT_TECH_RSS_FEEDS = [
-    "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
-    "https://indianexpress.com/section/india/feed/",
-    "https://indianexpress.com/section/technology/feed/",
     "https://www.livemint.com/rss/money",
+    "https://www.livemint.com/rss/technology",
+    "https://www.livemint.com/rss/auto",
+    "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+    "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+    "https://www.hindustantimes.com/feeds/rss/tech/rssfeed.xml",
+    "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
     "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
     "https://www.soompi.com/feed",
 ]
