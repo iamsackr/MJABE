@@ -1,0 +1,137 @@
+name: Manthan Jankari English Auto-Publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run without publishing to Blogger (preview only)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-publish
+  cancel-in-progress: false
+
+jobs:
+  publish-article:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+
+      - name: Install auto_blogger_mje dependencies
+        run: pip install -r auto_blogger_mje/requirements.txt
+
+      - name: Install Playwright Chromium for X browser posting
+        if: env.X_COOKIES_JSON != '' || env.X_AUTH_TOKEN != ''
+        continue-on-error: true
+        env:
+          X_COOKIES_JSON: ${{ secrets.X_COOKIES_JSON }}
+          X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+        run: |
+          pip install playwright
+          python -m playwright install chromium --with-deps
+
+      - name: Run auto-blogger pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          BLOGGER_BLOG_ID: ${{ secrets.BLOGGER_BLOG_ID }}
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+          INDEXNOW_KEY_LOCATION: ${{ secrets.INDEXNOW_KEY_LOCATION }}
+          FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_TO: ${{ secrets.WHATSAPP_TO }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_REFRESH_TOKEN: ${{ secrets.REDDIT_REFRESH_TOKEN }}
+          X_COOKIES_JSON: ${{ secrets.X_COOKIES_JSON }}
+          X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+          X_CT0: ${{ secrets.X_CT0 }}
+          X_DAILY_LIMIT: ${{ secrets.X_DAILY_LIMIT }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python -u -m auto_blogger_mje.run --dry-run
+          else
+            ok=0
+            for attempt in 1 2; do
+              echo "[workflow] Attempt $attempt/2..."
+              python -u -m auto_blogger_mje.run
+              code=$?
+              if [ "$code" -eq 0 ]; then
+                ok=1
+                break
+              fi
+              if [ "$code" -eq 3 ]; then
+                echo "::warning title=No post published::Nothing published this run (quality gate / quota). Not retrying, to save API quota."
+                exit 3
+              fi
+              echo "[workflow] Attempt $attempt crashed (exit $code); retrying in 20s..."
+              sleep 20
+            done
+            if [ "$ok" -ne 1 ]; then
+              exit 1
+            fi
+          fi
+
+      - name: Commit generated image, checkpoint, and publish history
+        if: ${{ !cancelled() && github.event.inputs.dry_run != 'true' && steps.checkout.outcome == 'success' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p auto_blogger_mje/images
+          git add -A auto_blogger_mje/images
+          if [ -f auto_blogger_mje/published_history.json ]; then
+            git add auto_blogger_mje/published_history.json
+          fi
+          if [ -f auto_blogger_mje/pending_checkpoint.json ]; then
+            git add auto_blogger_mje/pending_checkpoint.json
+          else
+            git rm -f --ignore-unmatch auto_blogger_mje/pending_checkpoint.json
+          fi
+          if [ -f auto_blogger_mje/pending_quality.json ]; then
+            git add auto_blogger_mje/pending_quality.json
+          else
+            git rm -f --ignore-unmatch auto_blogger_mje/pending_quality.json
+          fi
+          committed=0
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: publish trending article & Full HD image"
+            committed=1
+          fi
+          if [ "$committed" -eq 1 ]; then
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push origin main; then
+                exit 0
+              fi
+              echo "[workflow] Push attempt $attempt failed; retrying in 15s..."
+              sleep 15
+            done
+            exit 1
+          fi

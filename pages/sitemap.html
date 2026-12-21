@@ -1,0 +1,64 @@
+<style>
+  .mj-page { max-width: 860px; margin: 0 auto; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: #0f172a; line-height: 1.8; }
+  .mj-page-hero { background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%); border: 1px solid #bfdbfe; border-radius: 16px; padding: 28px 24px; margin-bottom: 28px; }
+  .mj-page-hero h1 { margin: 0 0 8px 0; font-size: 1.75rem; font-weight: 800; color: #1e3a8a; }
+  .mj-page-hero p { margin: 0; color: #334155; font-size: 1rem; }
+  .mj-page h2 { font-size: 1.3rem; font-weight: 700; color: #1e3a8a; margin: 26px 0 10px 0; border-left: 4px solid #2563eb; padding-left: 12px; }
+  .mj-page ul { padding-left: 20px; margin: 10px 0 18px 0; columns: 2; column-gap: 24px; }
+  .mj-page li { margin-bottom: 8px; break-inside: avoid; }
+  @media (max-width: 600px) { .mj-page ul { columns: 1; } }
+</style>
+<div class="mj-page">
+  <div class="mj-page-hero">
+    <h1>Sitemap — Manthan Jankari English</h1>
+    <p>All news categories, editorial policy pages, and latest published articles in one place.</p>
+  </div>
+
+  <h2>News Categories</h2>
+  <ul>
+    <li><a href="https://en.manthanjankari.com/search?max-results=24">All Latest News</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/India?max-results=12">India</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Finance?max-results=12">Finance &amp; Tax</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Tech?max-results=12">Tech &amp; AI</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Auto?max-results=12">Auto &amp; EV</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Cricket?max-results=12">Cricket &amp; IPL</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Careers?max-results=12">Careers &amp; Exams</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Entertainment?max-results=12">Entertainment &amp; OTT</a></li>
+    <li><a href="https://en.manthanjankari.com/search/label/Lifestyle?max-results=12">Lifestyle &amp; Health</a></li>
+  </ul>
+
+  <h2>Editorial &amp; Legal Pages</h2>
+  <ul>
+    <li><a href="https://en.manthanjankari.com/p/about-us.html">About Us</a></li>
+    <li><a href="https://en.manthanjankari.com/p/about-author.html">Authors &amp; Team</a></li>
+    <li><a href="https://en.manthanjankari.com/p/sachin-kumar.html">Sachin Kumar</a></li>
+    <li><a href="https://en.manthanjankari.com/p/contact-us.html">Contact Us</a></li>
+    <li><a href="https://en.manthanjankari.com/p/advertise.html">Advertise</a></li>
+    <li><a href="https://en.manthanjankari.com/p/ownership-and-funding.html">Ownership &amp; Funding</a></li>
+    <li><a href="https://en.manthanjankari.com/p/fact-checking-policy.html">Fact-Checking Policy</a></li>
+    <li><a href="https://en.manthanjankari.com/p/correction-policy.html">Correction Policy</a></li>
+    <li><a href="https://en.manthanjankari.com/p/dnpa-code-of-ethics.html">DNPA Code of Ethics</a></li>
+    <li><a href="https://en.manthanjankari.com/p/complaint-redressal.html">Complaint Redressal</a></li>
+    <li><a href="https://en.manthanjankari.com/p/privacy-policy.html">Privacy Policy</a></li>
+    <li><a href="https://en.manthanjankari.com/p/cookie-policy.html">Cookie Policy</a></li>
+    <li><a href="https://en.manthanjankari.com/p/disclaimer.html">Disclaimer</a></li>
+    <li><a href="https://en.manthanjankari.com/p/terms-of-service.html">Terms of Use</a></li>
+  </ul>
+
+  <h2>Latest Published Articles</h2>
+  <ul id="mj-sitemap-posts"><li>Loading articles...</li></ul>
+</div>
+<script>
+fetch('/feeds/posts/default?alt=json&max-results=100')
+  .then(function(r) { return r.json(); })
+  .then(function(d) {
+    var el = document.getElementById('mj-sitemap-posts');
+    var entries = (d.feed && d.feed.entry) ? d.feed.entry : [];
+    if (!entries.length) { el.innerHTML = '<li>No articles published yet.</li>'; return; }
+    el.innerHTML = entries.map(function(e) {
+      var l = (e.link || []).find(function(x) { return x.rel === 'alternate'; });
+      var t = (e.title && e.title.$t) ? e.title.$t.replace(/</g, '&lt;') : '';
+      return (l && l.href && t) ? '<li><a href="' + l.href + '">' + t + '</a></li>' : '';
+    }).filter(Boolean).join('');
+  }).catch(function() {});
+</script>
