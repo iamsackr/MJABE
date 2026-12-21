@@ -1,1 +1,22 @@
-{"posts": []}
+{
+  "posts": [
+    {
+      "published_at": "2026-12-21T22:39:51.391687+00:00",
+      "title": "Gurugram Consumer Commission Orders M3M Developer to Pay 9% Refund Interest",
+      "category": "Finance",
+      "source_title": "Gurugram consumer commission orders developer to pay 9% interest for delay in commercial unit's refund",
+      "source_url": "https://www.hindustantimes.com/india-news/gurugram-consumer-commission-orders-developer-to-pay-9-per-cent-interest-for-delay-in-commercial-units-refund-101797869980459.html",
+      "fingerprint": "d0569db37f78e46e",
+      "url": "https://en.manthanjankari.com/2026/12/gurugram-consumer-commission-m3m.html",
+      "image": "auto_blogger_mje/images/20261221-2239-gurugram-consumer-commission-m3m-broadway-refund.jpg",
+      "format": "straight news brief",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
+    }
+  ]
+}

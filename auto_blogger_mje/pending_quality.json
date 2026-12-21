@@ -34,7 +34,7 @@
       "search_description": "Punjab National Bank has revised rates on its 444-day FD, offering up to 7.45% for super seniors and 6.85% for general savers on deposits under \u20b93 crore.",
       "image_prompt": "A modern Indian bank branch counter with the official Punjab National Bank logo clearly visible on an illuminated wall sign behind the teller. In the foreground, an elderly Indian senior citizen reviews a printed deposit certificate across a clean wooden desk. Warm interior branch lighting, shallow depth of field, sharp photographic detail, realistic architectural textures, and no readable body text.",
       "image_alt": "Senior citizen reviewing bank fixed deposit papers at a Punjab National Bank branch counter",
-      "html_body": "<p>Punjab National Bank (PNB) has updated the interest rates on its special 444-day fixed deposit, providing a targeted investment vehicle for savers who want to earn higher returns without committing to long-term lock-in periods. This specific tenure is designed to offer a competitive yield compared to the bank's standard deposit categories, with the revised interest structure becoming effective on December 18, 2026.</p>\n<div class=\"skt-quick-takeaway\">\n    <strong>Quick Takeaway:</strong> Punjab National Bank\u2019s 444-day fixed deposit offers up to 7.45% interest for super senior citizens, providing a higher yield than standard tenures between 445 and 679 days. The rates, effective since December 18, 2026, apply to domestic deposits under \u20b93 crore.\n</div>\n<h2>Interest Rate Structure for 444-Day Deposits</h2>\n\n<p>The 444-day special fixed deposit features tiered interest rates based on the depositor's age. For general customers, the bank offers an annual interest rate of 6.85%. Senior citizens, defined by the bank as individuals aged 60 years and above but below 80 years, are eligible for a rate of 7.35%. Super senior citizens, categorized as those aged 80 years and older, receive the highest return at 7.45% per annum.</p>\n\n<p>These rates apply specifically to domestic and non-resident ordinary (NRO) deposits that are below \u20b93 crore. It is important to note that the additional interest benefits provided to senior and super senior citizens are strictly applicable to domestic deposits and do not extend to NRO accounts.</p>\n\n<h2>Comparison with Standard Tenure Rates</h2>\n\n<p>The 444-day tenure serves as a distinct offering within PNB's broader fixed deposit portfolio. When compared to the bank's regular deposit category for periods ranging from 445 days to 679 days, the 444-day option provides a higher return. In that regular category, general depositors earn 6.30%, while senior citizens and super senior citizens receive 6.80% and 6.90%, respectively. By opting for the 444-day special tenure, investors can secure a higher interest rate than what is currently available for the slightly longer standard durations.</p>\n\n<h2>Withdrawal Rules and Penalty Clauses</h2>\n\n<p>Investors considering this fixed deposit should account for the bank's policies regarding premature withdrawals. PNB permits both partial withdrawals and the complete cancellation of domestic term deposits before the maturity date. However, these actions trigger a financial penalty.</p>\n\n<p>The bank applies a 1% penalty on the interest rate for premature withdrawals. The actual interest payable to the depositor is calculated by taking the lower of two figures: the original contractual rate or the rate applicable for the period the deposit was actually held by the bank, with a one percentage point reduction applied to the chosen rate.</p>\n\n<p>There is a specific provision for penalty waivers. If a depositor chooses to close their existing fixed deposit early for the purpose of reinvesting the funds into another term deposit scheme offered by PNB, the penalty is waived. This exemption is contingent upon the new, reinvested deposit remaining with the bank for a duration that exceeds the unexpired period of the original deposit.</p>\n\n<h2>Investment Considerations</h2>\n\n<p>While the 444-day fixed deposit provides a fixed interest rate for a defined period, the primary benefit of the higher return is tied to the commitment of keeping the capital invested for the full tenure. Because banks retain the authority to revise their interest rate charts periodically, potential investors are encouraged to verify the specific rates applicable on the date they intend to open their account. PNB maintains an official interest rate chart that details these figures, and reviewing these terms is a necessary step before finalizing any investment decision.</p>\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
+      "html_body": "<p>Punjab National Bank offers up to 7.45% annual return on its special 444-day term deposit for accounts under \u20b93 crore, yielding higher returns than its longer standard tenures ranging from 445 to 679 days under rate updates effective December 18, 2026.</p\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
       "style_problems_left": [],
       "has_source": true,
       "source_url": "https://www.livemint.com/money/personal-finance/pnbs-444-day-fd-who-is-eligible-what-are-withdrawal-rules-check-interest-offered-as-new-rates-take-effect-11797869910009.html",
@@ -54,11 +54,11 @@
       "editorial_review_required": true
     },
     "reasons": [
-      "repetition: key phrases repeated across sections: fixed deposit, interest rate, senior citizens, super senior"
+      "article too short"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "saved_at": "2026-12-21T19:50:07.741641+00:00",
-    "next_retry_at": "2026-12-21T22:11:51.720132+00:00"
+    "next_retry_at": "2026-12-22T00:32:21.342610+00:00"
   },
   {
     "plan": {
@@ -121,5 +121,66 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-21T20:06:01.793800+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 4,
+      "topic": "Delhi DTC Bus Crash Tragedy: Preliminary Investigation Reveals Speeding as Primary Cause",
+      "category": "India",
+      "platform": "general",
+      "discover_angle": "High-impact national news regarding public safety and transport accountability. Indian readers frequently engage with major accident reports that involve public infrastructure and the subsequent legal actions taken against drivers.",
+      "primary_keyword": "Delhi DTC bus crash",
+      "secondary_keywords": [
+        "DTC bus accident Delhi",
+        "Delhi bus driver arrested",
+        "road safety news India",
+        "Delhi traffic accident update"
+      ],
+      "labels": [
+        "India",
+        "Public Safety",
+        "Delhi News"
+      ],
+      "key_facts": [
+        "The accident resulted in the tragic death of 8 individuals.",
+        "Preliminary investigations point to excessive speeding as the cause of the crash.",
+        "The bus driver, identified as Sanjay, has been arrested by authorities."
+      ],
+      "source_title": "Speeding likely caused Delhi DTC bus crash that killed 8, preliminary probe shows",
+      "source_url": "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
+      "fingerprint": "174c9414812b5a05",
+      "category_fallback": true,
+      "max_source_age_hours": 24.0
+    },
+    "article": {
+      "title": "Preliminary Probe Links Fatal Delhi DTC Bus Crash to Excessive Speeding",
+      "slug": "delhi-dtc-bus-crash-investigation",
+      "search_description": "A preliminary investigation into the fatal Delhi DTC bus crash in Sangam Vihar indicates that excessive speeding by the driver caused the collision.",
+      "image_prompt": "A professional, high-angle documentary-style photograph of a cordoned-off accident site on an urban Indian road near a traffic light intersection. In the background, a blurred, damaged public transport bus is visible behind police tape. The foreground shows debris on the asphalt, with soft, natural daylight casting long shadows. The scene conveys a sense of gravity and urgency, focusing on the infrastructure and public safety context without showing the victims or identifiable faces.",
+      "image_alt": "Emergency response scene at the site of a Delhi DTC bus accident.",
+      "html_body": "<p>A preliminary investigation into the Delhi Transport Corporation (DTC) bus crash in Sangam Vihar has identified excessive speed as the primary factor behind the collision. The incident, which took place near the Hamdard Red Light, resulted in the deaths of eight individuals and left more than 30 others with injuries. Authorities have confirmed that the bus, which was operating on route number 440, struck multiple vehicles along the MB Road before finally coming to a halt.</p>\n<h2>Arrest of the bus driver and legal proceedings</h2>\n<p>Following the accident, the Delhi Police arrested the bus driver, who has been identified as Sanjay. A First Information Report (FIR) has been registered against him under Section 281 of the Bharatiya Nyaya Sanhita. This legal provision, which addresses cases of rash driving, carries a potential penalty of up to six months of imprisonment, a fine of up to \u20b91,000, or both, upon conviction.</p>\n<h2>CCTV evidence and eyewitness accounts</h2>\n<p>Surveillance footage from the area captured the sequence of events as the feeder bus plowed into stationary traffic at an intersection. The video shows the vehicle colliding with an e-rickshaw, a two-wheeler, and an autorickshaw. According to Rahul Aggarwal, a 33-year-old who was traveling on a scooter behind the bus on his way to the Delhi High Court, the driver appeared to be moving at a high rate of speed and failed to observe traffic signals. Aggarwal reported that the bus struck an e-rickshaw, causing it to be thrown into the air, before continuing to hit other vehicles in its path and eventually crashing into a wall.</p>\n<h2>Impact on the victims and their families</h2>\n<p>The eight people who lost their lives in the crash have been identified as Rahul Gupta (35), Sana Praveen (38), Monika Tiwari (30), Benazzer Khan (23), Rozi Khan (25), Ashish (30), Jai Prakash (19), and Muskan Saifi (25). Among the deceased was Jai Prakash, a 19-year-old student in Class 12 who was a passenger in one of the e-rickshaws. Monika Tiwari was traveling with her family to attend a birthday celebration when the collision occurred; her husband and two children, aged 8 and 5, were among those injured.</p>\n<p>The injured victims were transported to the Hakeem Abdul Hameed Centenary Hospital and the AIIMS Trauma Centre for medical attention. Among those hospitalized is 23-year-old Sama, who was pregnant at the time of the accident. Her brother, Rashid, informed the Hindustan Times that Sama remains in critical condition. Due to the severity of her internal injuries, medical staff had to deliver her child, who is currently receiving care in the Neonatal Intensive Care Unit (NICU) while on a ventilator.</p>\n<p><strong>Source:</strong> <a href=\"https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html\" rel=\"nofollow noopener\" target=\"_blank\">Hindustan Times</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
+      "source_title": "Speeding likely caused Delhi DTC bus crash that killed 8, preliminary probe shows",
+      "official_source_url": "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
+      "official_source_label": "Hindustan Times",
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
+          "label": "Hindustan Times"
+        }
+      ],
+      "reference_text": "Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that influence public policy, governance, business, society and international affairs. The HT News Desk covers politics, elections, government policies, the economy, business and markets, science and technology, the environment, law and order, infrastructure, education, climate issues and geopolitics, while closely tracking developments across states, institutions and global capitals. The team also leads coverage of major breaking news events, policy announcements, court proceedings, natural disasters, public emergencies and significant international developments. Reports published by the newsdesk are based on information gathered from reporters on the ground, official statements, government agencies, court records, regulatory filings, recognised institutions and other authoritative sources. Stories undergo editorial scrutiny and verification processes to ensure accuracy, fairness and relevance, and are updated as events evolve and additional information becomes available. Whether covering a key political decision in New Delhi, an economic policy shift affecting millions, a landmark court ruling or a major global event, the HT News Desk aims to provide readers with reliable, fact-based journalism that delivers not only the latest developments but also the context and analysis needed to understand their wider implications.\nSpeeding likely caused Delhi DTC bus crash that killed 8, preliminary probe shows\nThe development came hours after the bus driver, identified as Sanjay, was arrested in connection with the accident that left eight people dead.\nThe Delhi Transport Corporation (DTC) bus crash in Sangam Vihar that led to the loss of eight lives was likely caused due to speeding by the driver, JCP (South) Vijay Kumar, citing preliminary inquiry.\nThe development came hours after the bus driver, identified as Sanjay, was arrested in connection with the accident. An FIR was filed under Section 281 of the BNS, which pertains to rash driving and carries a punishment of up to 6 months in jail, a fine of up to \u20b91,000, or both.\nThe bus bearing route no. 440 rammed several vehicles on the MB Road in south Delhi, leaving eight people dead and over 30 injured. The accident took place near Hamdard Red Light.\nThose who died were identified as Rahul Gupta (35), Sana Praveen (38), Monika Tiwari (30), Benazzer Khan (23), Rozi Khan (25), Ashish (30), Jai Prakash (19) and Muskan Saifi (25).\nBus crash caught on CCTV\nA CCTV video captured the moment the feeder \u2018Devi\u2019 bus rammed vehicles in Sangam Vihar, crushing one e-rickshaw, one two-wheeler and an autorickshaw, among others.\nThe bus could be seen ploughing into stationary vehicles, including auto-rickshaws, at an intersection before crashing ahead. Following the impact, bystanders were seen rushing toward the site to help the victims.\nOver 30 people were injured in the accident. While some were taken to the Hakeem Abdul Hameed Centenary Hospital, others were referred to the AIIMS Trauma Centre.\nSama, a 23-year-old pregnant woman is among those injured and her condition is said to be critical. \u201cSama has sustained internal injury and her child had to be taken out. Currently, the child in NICU on ventilator and Sama is also in a critical condition,\u201d he brother Rashid told HT.\nJai Prakash, a 19-year-old Class 12 student was among those who died. He was aboard the e-rickshaw that was hit by the DTC bus. Monika Tiwari, a 30-year-old woman headed to a birthday party with her family also died. Her kids, aged 8 and 5, and her husband were injured in the accident.\nEyewitness says bus was speeding\nEarlier, an eyewitness who identified himself as 33-year-old Rahul Aggarwal, said that the bus was speeding. \"The driver was driving extremely fast and didn't stop at any traffic signal. It suddenly hit an e-rickshaw which flung in the air and then all the vehicles that came in its way. It stopped only after hitting a wall,\" he said.\nAggarwal said he was headed to the Delhi High Court and was behind the bus on his scooter when the accident took place.",
+      "format_used": "straight news brief",
+      "source_word_count": 683,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-21T22:39:28.000475+00:00"
   }
 ]
