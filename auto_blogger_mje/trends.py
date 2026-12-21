@@ -391,7 +391,7 @@ _CATEGORY_KEYWORDS = {
     "Auto": ["suv", "car", "bike", "scooter", "ev", "electric", "tata", "mahindra", "maruti", "hyundai", "ola", "ather", "fastag", "challan", "mileage"],
     "Cricket": ["cricket", "ipl", "wpl", "bcci", "virat", "kohli", "rohit", "dhoni", "bumrah", "gill", "match", "playing xi"],
     "Careers": ["tcs", "infosys", "wipro", "hiring", "layoff", "upsc", "ssc", "neet", "jee", "gate", "cat", "job", "vacancy", "exam", "result", "admit card"],
-    "Entertainment": ["ott", "netflix", "prime video", "jiohotstar", "box office", "bollywood", "movie", "series", "bigg boss", "actor", "actress"],
+    "Entertainment": ["ott", "netflix", "prime video", "jiohotstar", "box office", "bollywood", "movie", "series", "bigg boss", "actor", "actress", "kpop", "k-pop", "kdrama", "k-drama", "bts", "blackpink", "stray kids", "seventeen", "korean"],
     "Lifestyle": ["health", "fitness", "diet", "yoga", "sleep", "travel", "lifestyle", "fashion", "wellness"],
 }
 

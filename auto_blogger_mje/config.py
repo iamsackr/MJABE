@@ -41,7 +41,7 @@ NICHE_KEYWORDS = [
     "ola", "ather", "fastag", "challan", "mileage",
     "cricket", "ipl", "wpl", "bcci", "virat", "kohli", "rohit", "dhoni", "bumrah", "gill",
     "tcs", "infosys", "wipro", "hiring", "layoff", "upsc", "ssc", "neet", "jee", "gate", "cat", "job",
-    "ott", "netflix", "prime video", "jiohotstar", "box office", "bollywood", "movie", "series",
+    "ott", "netflix", "prime video", "jiohotstar", "box office", "bollywood", "movie", "series", "kpop", "k-pop", "kdrama", "k-drama", "bts", "blackpink", "stray kids", "seventeen", "newjeans", "korean drama",
     "visa", "passport", "vande bharat", "expressway", "weather", "imd", "aqi", "health", "fitness",
 ]
 
@@ -51,6 +51,7 @@ DIRECT_TECH_RSS_FEEDS = [
     "https://indianexpress.com/section/technology/feed/",
     "https://www.livemint.com/rss/money",
     "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
+    "https://www.soompi.com/feed",
 ]
 
 GOOGLE_NEWS_RSS_FEEDS = [
@@ -61,6 +62,7 @@ GOOGLE_NEWS_RSS_FEEDS = [
     "https://news.google.com/rss/search?q=Team+India+playing+XI+OR+IPL+2026+OR+Virat+Kohli+OR+Rohit+Sharma&hl=en-IN&gl=IN&ceid=IN:en",
     "https://news.google.com/rss/search?q=IT+hiring+India+OR+TCS+Infosys+OR+UPSC+SSC+NEET+exam+result&hl=en-IN&gl=IN&ceid=IN:en",
     "https://news.google.com/rss/search?q=Netflix+Prime+Video+JioHotstar+OTT+release+India+OR+box+office+collection&hl=en-IN&gl=IN&ceid=IN:en",
+    "https://news.google.com/rss/search?q=K-pop+BTS+OR+BLACKPINK+OR+K-drama+Netflix+India+release&hl=en-IN&gl=IN&ceid=IN:en",
     "https://news.google.com/rss/search?q=health+fitness+sleep+diet+trends+India+OR+travel+lifestyle+India&hl=en-IN&gl=IN&ceid=IN:en",
 ]
 
