@@ -529,7 +529,7 @@ def main() -> None:
     # published mix stays at 30/25/20/15/10 even when a fallback category
     # had to be used in an earlier run.
     category_mix = {
-        "India": 14,
+        "India": 6,
         "Finance": 18,
         "Tech": 16,
         "Auto": 12,

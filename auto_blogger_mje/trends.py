@@ -46,6 +46,12 @@ _NICHE_PATTERN = re.compile(
 )
 
 
+
+_POLITICAL_PENALTY = re.compile(
+    r"\b(?:bjp|congress|aap|tmc|sp|bsp|election|poll|mla|mp|rally|opposition|lok sabha|rajya sabha|vidhan sabha|vote|campaign|चुनाव|भाजपा|कांग्रेस|संसद|रैली|विपक्ष|विधायक|सांसद)\b",
+    re.IGNORECASE,
+)
+
 def _matches_niche(text: str) -> bool:
     return bool(_NICHE_PATTERN.search(text or ""))
 
@@ -364,7 +370,7 @@ def collect_candidates(
                     source=c.source,
                     summary=c.summary,
                     published=c.published,
-                    score=c.score + recency_bonus,
+                    score=c.score + recency_bonus - (8 if _POLITICAL_PENALTY.search(f'{c.title} {c.summary}') else 0),
                 )
             )
         return out
