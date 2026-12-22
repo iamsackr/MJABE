@@ -511,8 +511,22 @@ def _find_tweet_via_gemini_search(topic_query: str, handle: str | None = None) -
     return None
 
 
+def _tweet_matches_topic(embed_html: str, topic_query: str) -> bool:
+    """Verify via oEmbed HTML text that the tweet is directly related to the post topic."""
+    plain = re.sub(r"<[^>]+>", " ", embed_html or "").lower()
+    tokens = list(dict.fromkeys(
+        w for w in re.findall(r"[a-z0-9]+", (topic_query or "").lower())
+        if len(w) >= 4 and w not in _YT_STOPWORDS
+    ))
+    if not tokens:
+        return False
+    matches = sum(1 for t in tokens if t in plain)
+    required = 1 if len(tokens) == 1 else 2
+    return matches >= required
+
+
 def find_official_tweet(topic_query: str, source_url: str = "") -> str | None:
-    """Prefer tweet from the source article; else search via Gemini Google Search + oEmbed."""
+    """Embed an X/Twitter post ONLY when it is cited in the source article or is an exact official-handle match."""
     src_tweet, _ = _extract_from_source_page(source_url)
     if src_tweet:
         emb = _oembed_tweet(src_tweet)
@@ -520,47 +534,17 @@ def find_official_tweet(topic_query: str, source_url: str = "") -> str | None:
             print(f"[social_embeds] Embedded Tweet from source article: {src_tweet}")
             return emb
 
+    # Only search X when an official brand/org handle is explicitly relevant to the topic
     brand = _detect_official_brand(topic_query)
-    handle = brand[0] if brand else None
-    gs_tweet = _find_tweet_via_gemini_search(topic_query, handle=handle)
-    if gs_tweet:
-        emb = _oembed_tweet(gs_tweet)
-        if emb:
-            print(f"[social_embeds] Embedded Tweet via Gemini Google Search: {gs_tweet}")
-            return emb
-
-    short_kw = " ".join((topic_query or "").split()[:5])
-    queries = []
     if brand:
         handle, _ = brand
-        queries.append((handle, f"site:x.com/{handle}/status {short_kw}"))
-    queries.append((None, f"site:x.com/*/status {short_kw}"))
+        gs_tweet = _find_tweet_via_gemini_search(topic_query, handle=handle)
+        if gs_tweet:
+            emb = _oembed_tweet(gs_tweet)
+            if emb and _tweet_matches_topic(emb, topic_query):
+                print(f"[social_embeds] Embedded verified official Tweet: {gs_tweet}")
+                return emb
 
-    for handle, q_raw in queries:
-        try:
-            q = urllib.parse.quote(q_raw)
-            r = requests.get(f"https://html.duckduckgo.com/html/?q={q}", headers=_HEADERS, timeout=12)
-            if r.status_code != 200:
-                continue
-            pattern = (
-                rf"https?://(?:x|twitter)\.com/{re.escape(handle)}/status/(\d+)"
-                if handle
-                else r"https?://(?:x|twitter)\.com/([A-Za-z0-9_]+)/status/(\d+)"
-            )
-            m = re.search(pattern, urllib.parse.unquote(r.text), re.IGNORECASE)
-            if m:
-                if handle:
-                    url = f"https://twitter.com/{handle}/status/{m.group(1)}"
-                else:
-                    if m.group(1).lower() in ("intent", "share", "home", "search", "i"):
-                        continue
-                    url = f"https://twitter.com/{m.group(1)}/status/{m.group(2)}"
-                emb = _oembed_tweet(url)
-                if emb:
-                    print(f"[social_embeds] Embedded Tweet via search: {url}")
-                    return emb
-        except Exception:
-            pass
     return None
 
 
@@ -646,49 +630,28 @@ def _find_youtube_via_gemini_search(topic_query: str) -> str | None:
     return None
 
 
+_VIDEO_REQUIRED_RE = re.compile(
+    r"(?i)\b(?:trailer|teaser|official\s+video|highlights|speech|address|keynote|interview|launch\s+event|unveil|podcast)\b"
+    r"|ट्रेलर|टीज़र|भाषण|इंटरव्यू|हाइलाइट्स|वीडियो\s+वायरल",
+)
+
+
 def find_official_youtube_id(topic_query: str, source_url: str = "") -> str | None:
-    """Prefer relevant YouTube video from source article; else search and verify title relevance."""
+    """Embed a YouTube video ONLY when cited in the source article or when a video is central to the topic."""
     _, src_yt = _extract_from_source_page(source_url)
     if src_yt and _youtube_video_matches_topic(src_yt, topic_query):
         print(f"[social_embeds] Using relevant YouTube video from source article: {src_yt}")
         return src_yt
 
+    # Do not forcefully search YouTube for ordinary news/explainer posts
+    if not _VIDEO_REQUIRED_RE.search(topic_query or ""):
+        return None
+
     gs_vid = _find_youtube_via_gemini_search(topic_query)
-    if gs_vid:
-        print(f"[social_embeds] Found relevant YouTube video via Gemini Google Search: {gs_vid}")
+    if gs_vid and _youtube_video_matches_topic(gs_vid, topic_query):
+        print(f"[social_embeds] Found exact topic YouTube video via Gemini Search: {gs_vid}")
         return gs_vid
 
-    brand = _detect_official_brand(topic_query)
-    search_term = f"{brand[1]} {topic_query}" if brand else topic_query
-    q = urllib.parse.quote(search_term)
-    try:
-        resp = requests.get(
-            f"https://www.youtube.com/results?search_query={q}",
-            headers=_HEADERS,
-            cookies={"CONSENT": "YES+cb"},
-            timeout=15,
-        )
-        if resp.status_code == 200:
-            ids = list(dict.fromkeys(re.findall(r'"videoId":"([A-Za-z0-9_-]{11})"', resp.text)))
-            for vid in ids[:5]:
-                if _youtube_video_matches_topic(vid, topic_query):
-                    print(f"[social_embeds] Found relevant YouTube video via search: {vid}")
-                    return vid
-    except Exception:
-        pass
-
-    # Fallback: DuckDuckGo site:youtube.com/watch (useful when datacenter IPs hit YouTube walls)
-    try:
-        ddg_q = urllib.parse.quote(f"site:youtube.com/watch {search_term}")
-        r = requests.get(f"https://html.duckduckgo.com/html/?q={ddg_q}", headers=_HEADERS, timeout=12)
-        if r.status_code == 200:
-            ids = list(dict.fromkeys(re.findall(r"youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", urllib.parse.unquote(r.text))))
-            for vid in ids[:5]:
-                if _youtube_video_matches_topic(vid, topic_query):
-                    print(f"[social_embeds] Found relevant YouTube video via DDG fallback: {vid}")
-                    return vid
-    except Exception:
-        pass
     return None
 
 
