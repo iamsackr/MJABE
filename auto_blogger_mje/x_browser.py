@@ -144,8 +144,32 @@ def post_x_via_browser(tweet_text: str, image_path: str = "", image_url: str = "
                 except Exception:
                     pass
 
-            textbox = page.locator('div[data-testid="tweetTextarea_0"]').first
-            textbox.wait_for(state="visible", timeout=20000)
+            if "/account/access" in page.url or "challenge" in page.url:
+                print(f"[x_browser] X account challenge/verification page ({page.url}); refresh X cookies in GitHub Secrets.")
+                browser.close()
+                return False
+
+            textbox = page.locator('div[data-testid="tweetTextarea_0"], div[role="textbox"][contenteditable="true"]').first
+            try:
+                textbox.wait_for(state="visible", timeout=15000)
+            except Exception:
+                # Fallback: open /home and click the New Post button
+                page.goto("https://x.com/home", wait_until="domcontentloaded", timeout=25000)
+                time.sleep(2.0)
+                if "/login" in page.url or "/i/flow/login" in page.url or "/account/access" in page.url:
+                    print(f"[x_browser] X session expired or blocked ({page.url}); refresh X_AUTH_TOKEN/X_CT0 or X_COOKIES_JSON.")
+                    browser.close()
+                    return False
+                try:
+                    page.locator('a[data-testid="SideNav_NewTweet_Button"]').first.click(timeout=5000)
+                except Exception:
+                    pass
+                textbox = page.locator('div[data-testid="tweetTextarea_0"], div[role="textbox"][contenteditable="true"]').first
+                try:
+                    textbox.wait_for(state="visible", timeout=15000)
+                except Exception as tb_exc:
+                    print(f"[x_browser] Composer not found at url={page.url} title={page.title()!r}")
+                    raise tb_exc
             textbox.click(force=True)
             time.sleep(random.uniform(0.4, 0.9))
 
