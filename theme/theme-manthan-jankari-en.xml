@@ -19,11 +19,9 @@
       s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4991084459603875';
       document.head.appendChild(s);
     }
-    if (window.innerWidth <= 850) {
-      window.addEventListener('load', function() { setTimeout(loadAdSense, 400); });
-    } else {
-      loadAdSense();
-    }
+    window.addEventListener('load', function() {
+      setTimeout(loadAdSense, window.innerWidth <= 850 ? 400 : 200);
+    });
   })();
   //]]>
   </script>
@@ -199,7 +197,9 @@
     @media (max-width: 600px) { .mj-featured-grid { grid-template-columns: 1fr; } }
 
     /* Header & Navigation */
-    .navbar { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 1px 12px rgba(15, 23, 42, 0.06); position: sticky; top: 0; z-index: 1000; padding: 0 5%; border-bottom: 1px solid rgba(15, 23, 42, 0.08); }
+    .navbar { background: rgba(255, 255, 255, 0.98); box-shadow: 0 1px 12px rgba(15, 23, 42, 0.06); position: sticky; top: 0; z-index: 1000; padding: 0 5%; border-bottom: 1px solid rgba(15, 23, 42, 0.08); }
+    .skt-compact-card { content-visibility: auto; contain-intrinsic-size: 1px 110px; }
+    .blog-card { content-visibility: auto; contain-intrinsic-size: 1px 320px; }
     .nav-container { display: flex; justify-content: space-between; align-items: center; height: 80px; max-width: 1200px; margin: 0 auto; position: relative; }
     .nav-brand { font-size: 24px; font-weight: 700; color: var(--text-main); display: flex; align-items: center; gap: 10px; cursor: pointer; z-index: 1002; }
     .nav-brand i.logo-icon { background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 28px; }
@@ -1442,7 +1442,6 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
   </div>
 
   <nav class='navbar'>
-    <div id='mj-live-clock-bar' style='background:#f8fafc;border-bottom:1px solid var(--border);font-size:0.76rem;font-weight:600;color:var(--text-muted);padding:4px 16px;text-align:center;line-height:1.35;letter-spacing:0.01em;'><i class='fa-regular fa-clock' style='color:var(--primary);margin-right:6px;'/><span id='mj-live-clock-text'>--</span></div>
     <div class='nav-container'>
         <b:section class='header-section' id='site-header-widget' maxwidgets='1' showaddelement='no'>
           <b:widget id='HTML90' locked='false' title='Site Logo &amp;amp; Name' type='HTML' version='2' visible='true'>
@@ -4643,7 +4642,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       for (var i = 0; i < mutations.length; i++) {
         var node = mutations[i].target;
         var el = node.nodeType === 1 ? node : node.parentElement;
-        if (!el || el.id === 'mj-live-clock-text' || el.id === 'mj-live-clock-bar') continue;
+        if (!el) continue;
         if (el.closest && el.closest('.disqus-comment-count')) {
           ccRunning = true;
           try { cleanCounts(); } finally { ccRunning = false; }
@@ -4813,28 +4812,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       });
     });
 
-    function updateLiveClock() {
-      var el = document.getElementById('mj-live-clock-text');
-      if (!el) return;
-      var now = new Date();
-      var datePart = now.toLocaleDateString('en-US', {
-        weekday: 'short',
-        month: 'short',
-        day: 'numeric',
-        year: 'numeric',
-        timeZone: 'Asia/Kolkata'
-      });
-      var timePart = now.toLocaleTimeString('en-US', {
-        hour: '2-digit',
-        minute: '2-digit',
-        second: '2-digit',
-        hour12: true,
-        timeZone: 'Asia/Kolkata'
-      });
-      el.textContent = datePart + ' \u2022 ' + timePart + ' IST';
-    }
-    updateLiveClock();
-    setInterval(updateLiveClock, 1000);
+
   })();
   //]]>
   </script>
