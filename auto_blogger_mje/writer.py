@@ -1111,7 +1111,33 @@ def write_humanized_article(topic_plan: dict, recent_formats=None, recent_summar
     source_url = (topic_plan.get("source_url") or "").strip()
     source_title = (topic_plan.get("source_title") or "Original source").strip()
 
-    source_text = _fetch_source_text(source_url, max_hours=float(topic_plan.get("max_source_age_hours") or 6.0))
+    _max_hrs = float(topic_plan.get("max_source_age_hours") or 6.0)
+    try:
+        source_text = _fetch_source_text(source_url, max_hours=_max_hrs)
+    except TopicSkipped:
+        source_text = ""
+    if len(source_text) < 450 or _source_word_count(source_text) < 300:
+        # Source was blocked/too thin: search for the same story title and pick the top latest readable article
+        from .trends import _scrape_bing_news_html
+        _q_title = (source_title if source_title != "Original source" else "") or (topic_plan.get("topic") or "")
+        if _q_title:
+            _mkt = "hi-IN" if "en" == "hi" else "en-IN"
+            _alts = _scrape_bing_news_html(_up.quote_plus(_q_title[:120]), _mkt, topic_plan.get("category") or "News")
+            for _alt in _alts:
+                if not _alt.url or _alt.url.rstrip("/") == source_url.rstrip("/"):
+                    continue
+                try:
+                    _cand_txt = _fetch_source_text(_alt.url, max_hours=_max_hrs)
+                    if len(_cand_txt) >= 450 and _source_word_count(_cand_txt) >= 300:
+                        source_text = _cand_txt
+                        source_url = _alt.url
+                        source_title = _alt.title or source_title
+                        topic_plan["source_url"] = source_url
+                        topic_plan["source_title"] = source_title
+                        print(f"[writer] Switched to full readable search source: {source_url}")
+                        break
+                except Exception:
+                    continue
     if len(source_text) < 450 or _source_word_count(source_text) < 300:
         raise TopicSkipped("Source article too thin for a high-value Discover post.")
 
