@@ -53,11 +53,32 @@ _FALLBACK_PROVIDERS = [
         ["nvidia/llama-3.1-nemotron-70b-instruct", "openai/gpt-oss-20b", "meta/llama-3.3-70b-instruct"],
     ),
     (
+        "Cerebras",
+        "CEREBRAS_API_KEY",
+        "https://api.cerebras.ai/v1/chat/completions",
+        "CEREBRAS_MODEL",
+        ["llama-3.3-70b", "qwen-3-32b"],
+    ),
+    (
+        "Mistral",
+        "MISTRAL_API_KEY",
+        "https://api.mistral.ai/v1/chat/completions",
+        "MISTRAL_MODEL",
+        ["mistral-small-latest", "open-mistral-nemo"],
+    ),
+    (
         "OpenRouter",
         "OPENROUTER_API_KEY",
         "https://openrouter.ai/api/v1/chat/completions",
         "OPENROUTER_MODEL",
         ["openrouter/free", "z-ai/glm-5.3:free"],
+    ),
+    (
+        "HuggingFace",
+        "HF_TOKEN",
+        "https://router.huggingface.co/v1/chat/completions",
+        "HF_TEXT_MODEL",
+        ["Qwen/Qwen2.5-72B-Instruct", "meta-llama/Llama-3.3-70B-Instruct"],
     ),
 ]
 
