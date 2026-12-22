@@ -169,7 +169,7 @@
     i[class*="fa-"] { font-style: normal !important; }
     a, a:hover, a:focus, a:active { text-decoration: none !important; color: inherit; }
     h1, .post-body h2, .section-title, .blog-card-content h3 { font-family: 'Noto Sans Devanagari', 'Inter', sans-serif; letter-spacing: -0.015em; }
-    .post-body h2 { scroll-margin-top: 90px; margin-top: 32px; margin-bottom: 14px; font-size: 1.45rem; color: var(--text-main); }
+    .post-body h2 { scroll-margin-top: 90px; margin-top: 32px; margin-bottom: 14px; font-size: 1.45rem; color: var(--text-main); border-bottom: none !important; padding-bottom: 0 !important; }
     .post-body h3 { margin-top: 22px; margin-bottom: 10px; font-size: 1.15rem; color: var(--text-main); }
     .post-body p { margin-bottom: 18px; }
     .post-body p a, .post-body li a { color: var(--primary); font-weight: 600; border-bottom: 1px solid rgba(37, 99, 235, 0.35); }

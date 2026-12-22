@@ -368,6 +368,12 @@ def _is_evergreen_tips_post(topic: str, category: str = "", format_name: str = "
     return False
 
 
+_POLITICAL_NEWS_RE = re.compile(
+    r"\b(?:bjp|congress|aap|election|elections|parliament|lok\s*sabha|rajya\s*sabha|assembly|minister|chief\s*minister|prime\s*minister|modi|rahul|supreme\s*court|political|politics|cabinet|legislation|bill)\b",
+    re.IGNORECASE,
+)
+
+
 def find_all_sources(
     topic: str,
     source_url: str = "",
@@ -376,7 +382,10 @@ def find_all_sources(
     category: str = "",
     format_name: str = "",
 ) -> list[dict[str, str]]:
-    """Return at most one clean primary source for attribution."""
+    """Return a primary source ONLY for political news posts; omit Source for all other posts."""
+    is_political = bool(_POLITICAL_NEWS_RE.search(f"{topic} {source_text[:1200]}")) or (category or "").strip().lower() == "india"
+    if not is_political:
+        return []
     evergreen_tips = _is_evergreen_tips_post(topic, category=category, format_name=format_name)
     if evergreen_tips:
         return []
