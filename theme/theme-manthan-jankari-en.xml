@@ -402,7 +402,7 @@
     .skt-author-box { margin-top: 36px; padding: 22px 24px; background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
     .skt-author-avatar { width: 64px; height: 64px; padding: 3px; border-radius: 50%; background: linear-gradient(135deg, #2563eb, #1d4ed8, #0284c7); background-size: 200% 200%; animation: sktAvatarGlow 4s ease infinite; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25); overflow: hidden; }
     .skt-author-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; background: #ffffff; }
-    #skt-post-meta { color: var(--text-muted); font-size: clamp(0.62rem, 2.1vw, 0.9rem); margin-bottom: 18px; display: flex; flex-wrap: nowrap; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
+    #skt-post-meta { color: var(--text-muted); font-size: clamp(0.62rem, 2.1vw, 0.9rem); margin-bottom: 18px; display: flex; flex-wrap: nowrap; align-items: center; gap: 5px; white-space: nowrap; overflow-x: auto; scrollbar-width: none; }
     #skt-post-meta::-webkit-scrollbar { display: none; }
     @keyframes sktAvatarGlow { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
     .skt-author-badge { display: inline-block; font-size: 0.7rem; font-weight: 600; color: #2563eb; background: #ede9fe; border: 1px solid #bfdbfe; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
@@ -1722,8 +1722,8 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
                  }
                }
                </script>
-               <div style='text-align: center;'><a class='skt-topic-pill' href='https://en.manthanjankari.com/search?max-results=12' id='skt-topic-pill' style='display:none;'/></div>
-               <h1 id='skt-article-title' style='color: var(--text-main); font-size: 2.15rem; line-height: 1.28; margin-bottom: 12px; border-bottom: none; text-align: center;'><data:post.title/></h1>
+               <a class='skt-topic-pill' href='https://en.manthanjankari.com/search?max-results=12' id='skt-topic-pill' style='display:none;'/>
+               <h1 id='skt-article-title' style='color: var(--text-main); font-size: 2.15rem; line-height: 1.28; margin-bottom: 12px; border-bottom: none;'><data:post.title/></h1>
                <div expr:data-date='data:post.date.iso8601 ? data:post.date.iso8601 : data:post.timestampISO8601' id='skt-post-meta'>
                  <b:if cond='data:post.labels any (l => l.name == &quot;Sachin Kumar&quot;)'>
                    <span>By <a href='https://en.manthanjankari.com/p/sachin-kumar.html' style='color: var(--primary); font-weight: 600;'>Sachin Kumar</a></span>
