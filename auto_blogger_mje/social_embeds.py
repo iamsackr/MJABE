@@ -399,13 +399,7 @@ def find_all_sources(
     category: str = "",
     format_name: str = "",
 ) -> list[dict[str, str]]:
-    """Return a primary source ONLY for political articles (never for non-political articles)."""
-    is_political = bool(_STRICT_POLITICAL_RE.search(f"{topic or ''} {(source_text or '')[:400]}"))
-    if not is_political:
-        return []
-    evergreen_tips = _is_evergreen_tips_post(topic, category=category, format_name=format_name)
-    if evergreen_tips:
-        return []
+    """Return the primary source / originating outlet for all categories."""
 
     # 1. Prefer a single official primary announcement if available, else the originating outlet
     official_u, official_lbl = find_official_primary_source(topic, source_url=source_url)
