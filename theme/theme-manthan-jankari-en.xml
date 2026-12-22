@@ -1876,7 +1876,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
                     </b:if>
                     <div class='blog-card-content'>
                       <h3><a expr:href='data:post.url' style='color:inherit;text-decoration:none;'><data:post.title/></a></h3>
-                      <div class='blog-card-meta'><data:post.timestamp/></div>
+                      <div class='blog-card-meta' expr:data-date='data:post.date.iso8601 ? data:post.date.iso8601 : data:post.timestampISO8601'><data:post.timestamp/></div>
                       <p class='skt-card-snip' expr:data-snip='snippet(data:post.body, { length: 140, links: false, linebreaks: false, ellipsis: true })'/>
                       <a class='blog-read-more' expr:href='data:post.url'>Learn More <i class='fa-solid fa-arrow-right'/></a>
                     </div>
@@ -3309,7 +3309,16 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
             var img = card.querySelector('img');
             if (img && img.src.indexOf('ytimg.com') !== -1 && info.thumb) img.src = info.thumb;
             var metaEl = card.querySelector('.blog-card-meta');
-            if (metaEl && info.meta) metaEl.textContent = info.meta;
+            if (metaEl && info.meta) {
+              var existingComment = metaEl.querySelector('.skt-comment-count');
+              metaEl.textContent = info.meta;
+              if (existingComment) {
+                var cSep = document.createElement('span');
+                cSep.textContent = '•';
+                metaEl.appendChild(cSep);
+                metaEl.appendChild(existingComment);
+              }
+            }
           });
         }
         function wireListPager(curUrl) {
@@ -3383,7 +3392,12 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
           window.history.replaceState({ sktListUrl: window.location.href }, '', window.location.href);
         }
         wireListPager(window.location.href);
-        var loadListFeed = function() { fetch('/feeds/posts/default?alt=json&max-results=50').then(function(r) { return r.json(); }).then(function(data) {
+        var feedPath = '/feeds/posts/default?alt=json&max-results=50';
+        if (window.location.pathname.indexOf('/search/label/') === 0) {
+          var lblSeg = window.location.pathname.slice('/search/label/'.length).split('/')[0];
+          if (lblSeg) feedPath = '/feeds/posts/default/-/' + encodeURIComponent(decodeURIComponent(lblSeg)) + '?alt=json&max-results=50';
+        }
+        var loadListFeed = function() { fetch(feedPath).then(function(r) { return r.json(); }).then(function(data) {
           var map = {};
           ((data.feed && data.feed.entry) || []).forEach(function(e) {
             var l = (e.link || []).find(function(x) { return x.rel === 'alternate'; });
@@ -4278,6 +4292,15 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
     }
     function addMeta(metaEl, url, title, showSave) {
       if (!metaEl || !url) return;
+      var rawDate = metaEl.getAttribute('data-date');
+      var hasText = Array.prototype.some.call(metaEl.childNodes, function(n) { return n.nodeType === 3 && n.textContent.trim().length > 0; });
+      if (!hasText && rawDate) {
+        var dt = new Date(rawDate);
+        if (!isNaN(dt.getTime())) {
+          var dStr = dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Kolkata' }) + ' • ' + dt.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
+          metaEl.insertBefore(document.createTextNode(dStr), metaEl.firstChild);
+        }
+      }
       Array.prototype.forEach.call(metaEl.childNodes, function(node) {
         if (node.nodeType === 3) {
           node.textContent = node.textContent.replace(/,\s*20\d\d/g, '').replace(/\s*UTC/g, '').replace(/(\d+)\s*min read/g, '$1 min');
