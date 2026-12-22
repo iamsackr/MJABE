@@ -38,9 +38,39 @@ self.addEventListener('notificationclick', (event) => {
 });
 `;
 
+async function buildPinterestRss(origin) {
+  const res = await fetch(`${origin}/feeds/posts/default?alt=rss`);
+  let xml = await res.text();
+  if (!xml.includes('xmlns:media=')) {
+    xml = xml.replace('<rss ', '<rss xmlns:media="http://search.yahoo.com/mrss/" ');
+  }
+  xml = xml.replace(/<item>[\s\S]*?<\/item>/g, (item) => {
+    const imgMatch = item.match(/&lt;img[^&]*?src=(?:&quot;|&#39;)(https?:\/\/[^&"']+)(?:&quot;|&#39;)/i);
+    if (!imgMatch) return item;
+    const rawImg = imgMatch[1].replace(/&amp;/g, '&').replace(/\/s\d+(-c)?\//, '/s1200/');
+    const escImg = rawImg.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    let cleaned = item.replace(/<media:thumbnail[^>]*\/>/gi, '').replace(/<enclosure[^>]*\/>/gi, '');
+    const mediaTags =
+      `<enclosure url="${escImg}" type="image/jpeg" length="150000"/>` +
+      `<media:content url="${escImg}" medium="image" type="image/jpeg" width="1200" height="675"/>` +
+      `<media:thumbnail url="${escImg}" width="1200" height="675"/>`;
+    return cleaned.replace('</item>', `${mediaTags}</item>`);
+  });
+  return new Response(xml, {
+    status: 200,
+    headers: {
+      "content-type": "application/rss+xml; charset=utf-8",
+      "cache-control": "public, max-age=300"
+    }
+  });
+}
+
 export default {
   async fetch(request) {
     const url = new URL(request.url);
+    if (url.pathname === "/pinterest-rss.xml") {
+      return buildPinterestRss(url.origin);
+    }
     if (url.pathname === "/firebase-messaging-sw.js") {
       return new Response(SW_JS, {
         headers: {
