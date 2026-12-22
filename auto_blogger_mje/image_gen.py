@@ -1068,19 +1068,35 @@ def _crop_panel_upper_center(img: Image.Image, panel_w: int, panel_h: int) -> Im
 
 
 def _compose_split_discover_1200x675(left_img: Image.Image, right_img: Image.Image) -> Image.Image:
-    """Create a clean 50/50 side-by-side 1200x675 split-screen thumbnail for 2 people or 2 event subjects."""
+    """Create a seamlessly feather-merged 1200x675 editorial composition from 2 subjects (no hard divider line)."""
     target_w, target_h = DISCOVER_IMAGE_WIDTH, DISCOVER_IMAGE_HEIGHT
     half_w = target_w // 2
-    left_panel = _crop_panel_upper_center(left_img, half_w, target_h)
-    right_panel = _crop_panel_upper_center(right_img, target_w - half_w, target_h)
+    blend_w = 120  # smooth 120px gradient feather across the center seam
+    overlap = blend_w // 2
 
-    canvas = Image.new("RGB", (target_w, target_h))
-    canvas.paste(left_panel, (0, 0))
-    canvas.paste(right_panel, (half_w, 0))
+    left_panel = _crop_panel_upper_center(left_img, half_w + overlap, target_h)
+    right_panel = _crop_panel_upper_center(right_img, (target_w - half_w) + overlap, target_h).convert("RGBA")
 
-    draw = ImageDraw.Draw(canvas)
-    draw.rectangle([half_w - 2, 0, half_w + 2, target_h], fill=(24, 24, 28))
-    return canvas
+    # Build smooth horizontal alpha ramp for the right panel over the overlap zone
+    alpha = Image.new("L", right_panel.size, 255)
+    alpha_px = alpha.load()
+    for x in range(blend_w):
+        # Smoothstep curve for natural seamless blending
+        t = x / max(1, blend_w - 1)
+        val = int(255 * (t * t * (3.0 - 2.0 * t)))
+        for y in range(target_h):
+            alpha_px[x, y] = val
+    right_panel.putalpha(alpha)
+
+    canvas = Image.new("RGBA", (target_w, target_h))
+    canvas.paste(left_panel.convert("RGBA"), (0, 0))
+    canvas.alpha_composite(right_panel, (half_w - overlap, 0))
+
+    merged = canvas.convert("RGB")
+    merged = ImageEnhance.Contrast(merged).enhance(1.05)
+    merged = ImageEnhance.Color(merged).enhance(1.06)
+    merged = merged.filter(ImageFilter.UnsharpMask(radius=1.2, percent=40, threshold=2))
+    return merged
 
 
 _TITLE_STOPWORDS = {
