@@ -11,7 +11,7 @@ from pathlib import Path
 from .blogger_client import get_access_token, get_recent_post_titles, publish_post
 from .config import DISCOVER_IMAGE_HEIGHT, DISCOVER_IMAGE_WIDTH, MENU_CATEGORIES
 from .image_gen import build_public_image_url, generate_discover_image, slugify
-from .gemini_client import LLMProvidersExhausted, providers_degraded
+from .gemini_client import LLMProvidersExhausted, print_ai_summary, providers_degraded
 from .fcm_push import send_fcm_push
 from .indexer import submit_for_indexing
 from .quality_gate import evaluate as evaluate_quality
