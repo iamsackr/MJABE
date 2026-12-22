@@ -1,6 +1,7 @@
 """Live Hindi trending topic discovery for Manthan Jankari (Google Discover India)."""
 
 import hashlib
+import html
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -191,8 +192,40 @@ _CATEGORY_SEARCH_QUERIES_EN = {
 }
 
 
+def _scrape_bing_news_html(q_encoded: str, mkt: str, cat: str) -> List[TrendCandidate]:
+    """Fallback HTML scraper when RSS fails: fetches latest search results sorted by date and picks #1+.""" 
+    out: List[TrendCandidate] = []
+    search_url = f"https://www.bing.com/news/search?q={q_encoded}&qft=sortbydate%3d%221%22&mkt={mkt}"
+    browser_headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept-Language": "hi-IN,hi;q=0.9,en-IN;q=0.8,en;q=0.7" if "en" == "hi" else "en-IN,en;q=0.9",
+    }
+    try:
+        resp = requests.get(search_url, headers=browser_headers, timeout=20)
+        resp.raise_for_status()
+        now_pub = datetime.now(timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
+        matches = re.findall(r'<a[^>]+class="title"[^>]+href="([^"]+)"[^>]*>(.*?)</a>', resp.text, flags=re.I | re.S)
+        for rank, (href, raw_title) in enumerate(matches[:6]):
+            link = html.unescape(_unwrap_bing_news_url(href.strip()))
+            title = html.unescape(_clean_html_text(raw_title))
+            if title and link.startswith("http"):
+                out.append(
+                    TrendCandidate(
+                        title=title,
+                        url=link,
+                        source=urlparse(link).netloc or "Bing Search",
+                        summary=f"Latest {cat} search result (#{rank + 1}): {title}"[:400],
+                        published=now_pub,
+                        score=(11 - rank) + _politics_penalty(title),
+                    )
+                )
+    except Exception as exc:
+        print(f"[trends] Bing HTML search scrape warning ({cat}): {exc}")
+    return out
+
+
 def fetch_category_search_news(categories: List[str] | None = None) -> List[TrendCandidate]:
-    """Search live top & latest articles for target categories via Bing News RSS (direct URLs).""" 
+    """Search live top & latest articles for target categories via Bing News RSS, falling back to HTML scraping.""" 
     items: List[TrendCandidate] = []
     qmap = _CATEGORY_SEARCH_QUERIES_HI if "en" == "hi" else _CATEGORY_SEARCH_QUERIES_EN
     mkt = "hi-IN" if "en" == "hi" else "en-IN"
@@ -202,29 +235,34 @@ def fetch_category_search_news(categories: List[str] | None = None) -> List[Tren
     for cat in cats:
         q = quote_plus(qmap[cat])
         feed_url = f"https://www.bing.com/news/search?q={q}&format=rss&mkt={mkt}"
+        cat_items: List[TrendCandidate] = []
         try:
             resp = requests.get(feed_url, headers=_HEADERS, timeout=20)
             resp.raise_for_status()
             root = ET.fromstring(resp.content)
-            for item in root.findall("./channel/item")[:10]:
+            for rank, item in enumerate(root.findall("./channel/item")[:10]):
                 title = (item.findtext("title") or "").strip()
                 raw_link = (item.findtext("link") or "").strip()
                 link = _unwrap_bing_news_url(raw_link)
                 pub = (item.findtext("pubDate") or "").strip()
                 desc = _clean_html_text(item.findtext("description") or "")
                 if title and link.startswith("http"):
-                    items.append(
+                    cat_items.append(
                         TrendCandidate(
                             title=title,
                             url=link,
                             source=urlparse(link).netloc or "Bing News",
                             summary=desc[:400],
                             published=pub,
-                            score=9 + _politics_penalty(f"{title} {desc}"),
+                            score=(10 if rank == 0 else 9) + _politics_penalty(f"{title} {desc}"),
                         )
                     )
         except Exception as exc:
-            print(f"[trends] Category search warning ({cat}): {exc}")
+            print(f"[trends] Category RSS search warning ({cat}): {exc}")
+        if not cat_items:
+            print(f"[trends] RSS empty/unavailable for {cat}; scraping Bing News search (#1 latest)...")
+            cat_items = _scrape_bing_news_html(q, mkt, cat)
+        items.extend(cat_items)
     return items
 
 
