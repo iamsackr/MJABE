@@ -2,122 +2,6 @@
   {
     "plan": {
       "chosen_index": 1,
-      "topic": "Bank of Maharashtra cyber attack triggers massive cash withdrawals in Maharashtra and Gujarat",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "Millions of Indians see their cash drained as hackers exploit Bank of Maharashtra\u2019s system \u2013 discover which states are hit hardest and what steps you can take to safeguard your money right now.",
-      "primary_keyword": "Bank of Maharashtra cyber attack",
-      "secondary_keywords": [
-        "Bank of Maharashtra hack",
-        "cash withdrawals cyber attack India",
-        "Maharashtra bank fraud",
-        "protect bank account hack"
-      ],
-      "labels": [
-        "Tech",
-        "Cybersecurity",
-        "Banking"
-      ],
-      "key_facts": [
-        "Maharashtra recorded the highest cash withdrawals after the cyber attack",
-        "Gujarat followed closely with large withdrawal volumes",
-        "A substantial portion of the siphoned money was withdrawn in southern India, showing the breach spread across multiple states"
-      ],
-      "source_title": "Maharashtra accounts for highest cash withdrawals in Bank of Maharashtra cyber attack, Gujarat follows",
-      "source_url": "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
-      "fingerprint": "031cdfeb39fbc754",
-      "category_fallback": false
-    },
-    "article": {
-      "title": "\u20b992.5-Crore Hack Leaves Maharashtra with Largest Cash Withdrawals",
-      "slug": "maharashtra-cash-dump-bank-hack",
-      "search_description": "After a \u20b992.5\u2011crore cyber heist, Maharashtra saw the largest cash withdrawals from Bank of Maharashtra accounts, with Gujarat and southern states following.",
-      "image_prompt": "A bank teller in a Mumbai branch, surrounded by stacks of \u20b920, \u20b950, and \u20b9200 notes, with a digital screen showing a Bank of Maharashtra logo, while a customer anxiously watches. The teller, wearing a blue uniform, presses a button to pull out a large sum, while a security camera lens glints in the background.",
-      "image_alt": "Bank teller handling cash after Bank of Maharashtra cyber attack",
-      "html_body": "<p>The Bank of Maharashtra\u2019s recent cyber\u2011attack, which saw \u20b992.5 crore siphoned from accounts linked to the BCCI, MRRDA and Sumit Facilities, has revealed a striking pattern of cash withdrawals across India. Preliminary police findings show that Maharashtra alone accounted for the largest share, with roughly \u20b912\u201313 crore withdrawn in the state. Gujarat followed with an estimated \u20b98\u20139 crore, while similar amounts were reported from Tamil Nadu, Karnataka and Kerala. The data suggest that the stolen money was moved through a web of bank accounts before being cashed out, especially in the southern part of the country.</p>\n<h2>Cash Withdrawals Concentrated in Maharashtra</h2>\n<p>Police investigators have highlighted that Maharashtra\u2019s withdrawal figures are the highest among all states. The state\u2019s share of \u20b912\u201313 crore represents a significant portion of the total amount taken out in cash. This concentration points to a coordinated effort to move the stolen funds into physical currency within the state\u2019s banking network.</p>\n<h2>Southern States Lead in Cash Extraction</h2>\n<p>While Gujarat\u2019s withdrawals were substantial, the southern states, Tamil Nadu, Karnataka and Kerala, also saw comparable amounts taken out. The officer noted that the overall cash extraction in the south was higher than in the north, indicating that the cyber\u2011criminal network had a strong presence in these regions. Over \u20b938 crore was reportedly withdrawn by standby agents who acted on behalf of the attackers, a figure that underscores the scale of the operation.</p>\n<h2>Investigating the Withdrawal Network</h2>\n<p>The investigation has uncovered a complex chain of intermediaries. Funds were routed through multiple bank accounts before being withdrawn or transferred further. Some individuals, acting as cash\u2011withdrawal agents, allegedly accepted commissions to collect money once it appeared in the designated accounts. Police are probing whether these intermediaries were aware of the illicit origin of the funds or were simply motivated by the commission.</p>\n<p>Investigators are also tracing the flow of money that was not withdrawn in cash but moved to other accounts. By examining transaction records and bank statements, they aim to map the complete trail and identify the ultimate beneficiaries. The police have coordinated with banks nationwide to gather account details, withdrawal logs, and CCTV footage from branches and ATMs where available.</p>\n<h2>Timeline of the Fraud</h2>\n<p>The alleged siphoning took place between 15 and 17 December. After the Bank of Maharashtra detected the irregularities, it approached the Pune Police, leading to the filing of an FIR on 19 December. Since then, the police have issued notices to six suspects and detained them for questioning. These suspects were traced to Pune, Mumbai, Latur, Nanded and other cities.</p>\n<p>Investigators believe that three of the suspects received the fraudulent amounts directly in their bank accounts, while the others facilitated the creation of mule accounts and acted as intermediaries for the cybercriminals. The fraud appears to have exploited the maker\u2011checker payment authorisation process used by the involved organisations, allowing the attackers to bypass internal controls.</p>\n<h2>Suspects and Their Roles</h2>\n<p>Police suspect that the accused manipulated the approval process to route payments through a series of accounts. The network\u2019s structure involved multiple layers of bank accounts, making it difficult to identify the final recipients immediately. The investigation now focuses on identifying the account holders who allowed their accounts to be used for the stolen money and the individuals who physically withdrew the cash.</p>\n<p>By establishing links among account holders, intermediaries, and the suspected masterminds, investigators hope to expose the full extent of the scheme. The case remains one of the largest cyber heists reported in India, and the police are working to bring all parties involved to justice.</p\n<p><strong>Source:</strong> <a href=\"https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html\" rel=\"nofollow noopener\" target=\"_blank\">Hindustan Times</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
-      "source_title": "Maharashtra accounts for highest cash withdrawals in Bank of Maharashtra cyber attack, Gujarat follows",
-      "official_source_url": "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
-      "official_source_label": "Hindustan Times",
-      "sources": [
-        {
-          "url": "https://www.hindustantimes.com/india-news/maharashtra-accounts-for-highest-cash-withdrawals-in-bank-of-maharashtra-cyber-attack-gujarat-follows-101797917870286.html",
-          "label": "Hindustan Times"
-        }
-      ],
-      "reference_text": "Maharashtra accounts for highest cash withdrawals in Bank of Maharashtra cyber attack, Gujarat follows\nA substantial portion of the siphoned amount was withdrawn in southern India, indicating that the network had spread across several states.\nMaharashtra accounted for the largest share of cash withdrawals in the \u20b992.5-crore Bank of Maharashtra cyber attack, with around \u20b912\u201313 crore allegedly withdrawn in the state, according to preliminary findings of the police investigation.\nGujarat followed, with an estimated \u20b98\u20139 crore withdrawn, while a similar amount was allegedly withdrawn across Tamil Nadu, Karnataka and Kerala.\nThe findings indicate that the money siphoned off through the alleged cyberattack was routed through multiple bank accounts across the country before being withdrawn in cash or transferred further. Investigators believe a network of account holders and intermediaries was involved in moving the funds, with some individuals allegedly prepared to withdraw cash on behalf of the cybercriminals in return for a commission.\n\u201cInitial investigation has revealed that the highest amount was withdrawn in Maharashtra, estimated at around \u20b912\u201313 crore. In Gujarat, the figure is around \u20b98\u20139 crore. A similar amount was withdrawn in Tamil Nadu, Karnataka and Kerala. These are preliminary figures, and the investigation is still underway,\u201d a police officer said. Over \u20b938 crore was withdrawn by standby agents after hackers carried out one of the biggest cyber heists reported in India so far, the officer said.\nThe state-wise withdrawal figures are preliminary and may change as investigators verify transaction records and receive further information from banks. Police are also tracing the amounts that were transferred further rather than withdrawn in cash to establish the complete money trail and identify the ultimate beneficiaries.\nThe officer confirmed that the amount withdrawn in the northern states was lower than that in the southern states. A substantial portion of the siphoned amount was withdrawn in southern India, indicating that the network had spread across several states.\nInvestigators are also examining how the accused managed to arrange individuals willing to withdraw large sums of cash from different bank accounts. Preliminary findings suggest that some intermediaries had access to people willing to act as cash withdrawal agents. These individuals allegedly agreed to withdraw money once it was credited to accounts arranged for the purpose and hand it over to other members of the network. Police are probing whether they were aware of the source of the funds or were operating purely for commissions.\nThe case\nThe fraud came to light after around \u20b992.5 crore was allegedly siphoned off from accounts linked to three entities \u2014 the Board of Control for Cricket in India (BCCI), the Maharashtra Rural Road Development Agency (MRRDA) and Sumit Facilities \u2014 through the Bank of Maharashtra's MahaPay corporate payment platform. The transactions reportedly took place between December 15 and 17, after which the bank approached the Pune Police, and an FIR was registered on December 19.\nSo far, police have issued notices to six suspects and detained them for questioning. They were traced from Pune, Mumbai, Latur, Nanded and other cities. Investigators suspect that three of them actually received the fraudulent amounts in their bank accounts, while the others facilitated the arrangement of mule accounts and acted as intermediaries for the suspected cybercriminals.\nPolice suspect that the accused manipulated the maker-checker payment authorisation process used by the organisations to approve transactions. The money was allegedly routed through multiple layers of bank accounts, making it difficult to immediately identify the final beneficiaries.\nA significant part of the investigation now focuses on identifying the account holders who allowed their bank accounts to be used to route the stolen money, as well as those who physically withdrew the cash. Investigators are trying to establish whether these individuals were recruited by a common network of middlemen and whether the withdrawals followed a coordinated pattern across states.\nThe police have coordinated with banks across the country to obtain account details, transaction records and withdrawal trails. Investigators are also examining CCTV footage from bank branches and ATMs, where available, to identify those who withdrew the money and to establish links among account holders, intermediaries, and the suspected masterminds.",
-      "format_used": "straight news brief",
-      "source_word_count": 682,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "copied sentence structure from source (7 sentences)",
-      "padded beyond thin source: 590 words from a 682-word source"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-22T06:34:53.390355+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 2,
-      "topic": "GIGABYTE launches anime-inspired AORUS ARI series motherboards and RTX 5060 GPU in India",
-      "category": "Auto",
-      "platform": "general",
-      "discover_angle": "The fusion of high-end gaming hardware with popular anime aesthetics creates a strong curiosity hook for India's massive Gen-Z and millennial gaming community, driving high engagement through visual appeal and tech performance.",
-      "primary_keyword": "GIGABYTE AORUS ARI series India launch",
-      "secondary_keywords": [
-        "AORUS GeForce RTX 5060 ARI 8G price",
-        "GIGABYTE anime motherboard India",
-        "new gaming hardware India 2025",
-        "AORUS ARI series features"
-      ],
-      "labels": [
-        "Auto",
-        "Gaming Hardware",
-        "Tech Trends"
-      ],
-      "key_facts": [
-        "GIGABYTE launched the anime-inspired AORUS ARI series in India",
-        "The lineup includes two new AMD B850 motherboards",
-        "The series features the AORUS GeForce RTX 5060 ARI 8G graphics card"
-      ],
-      "source_title": "GIGABYTE launches anime-inspired AORUS ARI motherboards and RTX 5060 graphics card in India",
-      "source_url": "https://www.livemint.com/technology/gigabyte-launches-anime-inspired-aorus-ari-motherboards-and-rtx-5060-graphics-card-in-india-11797927486588.html",
-      "fingerprint": "f715fd635092ad8a",
-      "category_fallback": false
-    },
-    "article": {
-      "title": "GIGABYTE Launches Anime-Themed AORUS ARI Hardware in India",
-      "slug": "gigabyte-aorus-ari-india-launch",
-      "search_description": "GIGABYTE introduces its AORUS ARI series in India, featuring new B850 motherboards and an RTX 5060 GPU inspired by the AORUSVERSE character Ari.",
-      "image_prompt": "A high-end gaming PC setup in a modern Indian apartment, featuring GIGABYTE AORUS ARI series components inside a glass-paneled cabinet. The hardware displays anime-inspired aesthetics with orange accents and subtle paw-print graphics. A GIGABYTE logo is clearly visible on the motherboard and the graphics card backplate. Warm ambient lighting, cinematic depth of field, professional tech photography style, sharp textures, no text.",
-      "image_alt": "GIGABYTE AORUS ARI series gaming hardware with anime-inspired design and graphics.",
-      "html_body": "<p>GIGABYTE has officially launched its anime-themed AORUS ARI series in India, marking a shift toward aesthetic-driven hardware for the local gaming community. Announced on December 22, 2026, in New Delhi, the new lineup draws inspiration from an original character named Ari, a central figure in the company\u2019s proprietary AORUSVERSE universe. The collection includes two motherboards compatible with AMD processors and a dedicated graphics card, all of which are currently available through the company's authorized retail and online distribution channels.</p>\n<h2>Hardware Specifications for AORUS ARI Motherboards</h2>\n<p>The B850 AORUS ELITE-P ICE serves as the flagship full-size ATX motherboard in this series. It is engineered to support AMD Ryzen 9000, 8000, and 7000 series processors. To manage power delivery, the board utilizes a 16+2+2-phase VRM architecture. Performance enthusiasts can leverage DDR5 memory overclocking capabilities reaching up to 8200 MT/s, alongside the inclusion of X3D Turbo Mode. For connectivity, the board is equipped with 5 GbE LAN and Wi-Fi 7, while storage expansion is handled by four M.2 slots, including support for PCIe 5.0. GIGABYTE has also integrated its EZ-Latch Plus and M.2 EZ-Latch Click 2 mechanisms to simplify the component installation and upgrade process.</p>\n<p>For users building in smaller form factors, the B850M AORUS ELITE WIFI7 ICE-P is designed specifically for micro-ATX enclosures. Despite its compact size, it maintains compatibility with the same AMD Ryzen processor series and supports identical DDR5 memory overclocking speeds of up to 8200 MT/s. The power design consists of a 12+2+2-phase VRM. Networking and connectivity features include Wi-Fi 7, Bluetooth 5.4, and 2.5 GbE LAN. It provides two M.2 slots with PCIe 5.0 support. Both motherboard models feature distinct Ari-themed artwork, paw-print motifs, and orange accents integrated into the heatsinks and the PCB design.</p>\n<h2>AORUS GeForce RTX 5060 ARI 8G Cooling and Features</h2>\n<p>The AORUS GeForce RTX 5060 ARI 8G graphics card is built around the NVIDIA GeForce RTX 5060 GPU. The card features an anime-inspired backplate and integrated RGB lighting. To maintain thermal efficiency, it employs GIGABYTE\u2019s WINDFORCE cooling system, which incorporates a large copper plate, composite copper heat pipes, and graphene nano-lubricant. The cooling solution utilizes alternate spinning fans and the company\u2019s patented Hawk Fan technology. According to GIGABYTE, these fans provide a 53.6% increase in air pressure and a 12.5% increase in air volume compared to standard designs. The card is further reinforced with a metal backplate and an aerospace-grade PCB coating, and it includes Dual BIOS support, allowing users to toggle between performance and silent operating modes.</p>\n<h2>Promotions and Future Additions</h2>\n<p>GIGABYTE is bundling exclusive collectibles with specific hardware purchases. Both the B850 AORUS ELITE-P ICE motherboard and the RTX 5060 ARI 8G graphics card come with an Ari doll blind box, which contains one of five color variations chosen at random. Looking ahead, the company confirmed that the APNX V2 \u2013 AORUS ARI Edition and the MONTECH TG3 \u2013 AORUS ARI Edition PC cabinets are expected to arrive in the Indian market soon.</p>\n<p>These products are part of the AORUS Full House promotion, which operates under the company\u2019s 40th-anniversary ENTER INFINITY campaign. Customers who purchase these items from authorized Indian resellers before December 31, 2026, may qualify for Amazon gift vouchers, subject to the specific terms and conditions of the promotion.</p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/technology/gigabyte-launches-anime-inspired-aorus-ari-motherboards-and-rtx-5060-graphics-card-in-india-11797927486588.html",
-      "source_title": "GIGABYTE launches anime-inspired AORUS ARI motherboards and RTX 5060 graphics card in India",
-      "official_source_url": "",
-      "official_source_label": "",
-      "sources": [],
-      "reference_text": "GIGABYTE is introducing its anime-inspired AORUS ARI Series in India, which features two new AMD B850 motherboards and an NVIDIA GeForce RTX 5060 graphics card. The new lineup announced in New Delhi on 22nd December 2026, which has been designed to appeal to gamers and PC enthusiasts who like to play games with designs and features inspired by anime aesthetics.\nThe new products comprise the B850 AORUS ELITE-P ICE, the compact B850M AORUS ELITE WIFI7 ICE-P and the AORUS GeForce RTX 5060 ARI 8G graphics card. GIGABYTE said that all three products are available in India through the channel of authorised retail and online partners. The series is based on an original anime character named \u2018Ari' from the company's \u2018AORUSVERSE' universe.\nThe B850 AORUS ELITE-P ICE is a full-size ATX motherboard for AMD Ryzen 9000, 8000 and 7000 series processors. It includes a 16+2+2-phase VRM architecture, up to 8200 MT/s DDR5 memory overclocking support and X3D Turbo Mode.\nConnectivity options include 5 GbE LAN, Wi-Fi 7 and four M.2 slots, including PCIe 5.0 support. GIGABYTE has added EZ-Latch Plus and M.2 EZ-Latch Click 2 for easy installation and upgrades.\nThe B850M AORUS ELITE WIFI7 ICE-P is created for small micro-ATX enclosures. It can handle the same AMD Ryzen series and up to 8200 MT/s of DDR5 overclocking. It has a 12+2+2-phase VRM, Wi-Fi 7, Bluetooth 5.4, 2.5 GbE LAN and two M.2 slots, which includes PCIe 5.0 support.\nThere are Ari-themed graphics on the motherboards, as well as paw-print graphics and orange accents on their heatsinks and PCB.\nThe AORUS GeForce RTX 5060 ARI 8G features the NVIDIA GeForce RTX 5060 GPU. It comes with the anime-inspired backplate, RGB lighting and GIGABYTE's WINDFORCE cooling system.\nThe patented Hawk Fan by GIGABYTE provides up to 53.6% more air pressure and 12.5% more air volume, GIGABYTE said. The graphics card also has alternate spinning fans, a large copper plate, composite copper heat pipes and graphene nano-lubricant.\nOther features include a metal backplate, an aerospace-grade PCB coating and Dual BIOS support with performance and silent modes.\nExclusive collectibles are also being provided with certain products by GIGABYTE. The B850 AORUS ELITE-P ICE is supplied in an ARI doll blind box, and the RTX 5060 ARI 8G is supplied with an ARI doll blind box; one doll from five colour variations is picked at random.\nThe company also announced that the APNX V2 \u2013 AORUS ARI Edition and MONTECH TG3 \u2013 AORUS ARI Edition PC cabinets are also arriving in India soon.\nThe three products are now available via the GIGABYTE-authorised retailer and online partners. They are also in line for the company's AORUS Full House promotion, which is part of its 40th anniversary ENTER INFINITY campaign. Purchasing the products from the authorised Indian resellers till December 31, 2026, will give the customers Amazon gift vouchers, according to the terms and conditions of the campaign.\nPragya is a Technology reporter with over four years of experience in digital media and content writing. She holds a Master\u2019s degree in Journalism and has covered a wide range of stories spanning space, smartphones, gadgets, artificial intelligence, emerging technologies and the ways technology is transforming everyday life. She focuses on breaking down complex technology and science developments into clear, engaging, and reader-friendly stories, with a keen interest in emerging trends and their real-world impact. Before joining her current newsroom, Pragya worked with News9Live, where she covered the technology beat extensively, reporting on smartphones, consumer technology, AI, space and science, while also contributing to video and visual content. Her experience includes breaking news, explainers, SEO-driven stories, product coverage, interviews, unboxing videos and live event reporting. She has also covered major technology and AI events, giving her experience in both newsroom and on-ground reporting. Beyond journalism, Pragya is an avid gamer and a passionate reader of fiction. She enjoys exploring immersive worlds through games and books, with a particular interest in stories that offer new perspectives, ideas, and experiences.",
-      "format_used": "source-matched structure",
-      "source_word_count": 659,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "copied sentence structure from source (2 sentences)"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-22T08:36:15.660117+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 1,
       "topic": "RBI new rules for UPI and debit card SMS alerts starting January 2027",
       "category": "Finance",
       "platform": "general",
@@ -169,5 +53,125 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-22T08:39:05.893159+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "RBI Guidelines on Gold Loan LTV Breaches and Auction Risks for Borrowers",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "With gold prices fluctuating, many Indian households holding gold loans are at risk of losing their pledged jewelry. This story provides urgent, actionable financial advice on how to avoid recovery actions and manage LTV ratios, which is a high-anxiety topic for retail investors.",
+      "primary_keyword": "RBI gold loan rules",
+      "secondary_keywords": [
+        "gold loan LTV ratio",
+        "gold loan auction rules",
+        "RBI guidelines for gold borrowers",
+        "what happens if gold price drops in gold loan"
+      ],
+      "labels": [
+        "Finance",
+        "Personal Finance",
+        "RBI Guidelines"
+      ],
+      "key_facts": [
+        "Falling gold prices can push LTV ratios beyond permitted regulatory limits.",
+        "Lenders are authorized to demand additional collateral or initiate recovery if LTV thresholds are breached.",
+        "RBI mandates specific procedures that lenders must follow before auctioning pledged jewelry."
+      ],
+      "source_title": "Gold loan borrowers: RBI rules on LTV breaches, additional gold pledges and auction of pledged jewellery explained",
+      "source_url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-rbi-rules-on-ltv-breaches-additional-gold-pledges-and-auction-of-pledged-jewellery-explained-11797930078389.html",
+      "fingerprint": "19a381c996d0b964",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Gold Loan Borrowers: RBI Guidelines on LTV Breaches and Auction Risks",
+      "slug": "rbi-gold-loan-ltv-breach-rules",
+      "search_description": "Understand your rights as a gold loan borrower. The Finance Ministry clarifies RBI rules on LTV breaches, margin calls, and mandatory auction safeguards.",
+      "image_prompt": "A close-up, high-quality shot of a person's hands carefully holding a traditional gold bangle, with a blurred, modern bank office background. The lighting is warm and professional, highlighting the texture of the jewellery. A digital tablet in the background displays a generic, clean financial chart showing a slight downward trend, representing market fluctuations. The image should look like a professional editorial photograph for a financial news publication.",
+      "image_alt": "Person holding gold jewellery in a bank office setting to discuss loan collateral.",
+      "html_body": "<p>Gold loan borrowers across the country have recently expressed concerns regarding the security of their pledged jewellery, particularly as fluctuations in gold prices have led to instances where lenders demand additional collateral or threaten to auction assets. In response to these concerns raised in the Lok Sabha, the Ministry of Finance issued two formal clarifications on 21 December 2026 regarding the regulatory landscape and the protections available to borrowers.</p>\n<div class=\"skt-quick-takeaway\">\n    <strong>Quick Takeaway</strong>\n    <ul>\n        <li>The Ministry of Finance has confirmed that lenders must maintain prescribed Loan-to-Value (LTV) ratios throughout the entire tenure of a gold loan.</li>\n        <li>Remedies for LTV breaches, such as margin calls or requests for additional collateral, are determined by individual lender policies and signed agreements.</li>\n        <li>The RBI mandates that auctions of pledged jewellery should be a last resort, with lenders required to follow strict communication and grievance redressal protocols.</li>\n    </ul>\n</div>\n<h2>Regulatory Framework for Gold Loan-to-Value Ratios</h2>\n\n<p>The core of the current regulatory environment rests on the Loan-to-Value (LTV) ratio, which defines the loan amount as a percentage of the market value of the pledged gold. According to the Ministry of Finance, the RBI\u2019s Lending Against Gold and Silver Collateral Directions, 2025, issued on 6 June 2025, explicitly requires lenders to ensure that the prescribed LTV ratio is maintained for the entire duration of the loan. This requirement was subsequently integrated into the RBI Master Direction on NBFC \u2013 Credit Facilities on 28 November 2025.</p>\n\n<p>The practical implication of this rule becomes evident when market prices for gold decline. If a borrower secures a loan at an 85% LTV limit, meaning a \u20b985,000 loan against gold valued at \u20b91 lakh, a drop in the gold's market value to \u20b990,000 pushes the LTV to 94.4%. Because the lender is obligated to maintain the ratio, a decline in collateral value often triggers a margin call, where the lender requests that the borrower provide additional gold or cash to restore the original LTV balance.</p>\n\n<h2>Lender Policies and RBI Recovery Guidelines</h2>\n\n<p>While the regulatory requirement to maintain LTV ratios is firm, the specific methods for addressing a breach are not uniform. The government clarified that there is no single, RBI-mandated remedy for every instance of an LTV breach. Instead, the specific steps taken by a lender, such as the timeline for providing additional security or the conditions under which an auction may be initiated, are governed by the lender's internal credit policy and the specific terms of the loan agreement signed by the borrower.</p>\n\n<p>Despite this flexibility, the RBI has provided clear guidance to non-banking financial companies (NBFCs) to exercise caution. The central bank has advised lenders to adopt a calibrated approach when dealing with borrowers who face LTV breaches. This includes providing adequate time for the borrower to arrange for additional security. The RBI emphasizes that the auction of pledged jewellery should be treated only as a last resort after all other options have been exhausted.</p>\n\n<h2>Safeguards and Grievance Redressal</h2>\n\n<p>The RBI\u2019s Responsible Business Conduct Directions establish several mandatory safeguards to protect borrowers before any auction process begins. Lenders are required to maintain transparent communication with borrowers in their preferred language and must provide full disclosure of all applicable charges at the start of the loan. Furthermore, the rules mandate that lenders return the pledged gold within seven working days of the loan being fully repaid. If a lender fails to meet this deadline, the borrower is entitled to compensation of \u20b95,000 per day.</p>\n\n<p>Data presented in the Lok Sabha highlights the scale of these recovery activities. Between April and September 2026, public sector banks issued 53,406 margin-call notices and 12,111 auction notices. For context, during the entire 2026 fiscal year, these institutions issued 21,083 margin-call notices and 67,388 auction notices. The government has confirmed that there are currently no proposals to amend these existing gold loan regulations.</p>\n\n<p>For borrowers who believe their lender has acted unfairly or failed to follow prescribed conduct, the government points to established dispute resolution channels. Borrowers are encouraged to first utilize the internal grievance redressal mechanism of their specific bank or NBFC. If the issue remains unresolved, they may file a formal complaint under the RBI Integrated Ombudsman Scheme, 2021.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
+      "style_problems_left": [
+        "stock phrase: furthermore,"
+      ],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/money/personal-finance/gold-loan-borrowers-rbi-rules-on-ltv-breaches-additional-gold-pledges-and-auction-of-pledged-jewellery-explained-11797930078389.html",
+      "source_title": "Gold loan borrowers: RBI rules on LTV breaches, additional gold pledges and auction of pledged jewellery explained",
+      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+      "official_source_label": "e-paper",
+      "sources": [
+        {
+          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+          "label": "e-paper"
+        }
+      ],
+      "reference_text": "Gold loan borrowers have faced concerns over lenders asking them to pledge additional gold or risk an auction of their existing jewellery following fluctuations in gold prices and breaches of the loan-to-value (LTV) ratio.\nSeveral lenders, including Bajaj Finance and other non-banking financial companies (NBFCs), have been in the spotlight over such notices to borrowers.\nThe issue was raised in the Lok Sabha, with MPs seeking clarity on whether NBFCs can demand additional gold during the loan tenure and auction pledged jewellery if borrowers fail to meet LTV requirements.\nIn two separate replies on 21 December, the Ministry of Finance clarified the regulatory position, the safeguards available to gold loan borrowers and whether the government plans to change the existing RBI rules.\nThe Finance Ministry clarified that Clause 20 of the RBI's Lending Against Gold and Silver Collateral Directions, 2025, issued on 6 June 2025, requires lenders to maintain the prescribed LTV ratio throughout the loan tenure. The provision was later incorporated into the RBI Master Direction on NBFC \u2013 Credit Facilities issued on 28 November 2025.\nLTV refers to the loan amount as a percentage of the value of pledged gold. When gold prices fall, the collateral value declines, potentially pushing the LTV above the permitted limit and prompting lenders to seek additional security.\nFor example, at an 85% LTV limit, a borrower can get a maximum loan of \u20b985,000 against gold valued at \u20b91 lakh. If the gold's value falls to \u20b990,000, the same loan would represent an LTV of 94.4%.\nFor consumption loans, the prescribed LTV limits are:\nFor income-generating loans, lenders determine the applicable LTV.\nThe government clarified that remedial measures for an LTV breach are determined by the lender's internal policy and the loan agreement signed with the borrower.\nThe RBI has not prescribed one uniform remedy for every LTV breach. However, it has advised NBFCs to adopt a calibrated approach, give borrowers time to provide additional security and resort to auctions only as a last option.\nPublic sector banks (PSBs) issued 12,111 auction notices and 53,406 margin-call notices between April and September 2026. In comparison, they issued 67,388 auction notices and 21,083 margin-call notices during the whole of FY26, according to data shared in the Lok Sabha.\nThe RBI's Responsible Business Conduct Directions for banks and NBFCs prescribe several safeguards before pledged jewellery is auctioned.\nThese include:\nLenders must communicate in the borrower's chosen language and disclose all charges upfront. They must also return pledged gold within seven working days of full repayment, failing which borrowers are entitled to \u20b95,000 per day as compensation.\nThe government said there is no proposal to amend existing gold loan rules. LTV breach remedies continue to be governed by lenders' internal credit policies and loan agreements.\nThe RBI is monitoring NBFC gold loan portfolios and has advised responsible recovery practices. If you face issues due to a lender's conduct, you can approach your bank's grievance redressal mechanism or file a complaint under the RBI Integrated Ombudsman Scheme, 2021.\nDisclaimer: This is for informational purposes only. Consult your lender for advice specific to your situation.\nSheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-related updates. She focuses on simplifying complex financial concepts and presenting them in a clear, reader-friendly manner, thereby helping audiences better understand investment trends, personal finance, and market developments. Her writing focuses on making finance more accessible to everyday readers while maintaining clarity, accuracy, and relevance. <br><br> She holds a degree in Economics (Hons.) along with an MBA in Finance, which has helped her develop a strong foundation in financial analysis, market understanding, and business reporting. Before joining journalism, she worked with finance and broking firms, where she closely followed market developments, investment strategies, and evolving industry trends. This practical exposure strengthened her understanding of financial markets. She has also written content across multiple formats and platforms, including YouTube, LinkedIn, and Instagram. <br><br> Over time, she has developed expertise in covering market-linked stories, investor-focused topics, and regulatory updates in a simplified yet informative style. She also enjoys reading and listening to Hindi poetry, reflecting her appreciation for literature and creative expression beyond the world of markets and numbers.",
+      "format_used": "practical guide",
+      "source_word_count": 703,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: ['stock phrase: furthermore,']",
+      "copied sentence structure from source (2 sentences)"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-22T10:32:36.546330+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "MeitY warns users against suspicious OTP and login approval scams to prevent online financial fraud",
+      "category": "Tech",
+      "platform": "general",
+      "discover_angle": "With rising digital fraud in India, this advisory from the Ministry of Electronics and IT (MeitY) directly addresses a common security vulnerability that affects every smartphone user, creating high urgency and utility.",
+      "primary_keyword": "MeitY OTP scam warning",
+      "secondary_keywords": [
+        "online safety tips India",
+        "login approval fraud",
+        "how to stay safe from cyber fraud",
+        "MeitY cyber security advisory"
+      ],
+      "labels": [
+        "Tech",
+        "Cyber Security",
+        "Online Safety"
+      ],
+      "key_facts": [
+        "MeitY has issued a formal warning regarding suspicious login approval requests.",
+        "Users are advised never to approve notifications they did not initiate.",
+        "The ministry emphasizes that OTP secrecy is not the only layer of defense against modern account takeovers."
+      ],
+      "source_title": "Think OTP secrecy guarantees online safety? MeitY warns of suspicious login approval requests &amp; risks users should know",
+      "source_url": "https://www.livemint.com/technology/think-otp-secrecy-guarantees-online-safety-meity-warns-of-suspicious-login-approval-requests-risks-users-should-kn-11797933836157.html",
+      "fingerprint": "9e3148dee67dac5f",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "MeitY Warns: Don't Approve Unexpected Login Requests to Stop Fraud",
+      "slug": "meity-warns-login-approval-scams",
+      "search_description": "MeitY warns that keeping your OTP private is not enough to secure accounts. Learn why approving unexpected login requests can lead to financial fraud.",
+      "image_prompt": "A close-up of a smartphone screen held by a person in an office, displaying a suspicious, unsolicited 'Login Approval Request' notification. The background is a blurred, modern Indian workspace with soft, neutral lighting. The image focuses on the critical decision point of the screen, emphasizing the danger of blindly tapping 'Approve'. High contrast, professional editorial photography style, realistic skin textures, no text or logos.",
+      "image_alt": "Smartphone screen showing an unexpected login approval request notification.",
+      "html_body": "<p>Keeping your One-Time Password (OTP) private has long been the standard advice for securing digital accounts. However, the Ministry of Electronics and Information Technology (MeitY) is now warning users that this practice alone is not a complete guarantee of online safety. In a recent cybersecurity advisory, the ministry highlighted a specific risk involving login approval requests that users may receive without initiating them.</p>\n<h2>MeitY warning on unauthorized login approvals</h2>\n<p>The ministry noted that cybercriminals often obtain login credentials through methods such as data breaches or phishing. Once they have a password, they may attempt to access an account from an external device. If the account is set up to require manual approval for new sign-ins, the user may receive a notification on their phone. MeitY warns that approving these requests without verifying their origin essentially grants attackers access to the account, bypassing the need for an OTP.</p>\n<p>Through its official X account, the ministry questioned the belief that account security is guaranteed solely by not sharing OTPs. Its response was that this is not always the case. The advisory stated that unexpected login approval requests can be risky and urged users to avoid approving any prompt they did not personally trigger. The ministry's guidance is clear: if you did not initiate the request, you should not approve it.</p>\n<h2>Risks of ignoring authentication prompts</h2>\n<p>Login approval notifications are intended to add a layer of security, but they can be compromised if a user approves them without checking the context. Repeated or sudden notifications can indicate that an unauthorized party is attempting to use compromised credentials to gain entry. By approving such requests, the user may inadvertently complete the attacker's authentication process, effectively authorizing someone else's access to their private data.</p>\n<h2>Recommended security practices for digital accounts</h2>\n<p>To maintain account security, MeitY suggests several defensive measures. Beyond being cautious with login prompts, users should never share passwords or authentication codes with anyone. The ministry also recommends using strong, unique passwords for different accounts and enabling multi-factor authentication wherever it is available. Furthermore, users should regularly check their account activity and sign out of any unfamiliar devices. If a user suspects that an account has been accessed without their permission, the ministry advises that they should change their password immediately.</p>",
+      "style_problems_left": [
+        "stock phrase: furthermore,"
+      ],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/technology/think-otp-secrecy-guarantees-online-safety-meity-warns-of-suspicious-login-approval-requests-risks-users-should-kn-11797933836157.html",
+      "source_title": "Think OTP secrecy guarantees online safety? MeitY warns of suspicious login approval requests &amp; risks users should know",
+      "official_source_url": "",
+      "official_source_label": "",
+      "sources": [],
+      "reference_text": "Not sharing your One-Time Password (OTP) is one of the basic rules of online security. But does that mean your digital accounts are completely safe? The Ministry of Electronics and Information Technology (MeitY) says not necessarily.\nIn a fresh cybersecurity warning, the ministry has drawn attention to another security risk that users may overlook: approving login requests they did not initiate.\nA person trying to access your account may already have obtained your login credentials. If an approval notification then appears on your phone and you accept it without checking, you could end up authorising an unfamiliar login yourself.\nMeitY flagged this risk in a post on its official X account, reminding users that keeping OTPs private is not the only precaution needed to secure online accounts.\n\"OTP share nahi kiya, toh account 100% safe?\" the ministry asked, questioning whether not disclosing an OTP is enough to guarantee account security.\nIts answer was clear: \"Not always.\"\nMeitY pointed out that approving unexpected login requests without checking them can also compromise account security.\n\"Unexpected login approval requests ko bina check kiye approve karna bhi risky ho sakta hai,\" it said.\nThe ministry's advice was equally direct: \"Request aapne nahi ki? Approve mat kijiye.\"\nNot sharing an OTP does not necessarily prevent unauthorised access to an online account. Cybercriminals may obtain a user's password through phishing, data breaches or other deceptive methods and then attempt to log in from another device. If the account owner receives an authentication prompt and approves it unknowingly, the attacker may gain access without ever asking for the OTP.\nLogin approval notifications are designed to provide an additional layer of security by asking users to confirm sign-in attempts. However, approving a request that the user did not initiate could effectively authorise someone else's access.\nRepeated or unexpected login prompts could indicate that someone is attempting to access an account using compromised credentials. Users who approve such requests without checking them may unintentionally defeat this security measure.\nUsers should never approve a login request unless they have initiated it themselves. They should also:\n-Reject unfamiliar login approval notifications.\n-Never share OTPs, passwords or authentication codes with anyone.\n-Use strong, unique passwords for different accounts.\n-Enable multi-factor authentication wherever available.\n-Check account activity and sign out of unfamiliar devices.\n-Change passwords immediately if they suspect unauthorised access.",
+      "format_used": "source-matched structure",
+      "source_word_count": 388,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: ['stock phrase: furthermore,']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-22T10:32:43.952909+00:00"
   }
 ]
