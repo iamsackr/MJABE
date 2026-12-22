@@ -1,64 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 4,
-      "topic": "Google's new AI Mode in Search strategy vs OpenAI and Meta",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "Google is changing how we use AI in search, directly competing with OpenAI's agents. Readers are curious about how these AI tools will change their daily browsing and search experience compared to ChatGPT.",
-      "primary_keyword": "Google AI Mode in Search",
-      "secondary_keywords": [
-        "Google vs OpenAI AI agents",
-        "future of AI search",
-        "Meta Muse AI",
-        "OpenAI Dots"
-      ],
-      "labels": [
-        "Tech",
-        "Artificial Intelligence",
-        "Google"
-      ],
-      "key_facts": [
-        "Google is focusing on connected apps within its AI Mode in Search",
-        "OpenAI is pursuing a path of wider autonomy with its 'Dots' project",
-        "Meta is developing its own AI agent strategy under the name 'Muse'",
-        "The race for personal AI agents is intensifying among major tech giants"
-      ],
-      "source_title": "Google charts a different course in the personal AI agents race",
-      "source_url": "https://www.hindustantimes.com/business/google-charts-a-different-course-in-the-personal-ai-agents-race-101797941744848.html",
-      "fingerprint": "5688441a581fc1ec",
-      "category_fallback": false
-    },
-    "article": {
-      "title": "Google Integrates 8 Apps into AI Search to Compete with OpenAI and Meta",
-      "slug": "google-connected-apps-ai-mode-search",
-      "search_description": "Google has launched Connected Apps for AI Search in India, allowing users to interact with services like Swiggy and Canva directly within conversations.",
-      "image_prompt": "A modern, minimalist office workspace featuring a high-end smartphone on a clean wooden desk. The phone screen displays a vibrant Google interface with an AI chat window showing app icons for services like Swiggy, Canva, and YouTube Music. The background is soft-focus, highlighting a professional, tech-forward environment. Natural afternoon light streams across the desk surface, creating a realistic and premium aesthetic. No text on the screen, focus on the clean, integrated app icons.",
-      "image_alt": "A smartphone showing the Google AI interface with integrated app icons on a wooden desk.",
-      "html_body": "<p>Google has officially initiated the rollout of Connected Apps for AI Mode within Google Search and the Gemini app in India. This update introduces a new layer of functionality, enabling users to integrate eight specific services directly into their AI-driven interactions. The primary objective of this development is to facilitate a more continuous, action-oriented experience where users can handle everyday tasks, such as ordering groceries, scheduling home services, or managing creative projects, without leaving the AI interface.</p>\n<h2>Supported Services and Integration Mechanics</h2>\n<p>The initial phase of this rollout supports a diverse range of platforms, including quick commerce providers bigbasket, Swiggy Instamart, and Zepto. Additionally, the integration extends to the home and personal care services platform Urban Company, creative tools Canva and Adobe, and entertainment or wellness services like YouTube Music and Calm. Google has noted that while Calm is currently available within AI Mode, integration for the Gemini app is scheduled to follow.</p>\n<p>According to Google India, the interaction process is designed to be straightforward. Users can access these tools by typing the \"@\" symbol to trigger a suggestions menu, or by explicitly naming the service within their prompt. For instance, users can mention Canva or YouTube Music directly to initiate tasks. These features are currently available in English for users on both Android and iOS devices.</p>\n<h2>Google\u2019s Strategy for Task-Specific AI</h2>\n<p>This implementation signals a shift in how Google envisions the role of personal AI agents. The company is positioning its AI Mode as a central hub for user-directed, task-specific actions. Compared to the broader autonomy offered by competitors, Google\u2019s current approach maintains a more defined scope, focusing on limited autonomy where the user remains in direct control of each step of the process.</p>\n<h2>Competitive Landscape: OpenAI and Meta</h2>\n<p>The race to define the personal AI agent market has intensified as companies adopt varying strategies regarding autonomy and accessibility. OpenAI\u2019s Dots, which became available to ChatGPT Plus subscribers on December 2, represent a more expansive model. These agents are equipped with their own cloud computing resources and browser access, allowing them to perform recurring background tasks such as tracking price fluctuations or managing complex travel bookings.</p>\n<p>Meta has taken a different route with the launch of its Muse personal AI agent in India. Meta\u2019s strategy emphasizes deep local integration, partnering with a wide array of services including Zomato, Blinkit, Swiggy, MakeMyTrip, ixigo, BookMyShow, District, Urban Company, and Practo. A significant component of the Meta rollout is the availability of Muse directly within WhatsApp, which removes the friction of requiring users to install a standalone application.</p>\n<p>While all three companies share the goal of normalizing the delegation of tasks to artificial intelligence, their business models differ. Google provides these Connected Apps features without requiring an additional subscription. In contrast, Meta Muse offers a free tier for users, while OpenAI\u2019s Dots remain restricted to those with a premium subscription.</p>",
-      "style_problems_left": [
-        "stock phrase: additionally,"
-      ],
-      "has_source": true,
-      "source_url": "https://www.hindustantimes.com/business/google-charts-a-different-course-in-the-personal-ai-agents-race-101797941744848.html",
-      "source_title": "Google charts a different course in the personal AI agents race",
-      "official_source_url": "",
-      "official_source_label": "",
-      "sources": [],
-      "reference_text": "Vishal Mathur is Technology Editor for Hindustan Times. When not making sense of technology, he often searches for an elusive analog space in a digital world.\nGoogle charts a different course in the personal AI agents race\nGoogle bets on connected apps within the AI Mode in Search, while OpenAI Dots and Meta Muse pursue a path of wider autonomy\nThe last few weeks of 2026 are setting the stage for what could be an interesting battle for consumer artificial intelligence (AI) in India next year. After OpenAI made its personal AI agents, called Dots, accessible to more ChatGPT subscribers earlier this month, and Meta launched its Muse personal AI agent in India last week, Google is unlocking Connected Apps to AI Mode in Google Search as well as the Gemini app in India. These are integrations for eight apps and services that consumers may already be using regularly.\nThe underlying theme for all three AI companies is the same\u2014getting consumers comfortable with the idea of delegation. There is a cost difference too, with Google enabling these features without any additional subscription while Meta Muse has a free tier, whereas OpenAI Dots require a premium subscription.\nGoogle's integrations, which are rolling out in English for now across Android phones and Apple iPhones, include quick commerce platforms bigbasket, Swiggy Instamart and Zepto, home and the personal care services platform Urban Company, creative platforms Canva and Adobe, as well as YouTube Music and Calm. The latter is available in AI Mode for now, with Gemini app integration to follow.\n\u201cTo use Connected Apps in AI Mode in Google Search, type @ to select a supported app from the suggestions menu or write the app in your prompt in case of Canva and YouTube Music. In the Gemini app, you can connect your favorite apps in your Connected Apps settings, or bring them into your chat by typing @ mention or writing the app into your prompt,\u201d Google India explains in a statement.\nThis marks a fundamental change in how Google wants users to experience personal AI agents, and also how users interact with AI Mode in Search\u2014a continuous conversation will be the place for all actions. Be it search for recipes, switching to a quick commerce app to order groceries, creating a music playlist or booking a home cleaning service.\nGoogle\u2019s approach to this agentic AI feature is one that is user-directed, task-specific personal AI agent with limited autonomy, particularly when compared with OpenAI Dots and Meta\u2019s Muse agents. The latter, are more elaborate AI agents for personal usage, automating more steps than Google is allowing in this implementation.\nOpenAI's Dots, which became available to ChatGPT Plus subscribers globally on December 2, have a much wider remit. Every Dot has access to its own cloud computer and browser, and can undertake recurring tasks in the background. You could, for instance, delegate the responsibility of keeping track of price fluctuations for something you intend to buy, or manage travel bookings.\nMeta, meanwhile, has placed greater emphasis on localising Muse for Indian consumers. It debuts in India brand partners across integrations and supported websites, including Zomato, Blinkit, Swiggy, MakeMyTrip, ixigo, BookMyShow, District, Urban Company and Practo. There is also the potentially significant advantage of Muse being available within WhatsApp, negating the need for a consumer to download another app.",
-      "format_used": "straight news brief",
-      "source_word_count": 555,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['stock phrase: additionally,']"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-22T12:43:41.810902+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 1,
       "topic": "NTA initiates search for CBT agencies for NEET-UG 2027 amid exam security overhaul",
       "category": "Tech",
@@ -175,5 +117,69 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-22T12:44:04.948717+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 4,
+      "topic": "Tripura High Court ruling on family pension rights for unmarried daughters despite sibling objections",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "This addresses a high-anxiety financial concern for thousands of Indian families regarding pension eligibility and inheritance rights, offering a clear legal precedent that cuts through family disputes.",
+      "primary_keyword": "unmarried daughter family pension rules",
+      "secondary_keywords": [
+        "Tripura High Court pension judgment",
+        "Central Civil Services Pension Rules 2027",
+        "family pension eligibility criteria",
+        "pension rights for unmarried daughters"
+      ],
+      "labels": [
+        "Finance",
+        "Sarkari Yojana",
+        "Legal News"
+      ],
+      "key_facts": [
+        "Tripura High Court clarified that unmarried daughters are entitled to family pension under Rule 54(6)(iii) of the CCS (Pension) Rules.",
+        "The ruling confirms that sibling objections cannot override the statutory right of an unmarried daughter to receive the pension.",
+        "This judgment provides a critical legal precedent for dependents navigating government pension disputes across India."
+      ],
+      "source_title": "Can unmarried daughter get 'family pension' despite siblings' objections? Tripura High Court answers in key ruling",
+      "source_url": "https://www.livemint.com/money/can-unmarried-daughter-get-family-pension-despite-siblings-objections-tripura-high-court-answers-in-key-ruling-11797947133962.html",
+      "fingerprint": "c6e161601a115a4a",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Tripura HC: Siblings Cannot Block Unmarried Daughter's Family Pension",
+      "slug": "tripura-high-court-unmarried-daughter-pension",
+      "search_description": "The Tripura High Court has ruled that an unmarried daughter's right to family pension cannot be denied due to objections raised by her married siblings.",
+      "image_prompt": "A professional, photorealistic scene of an Indian government office interior with a stack of official pension documents resting on a polished wooden desk. In the background, out-of-focus, a legal courtroom setting with warm, ambient lighting. The atmosphere is serious and institutional. High resolution, cinematic depth of field, professional photography style, focusing on the paperwork which symbolizes legal clarity and individual rights.",
+      "image_alt": "Official legal documents representing pension rights on a wooden desk in a government office.",
+      "html_body": "<p>The Tripura High Court has issued a ruling affirming that an unmarried daughter maintains a legal right to receive a family pension, regardless of any opposition voiced by her siblings. Justice Biswajit Palit, who presided over the matter, emphasized that administrative authorities possess no legal grounds to withhold pension benefits from a claimant who satisfies the established eligibility criteria.</p>\n<h2>Legal Dispute Over Pension Eligibility</h2>\n<p>The litigation centered on a 54-year-old petitioner, the daughter of a deceased police constable who passed away in 1978. Following the constable's death, his widow had been the recipient of the family pension. Upon the subsequent death of her mother, the petitioner initiated the process to have the pension transferred into her own name. To substantiate her claim, she provided the authorities with a suite of required documentation, including a Survival Certificate, a Dependency Certificate, and an Unmarried Certificate.</p>\n<p>Despite these filings, the authorities declined to process the transfer, citing objections raised by two of the petitioner's married sisters. Although the petitioner\u2019s brother did not oppose the request, the administrative body maintained that the dissent from the sisters served as a sufficient barrier to the release of the funds. This refusal prompted the petitioner to seek judicial intervention in the High Court to secure her entitlement.</p>\n<h2>High Court Interpretation of Pension Rules</h2>\n<p>During the proceedings, the court examined the provisions of Rule 54(6)(iii) of the Central Civil Services (Pension) Rules. This regulation outlines the conditions under which an unmarried daughter is entitled to receive a family pension. The court observed that the petitioner was the sole unmarried daughter of the deceased government employee. In contrast, her two sisters were married and resided at their respective matrimonial homes, while her brother lived elsewhere.</p>\n<p>Justice Palit observed that the familial status of the siblings did not impact the petitioner\u2019s standing under the law. The court clarified that the internal objections raised by siblings cannot be utilized as a valid justification for denying a pension to a claimant who otherwise fulfills the requirements mandated by the rules. In its ruling, the court stated that there was no scope for the respondent authority to deny the pension in favor of the petitioner given her specific circumstances.</p>\n<h2>Directive for Pension Disbursement</h2>\n<p>Following the conclusion of the arguments, the Tripura High Court directed the relevant authorities to finalize the transfer and release the pension payments. The court set a strict timeline for this action, ordering that the disbursement must be completed within three months of the judgment. This decision reinforces the principle that administrative pension processes must adhere strictly to the eligibility criteria defined by the Central Civil Services (Pension) Rules rather than the personal preferences or objections of family members.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
+      "style_problems_left": [
+        "repeated sentence openings: ['the court']"
+      ],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/money/can-unmarried-daughter-get-family-pension-despite-siblings-objections-tripura-high-court-answers-in-key-ruling-11797947133962.html",
+      "source_title": "Can unmarried daughter get 'family pension' despite siblings' objections? Tripura High Court answers in key ruling",
+      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+      "official_source_label": "e-paper",
+      "sources": [
+        {
+          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+          "label": "e-paper"
+        }
+      ],
+      "reference_text": "The Tripura High Court has ruled that an unmarried daughter is entitled to family pension even if her siblings voice disapproval, observing, \"there is no scope on the part of the respondent-Authority to deny family pension in favour of the petitioner,\" according to LiveLaw.\nThe court, presided over by Justice Biswajit Palit, was hearing a plea filed by the 54-year-old daughter of a deceased constable, who passed away in 1978.\nThe petitioner had approached the High Court after the authorities refused to grant her the pension due to an objection raised by her two married sisters.\nAfter the death of the petitioner's father, his widow had been claiming her deceased husband's pension. However, a few years later, the wife also died, following which the petitioner sought the release of the pension in her name.\nShe requested the authorities to transfer the amount to her account and also obtained a Survival Certificate, Dependency Certificate and Unmarried Certificate to prove her eligibility for the family pension.\nHowever, the authorities asked her to produce No-Objection Certificates from her siblings. Her brother expressed no objection, but her two married sisters objected to the release of the pension in her favour.\nThe authorities later informed her that her pension claim could not be processed due to the objections raised by her siblings. Following this, she approached the High Court, seeking directions to ensure the release of her family pension.\nThe court referred to Rule 54(6)(iii) of the Central Civil Services (Pension) Rules, which states that an unmarried daughter is entitled to family pension \u201cuntil she attains the age of 21 years or until she gets married, whichever is earlier,\" Live Law reported.\nThe court noted that the petitioner was the only unmarried daughter of the deceased government employee. Her two sisters were married and living separately at their matrimonial homes, while her brother also lived elsewhere.\nIt further clarified that objections raised by siblings cannot be a reason to deny family pension when the claimant fulfils the eligibility conditions under the applicable rules.\nThe authorities were directed to release the pension within three months of the judgment.\n\u201cSo, after hearing both the sides, it appears that since the petitioner is the only unmarried daughter of the deceased and the mother of the petitioner is also no more and respondent Nos.6 and 7, i.e. the sisters of the petitioner, are married and staying at their matrimonial home and residing separately, and the brother is also residing outside, so, there is no scope on the part of the respondent-Authority to deny family pension in favour of the petitioner.\u201d\nKanishka Singharia is a Senior Content Producer at Mint with a passion for news, trends, and the stories shaping the digital world. She specialises in spotting viral narratives by constantly tracking social media platforms and turning them into engaging, reader-friendly stories. Her work ranges from fast-paced breaking updates to sensitive human-interest features, blending speed with clarity. <br><br> With over four years of experience in news and trend reporting, Kanishka has worked with leading organisations such as Hindustan Times and Times Now. She moves seamlessly between profiling business leaders and telling the stories of everyday people, covering national developments just as effortlessly as the memes and conversations that dominate online culture. <br><br> She also reports on real estate developments and civic challenges in major urban hubs like Bengaluru, Delhi, and Gurugram. Her coverage frequently explores the struggles of startup founders, inspiring journeys of CEOs, and the experiences of candidates dealing with the complexities of visa processes. <br><br> Kanishka holds an undergraduate degree in Journalism from Delhi University and a diploma from the Indian Institute of Mass Communication. Rarely offline, she spends much of her time scrolling through X, LinkedIn, Reddit, Instagram, and Facebook in search of the next big story. When she finally logs off, she enjoys binge-watching shows and exploring cafes in pursuit of good food and better conversations.",
+      "format_used": "straight news brief",
+      "source_word_count": 650,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short",
+      "unresolved style problems: [\"repeated sentence openings: ['the court']\"]",
+      "copied sentence structure from source (2 sentences)"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-22T14:32:31.639403+00:00"
   }
 ]
