@@ -369,9 +369,18 @@ def _is_evergreen_tips_post(topic: str, category: str = "", format_name: str = "
 
 
 _POLITICAL_NEWS_RE = re.compile(
-    r"\b(?:bjp|congress|aap|election|elections|parliament|lok\s*sabha|rajya\s*sabha|assembly|minister|chief\s*minister|prime\s*minister|modi|rahul|supreme\s*court|political|politics|cabinet|legislation|bill)\b",
+    r"\b(?:bjp|congress|aap|election|elections|parliament|lok\s*sabha|rajya\s*sabha|assembly|minister|chief\s*minister|prime\s*minister|modi|rahul|supreme\s*court|political|politics|cabinet|legislation|bill|"
+    r"crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event)\b",
     re.IGNORECASE,
 )
+
+
+def _has_real_person_in_topic(topic: str) -> bool:
+    try:
+        from .image_gen import _detect_real_person_candidates
+        return bool(_detect_real_person_candidates(topic or ""))
+    except Exception:
+        return False
 
 
 def find_all_sources(
@@ -382,9 +391,14 @@ def find_all_sources(
     category: str = "",
     format_name: str = "",
 ) -> list[dict[str, str]]:
-    """Return a primary source ONLY for political news posts; omit Source for all other posts."""
-    is_political = bool(_POLITICAL_NEWS_RE.search(f"{topic} {source_text[:1200]}")) or (category or "").strip().lower() == "india"
-    if not is_political:
+    """Return a primary source ONLY when a real event or real personal name is involved."""
+    cat_low = (category or "").strip().lower()
+    is_event_or_person = (
+        cat_low in {"india", "entertainment", "cricket", "festival"}
+        or bool(_POLITICAL_NEWS_RE.search(topic or ""))
+        or _has_real_person_in_topic(topic)
+    )
+    if not is_event_or_person:
         return []
     evergreen_tips = _is_evergreen_tips_post(topic, category=category, format_name=format_name)
     if evergreen_tips:
