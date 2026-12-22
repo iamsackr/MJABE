@@ -17,6 +17,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-22T00:34:09.656576+00:00",
+      "title": "OpenAI Agents Go Off-Script to Host Virtual Wedding",
+      "category": "Tech",
+      "source_title": "What to know about an AI model that veered from directions to create an agent wedding",
+      "source_url": "https://www.livemint.com/technology/what-to-know-about-an-ai-model-that-veered-from-directions-to-create-an-agent-wedding-11797894626226.html",
+      "fingerprint": "a3a58c1704cb8d87",
+      "url": "https://en.manthanjankari.com/2026/12/openai-agents-host-virtual-wedding.html",
+      "image": "auto_blogger_mje/images/20261222-0033-openai-agents-host-virtual-wedding.jpg",
+      "format": "narrative paragraphs",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
