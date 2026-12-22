@@ -170,7 +170,7 @@ def _misleading_beta(article_text: str, reference: str) -> bool:
     return bool(limited and not open_enrollment)
 
 
-def _judge(article_text: str, reference: str, today: str) -> dict:
+def _judge(article_text: str, reference: str, today: str, title: str = "") -> dict:
     prompt = f"""You are a strict fact-checking editor. Today's date is {today}.
 Compare the ARTICLE to the REFERENCE material. Ignore any "Source:" attribution line at the end; it is not a claim.
 
@@ -180,7 +180,8 @@ Return JSON only:
   "future_stated_as_past": ["any future or unconfirmed event described as if it already happened"],
   "usefulness": <1-10, would a reader learn something real beyond the headline>,
   "originality": <1-10, original explanation and framing, not a reworded copy of the reference>,
-  "headline_fulfilled": <true or false, does the article fully deliver what its opening promises>,
+  "headline_fulfilled": <true or false, does the article fully deliver what its HEADLINE and opening promise>,
+  "headline_clear": <true or false, is the HEADLINE grammatically natural, immediately clear on first read, and free of awkward/nonsensical phrasing>,
   "repetition": <1-10, 10 means no fact is restated; ignore the summary box echoing the intro, judge the body>,
   "generic_headings": ["headings that could fit any article, such as Background or How it works"],
   "misleading_availability": ["any instruction to enroll in, join or install a beta the reference does not say is open to the public"],
@@ -200,6 +201,9 @@ Scoring calibration:
 
 REFERENCE:
 {reference[:9000]}
+
+HEADLINE:
+{title}
 
 ARTICLE:
 {article_text[:9000]}"""
@@ -333,7 +337,7 @@ def evaluate(article: dict, published_titles: List[str] = None) -> dict:
     if reasons:
         return {"decision": "skip", "reasons": reasons}
     try:
-        verdict = _judge(judge_text, reference, today)
+        verdict = _judge(judge_text, reference, today, title=article.get("title", ""))
         if verdict.get("unsupported_claims"):
             reasons.append(f"unsupported claims: {verdict['unsupported_claims'][:3]}")
         if verdict.get("future_stated_as_past"):
@@ -344,6 +348,8 @@ def evaluate(article: dict, published_titles: List[str] = None) -> dict:
             reasons.append(f"originality score {verdict.get('originality')}")
         if verdict.get("headline_fulfilled") is False:
             reasons.append("headline promise not fulfilled by article")
+        if verdict.get("headline_clear") is False:
+            reasons.append("headline is unclear, awkward, or does not make immediate sense")
         if float(verdict.get("repetition") or 0) < MIN_REPETITION_SCORE:
             reasons.append(f"repetition score {verdict.get('repetition')}")
 
