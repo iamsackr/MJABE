@@ -8,6 +8,7 @@ Fixes from the 18-Dec-2026 log:
   instead of trying 10+ Gemini models again and again.
 """
 
+import inspect
 import json
 import os
 import re
@@ -60,6 +61,48 @@ _FALLBACK_PROVIDERS = [
     ),
 ]
 
+
+_AI_USAGE_LOG: list[dict] = []
+
+
+def _infer_caller_step() -> str:
+    for frame in inspect.stack()[2:]:
+        mod = frame.frame.f_globals.get("__name__", "").rsplit(".", 1)[-1]
+        fn = frame.function
+        if mod != "gemini_client" and fn not in ("<module>", "generate_text"):
+            return f"{mod}.{fn}"
+    return "unknown"
+
+
+def record_ai_usage(step: str, provider: str, model: str, elapsed_s: float = 0.0, status: str = "ok") -> None:
+    _AI_USAGE_LOG.append({
+        "step": step or "unknown",
+        "provider": provider,
+        "model": model,
+        "elapsed_s": round(elapsed_s, 1),
+        "status": status,
+    })
+
+
+def print_ai_summary() -> None:
+    print("\n================ AI USAGE SUMMARY ================")
+    if not _AI_USAGE_LOG:
+        print("No AI provider calls recorded in this run.")
+        print("==================================================\n")
+        return
+    print(f"{'#':<3} {'Step':<34} {'Provider':<11} {'Model':<34} {'Time':<7} {'Status'}")
+    for idx, row in enumerate(_AI_USAGE_LOG, 1):
+        print(f"{idx:<3} {row['step'][:34]:<34} {row['provider'][:11]:<11} {row['model'][:34]:<34} {row['elapsed_s']:<6.1f}s {row['status']}")
+    print("==================================================\n")
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_path:
+        try:
+            with open(summary_path, "a", encoding="utf-8") as fh:
+                fh.write("\n### AI Usage Summary\n\n| # | Step | Provider | Model | Time | Status |\n|---|---|---|---|---|---|\n")
+                for idx, row in enumerate(_AI_USAGE_LOG, 1):
+                    fh.write(f"| {idx} | {row['step']} | {row['provider']} | {row['model']} | {row['elapsed_s']:.1f}s | {row['status']} |\n")
+        except Exception:
+            pass
 
 def get_api_key() -> str:
     key = (os.environ.get("GEMINI_API_KEY") or "").strip()
@@ -236,7 +279,7 @@ def _looks_broken(text, response_mime_type):
     return ""
 
 
-def _try_fallback_providers(prompt, system_instruction, temperature, response_mime_type, max_output_tokens=3072):
+def _try_fallback_providers(prompt, system_instruction, temperature, response_mime_type, max_output_tokens=3072, step_name=""):
     """Try Groq, then NVIDIA, then OpenRouter. Return text or None.
 
     429 handling: Groq free tier is 8K tokens/minute, so most 429s clear in
@@ -334,6 +377,7 @@ def _try_fallback_providers(prompt, system_instruction, temperature, response_mi
                             _DEAD_PROVIDER_MODELS.add(tag)
                             break
                         print(f"[llm] Generated via {provider} ({model})")
+                        record_ai_usage(step_name or _infer_caller_step(), provider, model, status="ok")
                         return text
                     break
                 except requests.RequestException as exc:
@@ -355,9 +399,12 @@ def generate_text(
     model: str = GEMINI_TEXT_MODEL,
     max_retries: int = 2,
     max_output_tokens: int | None = None,
+    step_name: str = "",
 ) -> str:
     """Call Gemini with smart fallback, then free Groq/NVIDIA/OpenRouter."""
     global _DISCOVERED_MODEL
+    _t0 = time.time()
+    _step = step_name or _infer_caller_step()
     api_key = get_api_key()
     if max_output_tokens is None:
         max_output_tokens = 2048 if response_mime_type == "application/json" else 3072
@@ -423,6 +470,7 @@ def generate_text(
                 if not text:
                     raise RuntimeError(f"Gemini returned empty text: {data}")
                 _DISCOVERED_MODEL = active_model
+                record_ai_usage(_step, "gemini", active_model, time.time() - _t0, "ok")
                 return text
             except requests.RequestException as exc:
                 last_err = exc
@@ -430,7 +478,7 @@ def generate_text(
                     time.sleep(2 * attempt)
 
     # Gemini quota finished / models dead: use free fallback providers.
-    text = _try_fallback_providers(prompt, system_instruction, temperature, response_mime_type, max_output_tokens)
+    text = _try_fallback_providers(prompt, system_instruction, temperature, response_mime_type, max_output_tokens, step_name=_step)
     if text:
         return text
 
@@ -457,10 +505,12 @@ def generate_text(
             text = "".join(p.get("text", "") for p in parts).strip()
             if text:
                 _DISCOVERED_MODEL = active_model
+                record_ai_usage(_step, "gemini", active_model, time.time() - _t0, "ok")
                 return text
         except Exception as exc:
             last_err = exc
 
+    record_ai_usage(_step, "none", "exhausted", time.time() - _t0, "failed")
     raise LLMProvidersExhausted(
         f"All LLM providers failed. Gemini: {last_err}. "
         "Check GROQ_API_KEY / NVIDIA_API_KEY / OPENROUTER_API_KEY in GitHub Secrets."

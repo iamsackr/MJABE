@@ -740,7 +740,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        print_ai_summary()
     if not _PUBLISHED_THIS_RUN and "--dry-run" not in sys.argv:
         # Truthful status: no post went out, so the run is NOT a success.
         # Exit 3 (not 1) tells the workflow "do not retry immediately and
