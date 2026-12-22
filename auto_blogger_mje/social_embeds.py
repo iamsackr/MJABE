@@ -368,6 +368,14 @@ def _is_evergreen_tips_post(topic: str, category: str = "", format_name: str = "
     return False
 
 
+_STRICT_POLITICAL_RE = re.compile(
+    r"\b(?:bjp|congress|aap|tmc|trinamool|left\s+front|cpm|cpi|dmk|aiadmk|shiv\s+sena|ncp|rjd|jdu|election|elections|"
+    r"parliament|lok\s*sabha|rajya\s*sabha|assembly|vidhan\s*sabha|minister|chief\s*minister|prime\s*minister|"
+    r"cabinet|government|opposition|ruling\s+party|political|politics|legislation|bill|modi|rahul\s+gandhi|"
+    r"amit\s+shah|mamata|yogi|kejriwal|supreme\s*court|high\s*court|rally|protest)\b",
+    re.IGNORECASE,
+)
+
 _POLITICAL_NEWS_RE = re.compile(
     r"\b(?:bjp|congress|aap|election|elections|parliament|lok\s*sabha|rajya\s*sabha|assembly|minister|chief\s*minister|prime\s*minister|modi|rahul|supreme\s*court|political|politics|cabinet|legislation|bill|"
     r"crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event)\b",
@@ -391,14 +399,9 @@ def find_all_sources(
     category: str = "",
     format_name: str = "",
 ) -> list[dict[str, str]]:
-    """Return a primary source ONLY when a real event or real personal name is involved."""
-    cat_low = (category or "").strip().lower()
-    is_event_or_person = (
-        cat_low in {"india", "entertainment", "cricket", "festival"}
-        or bool(_POLITICAL_NEWS_RE.search(topic or ""))
-        or _has_real_person_in_topic(topic)
-    )
-    if not is_event_or_person:
+    """Return a primary source ONLY for political articles (never for non-political articles)."""
+    is_political = bool(_STRICT_POLITICAL_RE.search(f"{topic or ''} {(source_text or '')[:400]}"))
+    if not is_political:
         return []
     evergreen_tips = _is_evergreen_tips_post(topic, category=category, format_name=format_name)
     if evergreen_tips:

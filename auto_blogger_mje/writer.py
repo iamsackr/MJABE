@@ -613,6 +613,39 @@ def build_seo_slug(article: dict, topic_plan: dict, source_url: str = "") -> str
     return translit or "manthan-jankari-update"
 
 
+def _strip_copied_source_attributions(html: str) -> str:
+    """Remove any source-article bylines, 'Source Attribution:', 'Reporting by ...', or 'Source:' lines."""
+    if not html:
+        return ""
+    # Remove full paragraphs that are source attributions or reporter bylines copied from source text
+    para_pat = re.compile(
+        r"(?is)<p[^>]*>\s*(?:<strong[^>]*>)?\s*(?:"
+        r"source\s+attribution\s*:|"
+        r"sources?\s*:|"
+        r"(?:additional\s+)?reporting\s+by\b|"
+        r"reported\s+by\b|"
+        r"written\s+by\b|"
+        r"edited\s+by\b|"
+        r"story\s+by\b|"
+        r"(?:with\s+)?inputs\s+from\b|"
+        r"courtesy\s*:"
+        r").*?</p>\s*"
+    )
+    cleaned = para_pat.sub("", html)
+    # Remove inline parenthetical or trailing reporter credits inside paragraphs
+    cleaned = re.sub(
+        r"(?is)\s*\((?:with\s+inputs\s+from|reporting\s+by|courtesy)\s+[^)]{2,80}\)",
+        "",
+        cleaned,
+    )
+    cleaned = re.sub(
+        r"(?is)(?:\s|\n)*(?:source\s+attribution\s*:|(?:additional\s+)?reporting\s+by)\s+[^<\n]{2,120}[.!]?",
+        "",
+        cleaned,
+    )
+    return cleaned.strip()
+
+
 def _source_line(source_url_or_list, source_title: str = "") -> str:
     """Build a multi-source attribution line (news agency, cited links, brand X/YouTube)."""
     if isinstance(source_url_or_list, list):
@@ -1174,12 +1207,8 @@ def write_humanized_article(topic_plan: dict, recent_formats=None, recent_summar
     if _source_word_count(source_text) < _THIN_SOURCE_WORDS:
         html = _trim_html_to_words(html, 580)
 
-    # Strip any trailing news-article Source: line; only append official primary statement if found.
-    html = re.sub(
-        r"(?is)<p[^>]*>\s*(?:<strong>)?\s*source\s*:.*?</p>\s*$",
-        "",
-        html,
-    ).strip()
+    # Strip any copied source attributions / bylines / Source: lines; only append source_line for political articles.
+    html = _strip_copied_source_attributions(html)
     if source_line:
         html += "\n" + source_line
     if not summary_label:

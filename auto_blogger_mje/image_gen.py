@@ -654,6 +654,25 @@ _NON_PERSON_PROPER = {
 }
 
 
+_HEADLINE_NON_NAME_WORDS = {
+    "claims", "claim", "says", "said", "gave", "gives", "give", "false", "hope",
+    "selectors", "selector", "reveals", "reveal", "shares", "share", "reacts", "react",
+    "slams", "slam", "wins", "win", "loses", "lose", "hits", "hit", "drops", "drop",
+    "gets", "get", "makes", "make", "takes", "take", "joins", "join", "leaves", "leave",
+    "retires", "retire", "announces", "announce", "confirms", "confirm", "denies", "deny",
+    "warns", "warn", "urges", "urge", "asks", "ask", "tells", "tell", "calls", "call",
+    "names", "name", "picks", "pick", "snubs", "snub", "backs", "back", "faces", "face",
+    "enters", "enter", "exits", "exit", "returns", "return", "breaks", "break", "sets", "set",
+    "after", "before", "amid", "over", "under", "into", "from", "with", "for", "and", "the",
+    "test", "comeback", "match", "series", "team", "squad", "coach", "captain", "report",
+    "reports", "update", "updates", "news", "watch", "video", "viral", "photos", "pics",
+    "big", "huge", "major", "new", "latest", "first", "last", "next", "former", "ahead",
+    "why", "how", "what", "when", "where", "who", "here", "check", "know", "amidst",
+    "against", "versus", "between", "during", "about", "around", "near", "today", "tomorrow",
+    "links", "link", "preliminary", "probe", "excessive", "fatal", "speeding", "likely", "caused",
+}
+
+
 def _detect_real_person_candidates(text: str) -> list[str]:
     """Detect real public figure names from Hindi or English text (ordered by appearance)."""
     found: list[str] = []
@@ -670,13 +689,29 @@ def _detect_real_person_candidates(text: str) -> list[str]:
         if en_name not in found:
             found.append(en_name)
 
-    # Match 2-3 word capitalized English names (e.g. Sidharth Shukla, Qazi Touqeer, Virat Kohli)
-    for m in re.finditer(r"\b([A-Z][a-z]{1,15}(?:\s+[A-Z][a-z]{1,15}){1,2})\b", raw):
-        cand = m.group(1).strip()
-        if cand.lower() in _NON_PERSON_PROPER:
-            continue
-        if cand not in found:
-            found.append(cand)
+    # Match capitalized English name tokens (including 2-letter initials like MS Dhoni, KL Rahul)
+    # and stop at headline verbs/prepositions so Title Case headlines do not swallow verbs.
+    tokens = re.findall(r"[A-Za-z0-9'-]+|[^A-Za-z0-9\s]+", raw)
+    cur: list[str] = []
+
+    def _flush_cur():
+        if 2 <= len(cur) <= 3:
+            cand = " ".join(cur).strip()
+            if cand.lower() not in _NON_PERSON_PROPER and cand not in found:
+                found.append(cand)
+        elif len(cur) > 3:
+            cand = " ".join(cur[:2]).strip()
+            if cand.lower() not in _NON_PERSON_PROPER and cand not in found:
+                found.append(cand)
+        cur.clear()
+
+    for tok in tokens:
+        is_cap_name = bool(re.match(r"^(?:[A-Z][a-z]{1,15}|[A-Z]{2,3})$", tok))
+        if is_cap_name and tok.lower() not in _HEADLINE_NON_NAME_WORDS:
+            cur.append(tok)
+        else:
+            _flush_cur()
+    _flush_cur()
 
     # Also extract Hindi 2-word person names near role prefixes or connectors (से, तक, और, ने, को, बनाम)
     hi_skip = {
@@ -991,17 +1026,21 @@ def _fetch_source_article_image(source_url: str) -> Image.Image | None:
         resp = requests.get(url, headers=headers, timeout=15)
         if resp.status_code != 200:
             return None
-        html_txt = resp.text[:150000]
+        html_txt = resp.text[:250000]
         patterns = [
-            r'<meta[^>]+property=["\x27]og:image["\x27][^>]+content=["\x27]([^"\x27]+)["\x27]',
-            r'<meta[^>]+content=["\x27]([^"\x27]+)["\x27][^>]+property=["\x27]og:image["\x27]',
-            r'<meta[^>]+name=["\x27]twitter:image["\x27][^>]+content=["\x27]([^"\x27]+)["\x27]',
-            r'<meta[^>]+content=["\x27]([^"\x27]+)["\x27][^>]+name=["\x27]twitter:image["\x27]',
+            r'<meta[^>]+property=["\x27]og:image(?::secure_url)?["\x27][^>]+content=["\x27]([^"\x27]+)["\x27]',
+            r'<meta[^>]+content=["\x27]([^"\x27]+)["\x27][^>]+property=["\x27]og:image(?::secure_url)?["\x27]',
+            r'<meta[^>]+name=["\x27]twitter:image(?::src)?["\x27][^>]+content=["\x27]([^"\x27]+)["\x27]',
+            r'<meta[^>]+content=["\x27]([^"\x27]+)["\x27][^>]+name=["\x27]twitter:image(?::src)?["\x27]',
+            r'<link[^>]+rel=["\x27]image_src["\x27][^>]+href=["\x27]([^"\x27]+)["\x27]',
+            r'"image"\s*:\s*(?:\[\s*)?"(https?://[^"]+)"',
         ]
         cand_urls: list[str] = []
         for pat in patterns:
             for m in re.finditer(pat, html_txt, re.IGNORECASE):
                 u = m.group(1).strip().replace("&amp;", "&")
+                if u.startswith("//"):
+                    u = "https:" + u
                 if u.startswith("http") and u not in cand_urls:
                     cand_urls.append(u)
         for img_u in cand_urls:
@@ -1170,60 +1209,34 @@ def _extract_event_complement_query(title: str, prompt: str) -> tuple[str, list[
         if hi_word in raw_title and en_word.lower() not in [m.lower() for m in mapped_terms]:
             mapped_terms.append(en_word)
 
+    # Exclude primary person name tokens & generic headline verbs so we only split 50/50
+    # when the title genuinely mentions another distinct event/entity word.
+    person_words: set[str] = set()
+    for cand in _detect_real_person_candidates(raw_title):
+        for w in cand.lower().split():
+            person_words.add(w)
+
     en_tokens = re.findall(r"[A-Za-z0-9]{3,}", raw_title)
     concrete = [
         t for t in en_tokens
         if t.lower() not in _TITLE_STOPWORDS
+        and t.lower() not in _HEADLINE_NON_NAME_WORDS
+        and t.lower() not in person_words
         and not re.match(r"^\d+(?:gb|mb|tb|kb|mah|mp|hz|km|rs)?$", t, re.I)
     ]
 
-    # Prefer concrete nouns from title; fallback to prompt only if title had none (e.g. pure Hindi title)
     terms = mapped_terms + [t for t in concrete if t.lower() not in [m.lower() for m in mapped_terms]]
-    if not terms and prompt:
-        p_tokens = re.findall(r"[A-Za-z0-9]{3,}", prompt)
-        terms = [t for t in p_tokens if t.lower() not in _TITLE_STOPWORDS][:4]
+    if len(terms) < 2:
+        # No distinct secondary event word in title -> keep full clean source image
+        return "", []
 
     query = " ".join(terms[:5]).strip()
-    required = [t.lower() for t in terms[:3] if len(t) >= 3]
+    required = [t.lower() for t in terms[:2] if len(t) >= 3]
     return query, required
 
 
-def _add_related_inset_overlay(
-    base_img: Image.Image,
-    title: str,
-    prompt: str,
-    source_host: str = "",
-) -> Image.Image:
-    """When title names multiple concrete event elements, pair source image 50/50 with a strictly title-matched photo."""
-    exclude_domains = [source_host] if source_host and "news.google.com" not in source_host else None
-    query, required_terms = _extract_event_complement_query(title, prompt)
-    if not query or not required_terms:
-        return base_img
-
-    # Require concrete subject match so we NEVER paste an unrelated stock photo
-    comp_pil = _fetch_bing_photo(
-        query,
-        min_w=480,
-        min_h=300,
-        required_terms=required_terms[:2],
-        exclude_domains=exclude_domains,
-        require_all_terms=False,
-    )
-    if comp_pil is None:
-        return base_img
-
-    print(f"[image_gen] Paired source event image 50/50 with title-matched photo ('{query[:40]}').")
-    return _compose_split_discover_1200x675(base_img, comp_pil)
-
-
-def _clean_source_thumbnail(
-    src_pil: Image.Image,
-    slug: str,
-    title: str = "",
-    prompt: str = "",
-    source_host: str = "",
-) -> Image.Image:
-    """Remove source media logos/watermarks/tickers, add related secondary visual, and enhance cleanly."""
+def _remove_source_logos(src_pil: Image.Image) -> Image.Image:
+    """Remove source media logos, watermarks, corner badges, and news tickers from a real photograph."""
     cleaned_pil = None
     try:
         api_key = get_api_key()
@@ -1241,20 +1254,61 @@ def _clean_source_thumbnail(
         print(f"[image_gen] Gemini source-photo clean skipped: {exc}")
 
     if cleaned_pil is None:
-        # Deterministic margin trim: removes typical corner channel logos (left/right/top) and bottom news tickers
+        # Deterministic margin trim: removes typical corner channel logos (top/left/right) and bottom news tickers
         w, h = src_pil.size
-        left = int(w * 0.07)
-        right = int(w * 0.93)
-        top = int(h * 0.04)
-        bottom = int(h * 0.89)
+        left = int(w * 0.08)
+        right = int(w * 0.92)
+        top = int(h * 0.07)
+        bottom = int(h * 0.88)
         if (right - left) >= 400 and (bottom - top) >= 225:
             cleaned_pil = src_pil.convert("RGB").crop((left, top, right, bottom))
         else:
             cleaned_pil = src_pil.convert("RGB")
         print("[image_gen] Applied margin-trim + editorial clean to source event photo.")
+    return cleaned_pil
 
+
+def _add_related_inset_overlay(
+    base_img: Image.Image,
+    title: str,
+    prompt: str,
+    source_host: str = "",
+) -> Image.Image:
+    """When title names another distinct event word/entity, pair source image 50/50 with a cleaned matching photo."""
+    exclude_domains = [source_host] if source_host and "news.google.com" not in source_host else None
+    query, required_terms = _extract_event_complement_query(title, prompt)
+    if not query or not required_terms:
+        return base_img
+
+    comp_pil = _fetch_bing_photo(
+        query,
+        min_w=480,
+        min_h=300,
+        required_terms=required_terms[:2],
+        exclude_domains=exclude_domains,
+        require_all_terms=False,
+    )
+    if comp_pil is None:
+        return base_img
+
+    comp_pil = _remove_source_logos(comp_pil)
+    print(f"[image_gen] Paired source event image 50/50 with title-matched photo ('{query[:40]}').")
+    return _compose_split_discover_1200x675(base_img, comp_pil)
+
+
+def _clean_source_thumbnail(
+    src_pil: Image.Image,
+    slug: str,
+    title: str = "",
+    prompt: str = "",
+    source_host: str = "",
+    allow_split: bool = True,
+) -> Image.Image:
+    """Remove source media logos/watermarks/tickers, optionally add 50/50 event visual, and enhance cleanly."""
+    cleaned_pil = _remove_source_logos(src_pil)
     img = _fit_discover_1200x675(cleaned_pil)
-    img = _add_related_inset_overlay(img, title=title, prompt=prompt, source_host=source_host)
+    if allow_split:
+        img = _add_related_inset_overlay(img, title=title, prompt=prompt, source_host=source_host)
     return _apply_original_editorial_edits(img, slug)
 
 
@@ -1282,26 +1336,6 @@ def generate_discover_image(
         if cand not in person_candidates:
             person_candidates.append(cand)
 
-    # Tier 0-Split: If title/prompt mentions 2+ people, fetch top 2 real photos and build 50/50 split-screen
-    if len(person_candidates) >= 2:
-        fetched_people: list[tuple[str, Image.Image]] = []
-        for person_name in person_candidates[:4]:
-            p_pil = _fetch_real_person_photo(person_name)
-            if p_pil is not None:
-                fetched_people.append((person_name, p_pil))
-            if len(fetched_people) == 2:
-                break
-        if len(fetched_people) == 2:
-            img = _compose_split_discover_1200x675(fetched_people[0][1], fetched_people[1][1])
-            img = _apply_original_editorial_edits(img, slug)
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(
-                    f"[image_gen] Saved 50/50 split real-person thumbnail: "
-                    f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
-                )
-                return out_path
-
     # Tier 0A: Use cleaned source event photograph for event/news categories (politics/India,
     # entertainment, cricket, festival) OR when a named person or real-world event is in the title.
     # For Tech, Health, Finance, Tips, etc. without a person/event, skip straight to AI generation.
@@ -1328,10 +1362,31 @@ def generate_discover_image(
                 print(f"[image_gen] Saved cleaned source event thumbnail ({category or 'news'}): {out_path.name}")
                 return out_path
 
+    # Tier 0-Split: If title/prompt mentions 2+ people, fetch top 2 real photos and build 50/50 split-screen
+    if len(person_candidates) >= 2:
+        fetched_people: list[tuple[str, Image.Image]] = []
+        for person_name in person_candidates[:4]:
+            p_pil = _fetch_real_person_photo(person_name)
+            if p_pil is not None:
+                fetched_people.append((person_name, p_pil))
+            if len(fetched_people) == 2:
+                break
+        if len(fetched_people) == 2:
+            img = _compose_split_discover_1200x675(fetched_people[0][1], fetched_people[1][1])
+            img = _apply_original_editorial_edits(img, slug)
+            if _is_meaningful_image(img):
+                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                print(
+                    f"[image_gen] Saved 50/50 split real-person thumbnail: "
+                    f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
+                )
+                return out_path
+
     # Tier 0B: Single named public figure -> pair 50/50 with strictly title-matched scene or clean portrait
     for person_name in person_candidates[:2]:
         person_pil = _fetch_real_person_photo(person_name)
         if person_pil is not None:
+            person_pil = _remove_source_logos(person_pil)
             scene_query, scene_req = _extract_event_complement_query(title, prompt)
             scene_pil = None
             if scene_query and scene_req:
@@ -1343,6 +1398,7 @@ def generate_discover_image(
                     exclude_domains=exclude_domains,
                 )
             if scene_pil is not None:
+                scene_pil = _remove_source_logos(scene_pil)
                 img = _compose_split_discover_1200x675(person_pil, scene_pil)
                 mode = "50/50 person+title scene"
             else:
@@ -1353,6 +1409,44 @@ def generate_discover_image(
                 img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
                 print(f"[image_gen] Saved original-edited {mode} image for {person_name}: {out_path.name}")
                 return out_path
+
+    # Tier 0C: For real-person or real-event posts, NEVER fall back to AI image generation.
+    # Search web photos for the exact person/event, remove any source logos, and use it.
+    if cat_low in event_categories or has_event_or_person:
+        web_query = (
+            f"{person_candidates[0]} {title}".strip()
+            if person_candidates
+            else re.sub(r"[\u0900-\u097F]+", " ", title or prompt or "").strip() or title or prompt
+        )
+        req_terms = (
+            [w.lower() for w in person_candidates[0].split() if len(w) >= 3][:2]
+            if person_candidates
+            else [w.lower() for w in re.findall(r"[A-Za-z0-9]{3,}", web_query)][:2]
+        )
+        web_pil = _fetch_bing_photo(
+            web_query,
+            min_w=500,
+            min_h=300,
+            required_terms=req_terms or None,
+            exclude_domains=exclude_domains,
+            require_all_terms=bool(person_candidates),
+        )
+        if web_pil is not None:
+            img = _clean_source_thumbnail(
+                web_pil,
+                slug,
+                title=title,
+                prompt=prompt,
+                source_host=source_host,
+                allow_split=True,
+            )
+            if _is_meaningful_image(img):
+                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                print(f"[image_gen] Saved cleaned web photo for real person/event (no AI): {out_path.name}")
+                return out_path
+        raise RuntimeError(
+            "Real person/event image lookup failed (source + web); refusing to generate AI person/event image."
+        )
 
     img_bytes = None
     full_prompt = _build_rich_visual_prompt(prompt, title, platform)
