@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from typing import List, Set
+from urllib.parse import parse_qs, quote_plus, urlparse
 import requests
 
 from .config import (
@@ -153,7 +154,82 @@ def fetch_google_news_rss() -> List[TrendCandidate]:
     return items
 
 
+def _unwrap_bing_news_url(link: str) -> str:
+    if "bing.com/news/apiclick" in (link or ""):
+        qs = parse_qs(urlparse(link).query)
+        real = (qs.get("url") or [""])[0]
+        if real.startswith("http"):
+            return real
+    return link
+
+
+_CATEGORY_SEARCH_QUERIES_HI = {
+    "India": "India big news today hindi OR mausam alert OR railway update",
+    "Finance": "RBI UPI EPFO DA hike 8th pay commission bank rule India hindi",
+    "Gold Silver": "aaj ka sona chandi bhav gold silver rate today India hindi",
+    "Sarkari Yojana": "PM Kisan ladli behna awas ration card sarkari yojana hindi",
+    "Jobs": "sarkari naukri railway SSC UPSC police bharti vacancy hindi",
+    "Education": "board exam result admit card NEET JEE scholarship India hindi",
+    "Auto": "new bike car SUV electric scooter launch India mileage hindi",
+    "Tech": "5G smartphone launch Jio Airtel BSNL plan WhatsApp AI India hindi",
+    "Cricket": "Team India cricket IPL match Virat Kohli Rohit Sharma hindi",
+    "Entertainment": "Bollywood movie box office OTT release Netflix Prime hindi",
+    "Lifestyle": "lifestyle travel home tips India hindi",
+    "Health": "health tips yoga diet bimari ilaj India hindi",
+    "Festival": "rashifal ekadashi purnima festival date muhurat India hindi",
+}
+
+_CATEGORY_SEARCH_QUERIES_EN = {
+    "India": "India breaking policy Vande Bharat IMD weather alert",
+    "Finance": "RBI UPI EPFO 8th Pay Commission income tax gold silver India",
+    "Tech": "5G smartphone India Jio Airtel iPhone AI launch",
+    "Auto": "Tata Mahindra Maruti SUV electric scooter launch India",
+    "Cricket": "Team India cricket IPL BCCI Virat Kohli Rohit Sharma",
+    "Careers": "IT hiring India TCS Infosys UPSC SSC NEET exam result",
+    "Entertainment": "Bollywood OTT release Netflix Prime JioHotstar box office India",
+    "Lifestyle": "health fitness sleep diet travel lifestyle trends India",
+}
+
+
+def fetch_category_search_news(categories: List[str] | None = None) -> List[TrendCandidate]:
+    """Search live top & latest articles for target categories via Bing News RSS (direct URLs).""" 
+    items: List[TrendCandidate] = []
+    qmap = _CATEGORY_SEARCH_QUERIES_HI if "en" == "hi" else _CATEGORY_SEARCH_QUERIES_EN
+    mkt = "hi-IN" if "en" == "hi" else "en-IN"
+    cats = [c for c in (categories or []) if c in qmap][:3]
+    if not cats:
+        cats = list(qmap.keys())[:3]
+    for cat in cats:
+        q = quote_plus(qmap[cat])
+        feed_url = f"https://www.bing.com/news/search?q={q}&format=rss&mkt={mkt}"
+        try:
+            resp = requests.get(feed_url, headers=_HEADERS, timeout=20)
+            resp.raise_for_status()
+            root = ET.fromstring(resp.content)
+            for item in root.findall("./channel/item")[:10]:
+                title = (item.findtext("title") or "").strip()
+                raw_link = (item.findtext("link") or "").strip()
+                link = _unwrap_bing_news_url(raw_link)
+                pub = (item.findtext("pubDate") or "").strip()
+                desc = _clean_html_text(item.findtext("description") or "")
+                if title and link.startswith("http"):
+                    items.append(
+                        TrendCandidate(
+                            title=title,
+                            url=link,
+                            source=urlparse(link).netloc or "Bing News",
+                            summary=desc[:400],
+                            published=pub,
+                            score=9 + _politics_penalty(f"{title} {desc}"),
+                        )
+                    )
+        except Exception as exc:
+            print(f"[trends] Category search warning ({cat}): {exc}")
+    return items
+
+
 def fetch_google_trends_rss() -> List[TrendCandidate]:
+    """Fetch Google Trends / Discover India RSS and extract real publisher article URLs.""" 
     items: List[TrendCandidate] = []
     for feed_url in GOOGLE_TRENDS_RSS_FEEDS:
         try:
@@ -161,22 +237,43 @@ def fetch_google_trends_rss() -> List[TrendCandidate]:
             resp.raise_for_status()
             root = ET.fromstring(resp.content)
             for item in root.findall("./channel/item")[:25]:
-                title = (item.findtext("title") or "").strip()
-                link = (item.findtext("link") or "").strip()
+                trend_title = (item.findtext("title") or "").strip()
                 pub = (item.findtext("pubDate") or "").strip()
                 desc = _clean_html_text(item.findtext("description") or "")
-                # Also inspect ht:news_item_title if present
-                news_titles = " ".join(
-                    (el.text or "") for el in item.iter() if el.tag.endswith("news_item_title")
-                )
-                combined = f"{title} {desc} {news_titles}"
-                if title and _matches_niche(combined):
+                news_items = [el for el in item.iter() if el.tag.endswith("news_item")]
+                added_real = False
+                for ni in news_items[:2]:
+                    ni_title = ""
+                    ni_url = ""
+                    ni_snippet = ""
+                    ni_source = ""
+                    for child in ni:
+                        if child.tag.endswith("news_item_title"): ni_title = (child.text or "").strip()
+                        elif child.tag.endswith("news_item_url"): ni_url = (child.text or "").strip()
+                        elif child.tag.endswith("news_item_snippet"): ni_snippet = _clean_html_text(child.text or "")
+                        elif child.tag.endswith("news_item_source"): ni_source = (child.text or "").strip()
+                    if ni_title and ni_url.startswith("http"):
+                        combined = f"{trend_title} {ni_title} {ni_snippet}"
+                        sc = 8 if _matches_niche(combined) else 6
+                        items.append(
+                            TrendCandidate(
+                                title=ni_title,
+                                url=ni_url,
+                                source=f"Google Discover ({ni_source or 'Trends IN'})",
+                                summary=(ni_snippet or desc or trend_title)[:400],
+                                published=pub,
+                                score=sc + _politics_penalty(combined),
+                            )
+                        )
+                        added_real = True
+                if not added_real and trend_title and _matches_niche(f"{trend_title} {desc}"):
+                    link = (item.findtext("link") or "").strip()
                     items.append(
                         TrendCandidate(
-                            title=title,
+                            title=trend_title,
                             url=link,
                             source="Google Trends",
-                            summary=(news_titles or desc)[:400],
+                            summary=desc[:400],
                             published=pub,
                             score=2,
                         )
@@ -330,12 +427,14 @@ def collect_candidates(
     excluded_titles: Set[str],
     excluded_hashes: Set[str],
     excluded_urls: Set[str] | None = None,
+    target_categories: List[str] | None = None,
 ) -> List[TrendCandidate]:
     """Gather, deduplicate, and filter trending candidates (prefer <=1h, max 2h, never yesterday)."""
     raw = (
-        fetch_x_trending_tech()
-        + fetch_direct_tech_rss()
+        fetch_category_search_news(target_categories)
         + fetch_google_trends_rss()
+        + fetch_direct_tech_rss()
+        + fetch_x_trending_tech()
         + fetch_google_news_rss()
     )
     norm_excluded = {re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in excluded_titles if t}

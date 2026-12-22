@@ -512,17 +512,6 @@ def main() -> None:
         except Exception as exc:
             print(f"[run] Could not fetch recent Blogger titles (continuing with local history): {exc}")
 
-    print("[run] Fetching live trending topics...")
-    candidates = collect_candidates(
-        excluded_titles=excluded_titles,
-        excluded_hashes=excluded_hashes,
-        excluded_urls=excluded_urls,
-    )
-    print(f"[run] Found {len(candidates)} fresh niche candidates.")
-
-    # Prioritize direct publisher URLs so full source text is available for grounding
-    candidates.sort(key=lambda c: (0 if "news.google.com" in c.url else 1, c.score), reverse=True)
-
     # Ideal category mix for Manthan Jankari (Hindi Discover).
     # Deficit-based: whichever category is furthest below its target share
     # in the last 100 published posts becomes the next target, so the real
@@ -569,6 +558,19 @@ def main() -> None:
         reverse=True,
     )
     target_category = category_order[0]
+
+    print("[run] Fetching live trending topics...")
+    candidates = collect_candidates(
+        excluded_titles=excluded_titles,
+        excluded_hashes=excluded_hashes,
+        excluded_urls=excluded_urls,
+        target_categories=category_order[:3],
+    )
+    print(f"[run] Found {len(candidates)} fresh niche candidates.")
+
+    # Prioritize direct publisher URLs so full source text is available for grounding
+    candidates.sort(key=lambda c: (0 if "news.google.com" in c.url else 1, c.score), reverse=True)
+
     print(
         f"[run] Target category for mix: {target_category} "
         f"(today={today_counts[target_category]}, last {len(recent_cats)} posts: {category_counts})"
