@@ -1266,13 +1266,18 @@ def generate_discover_image(
                 )
                 return out_path
 
-    # Tier 0A: For event/news categories, use the exact source event photograph (cleaned)
-    # and optionally pair 50/50 with a strictly title-matched second visual.
-    event_categories = {
-        "india", "entertainment", "cricket", "lifestyle", "festival",
-        "auto", "tech", "finance", "sarkari yojana", "jobs", "education", "careers",
-    }
-    if source_url and ((category or "").strip().lower() in event_categories or not category):
+    # Tier 0A: Use cleaned source event photograph for event/news categories (politics/India,
+    # entertainment, cricket, festival) OR when a named person or real-world event is in the title.
+    # For Tech, Health, Finance, Tips, etc. without a person/event, skip straight to AI generation.
+    event_categories = {"india", "entertainment", "cricket", "festival"}
+    cat_low = (category or "").strip().lower()
+    has_event_or_person = bool(person_candidates) or bool(
+        re.search(
+            r"(?i)\b(?:crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event)\b",
+            title or "",
+        )
+    )
+    if source_url and (cat_low in event_categories or has_event_or_person):
         src_pil = _fetch_source_article_image(source_url)
         if src_pil is not None:
             img = _clean_source_thumbnail(
