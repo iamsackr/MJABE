@@ -1238,6 +1238,11 @@ def write_humanized_article(topic_plan: dict, recent_formats=None, recent_summar
 
     # Strip any copied source attributions / bylines / Source: lines; only append source_line for political articles.
     html = _strip_copied_source_attributions(html)
+    html = re.sub(
+        r"(?is)<p[^>]*>\s*(?:<[^>]+>\s*)*source\s*(?:</[^>]+>\s*)*:.*?</p>",
+        "",
+        html,
+    ).strip()
     if source_line:
         html += "\n" + source_line
     if not summary_label:
@@ -1401,7 +1406,7 @@ Return only the revised HTML body, without markdown fences or commentary."""
             .replace("&#8212;", ", ")
         )
         rewritten = re.sub(
-            r"(?is)<p[^>]*>\s*(?:<strong>)?\s*source\s*:.*?</p>\s*$",
+            r"(?is)<p[^>]*>\s*(?:<[^>]+>\s*)*source\s*(?:</[^>]+>\s*)*:.*?</p>",
             "",
             rewritten,
         ).strip()
