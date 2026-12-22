@@ -164,7 +164,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { height: 100%; scroll-behavior: smooth; overflow-x: clip; max-width: 100%; }
+    html { height: auto; overflow-x: clip; max-width: 100%; }
     body { font-family: 'Noto Sans Devanagari', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-style: normal; background-color: var(--bg-main); color: var(--text-main); line-height: 1.75; overflow-x: clip; max-width: 100%; top: 0 !important; position: static !important; min-height: 100vh; width: 100%; }
     i[class*="fa-"] { font-style: normal !important; }
     a, a:hover, a:focus, a:active { text-decoration: none !important; color: inherit; }
@@ -1161,7 +1161,6 @@
       #skt-saved-overlay { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
       .skt-compact-card, .blog-card, .tool-card { box-shadow: 0 2px 8px rgba(15,23,42,0.05) !important; }
       .skt-author-avatar { animation: none !important; }
-      footer, #skt-latest-comments-wrap, #skt-home-trending-wrap { content-visibility: auto; contain-intrinsic-size: auto 600px; }
       img { height: auto; }
     }
 
@@ -1258,11 +1257,7 @@
       #skt-post-meta .skt-comment-count { font-size: 0.95rem !important; }
     }
 
-    /* SKT update v19: speed pack, below-fold sections render only when near screen */
-    .home-section, #skt-related-posts, #skt-latest-comments, footer {
-      content-visibility: auto;
-      contain-intrinsic-size: auto 600px;
-    }
+    /* SKT update v19: keep smooth native scroll without mid-scroll layout stalls */
     @media (max-width: 900px) {
       .navbar, .nav-menu { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
     }
@@ -4603,7 +4598,8 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       for (var i = 0; i < mutations.length; i++) {
         var node = mutations[i].target;
         var el = node.nodeType === 1 ? node : node.parentElement;
-        if (el && el.closest && el.closest('.disqus-comment-count')) {
+        if (!el || el.id === 'mj-live-clock-text' || el.id === 'mj-live-clock-bar') continue;
+        if (el.closest && el.closest('.disqus-comment-count')) {
           ccRunning = true;
           try { cleanCounts(); } finally { ccRunning = false; }
           return;
