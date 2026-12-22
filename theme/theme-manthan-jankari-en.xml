@@ -1459,15 +1459,15 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       <label class='menu-toggle' for='mobile-toggle'><i class='fa-solid fa-bars'/></label>
 
       <div class='nav-menu'>
-        <div class='mobile-menu-close' style='display:none;'>
-          <div style='display:flex;align-items:center;gap:10px;'>
-            <span style='display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2563eb,#3b82f6);color:#ffffff;font-size:0.8rem;font-weight:800;letter-spacing:0.03em;'>MJ</span>
-            <div style='display:flex;flex-direction:column;line-height:1.15;'>
-              <span style='font-size:1rem;font-weight:800;color:var(--text-main);'>Explore</span>
-              <span style='font-size:0.7rem;font-weight:600;color:var(--text-muted);'>India &#8226; Finance &#8226; Tech &#8226; Cricket</span>
+        <div class='mobile-menu-close' style='display:none;gap:10px;'>
+          <div style='display:flex;align-items:center;gap:10px;min-width:0;flex:1;'>
+            <span style='display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex-shrink:0;border-radius:10px;background:linear-gradient(135deg,#2563eb,#3b82f6);color:#ffffff;font-size:0.8rem;font-weight:800;letter-spacing:0.03em;'>MJ</span>
+            <div style='display:flex;flex-direction:column;line-height:1.2;min-width:0;'>
+              <span style='font-size:0.98rem;font-weight:800;color:var(--text-main);'>Explore</span>
+              <span style='font-size:0.68rem;font-weight:600;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;'>India &#8226; Finance &#8226; Tech</span>
             </div>
           </div>
-          <button aria-label='Close menu' onclick='closeMobileMenu()' type='button'><i class='fa-solid fa-xmark'/></button>
+          <button aria-label='Close menu' onclick='closeMobileMenu()' style='flex-shrink:0;' type='button'><i class='fa-solid fa-xmark'/></button>
         </div>
         <form action='/search' class='mobile-menu-search' method='get' style='display:none;'>
           <input aria-label='Search articles' name='q' placeholder='Search articles...' required='required' type='search'/>
