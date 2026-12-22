@@ -3238,7 +3238,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
         if (e.published && e.published.$t) {
           var d = new Date(e.published.$t);
           if (!isNaN(d.getTime())) {
-            metaParts.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Kolkata' }) + ', ' + d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST');
+            metaParts.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Kolkata' }) + ', ' + d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }));
           }
         }
         if (e.content && e.content.$t) {
