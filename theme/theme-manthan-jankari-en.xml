@@ -11,7 +11,7 @@
   //<![CDATA[
   (function() {
     function loadAdSense() {
-      if (document.getElementById('skt-adsense-js')) return;
+      if (document.getElementById('skt-adsense-js') || document.querySelector('script[src*="adsbygoogle.js"]')) return;
       var s = document.createElement('script');
       s.id = 'skt-adsense-js';
       s.async = true;
@@ -1159,7 +1159,7 @@
       .navbar { background: #ffffff !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
       .nav-menu { background: #ffffff !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
       #skt-saved-overlay { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
-      .skt-compact-card, .blog-card, .tool-card { box-shadow: 0 2px 8px rgba(15,23,42,0.05) !important; }
+      .skt-compact-card, .blog-card, .tool-card, .mj-featured-tile { box-shadow: none !important; }
       .skt-author-avatar { animation: none !important; }
       img { height: auto; }
     }
@@ -3207,12 +3207,24 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
         }
       }
 
-      function extractEntryThumb(e) {
+      function toFastThumb(u, w) {
+        if (!u) return '';
+        var tw = w || 320;
+        if (/googleusercontent\.com|bp\.blogspot\.com/i.test(u)) {
+          return u.replace(/\/s\d+(-c)?\//, '/w' + tw + '-c/').replace(/=s\d+[^"']*$/, '=w' + tw + '-c');
+        }
+        if (/^https?:\/\//i.test(u) && u.indexOf('wsrv.nl') === -1) {
+          return 'https://wsrv.nl/?url=' + encodeURIComponent(u) + '&w=' + tw + '&output=webp&q=80';
+        }
+        return u;
+      }
+
+      function extractEntryThumb(e, w) {
         if (e.content && e.content.$t) {
           var m = e.content.$t.match(/<img[^>]+src=["']([^"']+)["']/i);
-          if (m && m[1]) return m[1].replace(/\/s\d+(-c)?\//, '/w320-h214-c/').replace(/=s\d+[^"']*$/, '=w320-h214-c');
+          if (m && m[1]) return toFastThumb(m[1], w);
         }
-        return (e['media$thumbnail'] && e['media$thumbnail'].url) ? e['media$thumbnail'].url.replace(/\/s\d+(-c)?\//, '/w320-h214-c/') : '';
+        return (e['media$thumbnail'] && e['media$thumbnail'].url) ? toFastThumb(e['media$thumbnail'].url, w) : '';
       }
 
       function buildCompactArticleCard(e, href) {
@@ -3518,7 +3530,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
                 var fl = (postItem.link || []).find(function(l) { return l.rel === 'alternate'; });
                 if (!fl || !fl.href) return '';
                 var fTitle = (postItem.title && postItem.title.$t) ? postItem.title.$t : '';
-                var fThumb = extractEntryThumb(postItem).replace('/w320-h214-c/', '/w720-h405-c/').replace('=w320-h214-c', '=w720-h405-c');
+                var fThumb = extractEntryThumb(postItem, 640);
                 var fTerms = (postItem.category || []).map(function(c) { return c.term || ''; }).filter(function(t) { return t && t.toLowerCase() !== 'blog'; });
                 var fCat = fTerms.find(function(t) { return fMenuCats.some(function(m) { return m.toLowerCase() === t.toLowerCase(); }); }) || fTerms[0] || '';
                 var fParts = [];
@@ -4150,7 +4162,12 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       s.async = true;
       s.src = 'https://manthanjankari.disqus.com/count.js';
       s.onload = function() {
-        if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+        if (window.DISQUSWIDGETS) {
+        clearTimeout(window.__sktDqTimer);
+        window.__sktDqTimer = setTimeout(function() {
+          if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+        }, 600);
+      }
       };
       document.body.appendChild(s);
     }
@@ -4287,7 +4304,12 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
         metaEl.appendChild(viewEl);
         metaEl.appendChild(makeSaveBtn(cleanUrl, title));
       }
-      if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+      if (window.DISQUSWIDGETS) {
+        clearTimeout(window.__sktDqTimer);
+        window.__sktDqTimer = setTimeout(function() {
+          if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+        }, 600);
+      }
     }
     function scanCards() {
       document.querySelectorAll('.blog-card, .skt-compact-card, .skt-featured-card, .mj-featured-tile').forEach(function(card) {
@@ -4609,7 +4631,12 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
     setTimeout(cleanCounts, 800);
     setTimeout(function() {
       cleanCounts();
-      if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+      if (window.DISQUSWIDGETS) {
+        clearTimeout(window.__sktDqTimer);
+        window.__sktDqTimer = setTimeout(function() {
+          if (window.DISQUSWIDGETS) window.DISQUSWIDGETS.getCount({ reset: true });
+        }, 600);
+      }
     }, 2500);
   })();
   //]]>
