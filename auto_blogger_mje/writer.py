@@ -664,8 +664,10 @@ def _source_line(source_url_or_list, source_title: str = "") -> str:
                 parts.append(
                     f'<a href="{safe_url}" rel="nofollow noopener" target="_blank">{safe_label}</a>'
                 )
+                break
             elif not url:
                 parts.append(safe_label)
+                break
         if not parts:
             return ""
         return f'<p><strong>Source:</strong> {" | ".join(parts)}</p>'
