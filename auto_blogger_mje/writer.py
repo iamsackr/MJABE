@@ -811,15 +811,14 @@ EDITORIAL DECISIONS (perform internally; do not output)
 6. Make sure the headline's promise can be fully delivered by the body.
 
 HEADLINE
-Write one strong, curiosity-led headline, ideally 50-75 characters.
-- Name the subject clearly enough that readers know what the story concerns.
-- Build curiosity around a specific verified detail, consequence, limitation,
-  unexpected development or genuine unanswered question.
+Write ONE punchy, high-CTR Google Discover headline (50-75 characters) in crisp, natural English.
+- Name the exact brand, scheme, person or topic clearly so readers immediately recognize it.
+- Lead with the biggest impact, verified number, rule change, twist or hidden condition so readers want to click.
+- Build a genuine curiosity gap around a specific verified detail, consequence or limitation — never dry/robotic phrasing.
 - Do not copy the source headline or lightly rearrange its wording.
 - Do not use vague clickbait, fake urgency, unsupported superlatives or ALL CAPS.
 - Never promise a setting, warning, feature, price, date or consequence that
   the article does not actually explain.
-- Prefer a specific, credible curiosity gap over a sensational claim.
 
 SEARCH DESCRIPTION
 Write an accurate 135-155 character description, including spaces.

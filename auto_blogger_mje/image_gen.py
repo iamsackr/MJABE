@@ -1125,13 +1125,21 @@ _HI_EVENT_NOUN_MAP = {
 def _extract_event_complement_query(title: str, prompt: str) -> tuple[str, list[str]]:
     """Extract concrete subject keywords from the title so secondary photos strictly match the headline."""
     raw_title = (title or "").strip()
+    combined = f"{raw_title} {prompt or ''}"
+    if re.search(r"(?i)(mobile\s+data|data\s+plan|internet|recharge|telecom|wifi|5g|4g|sim\s+card|jio|airtel|bsnl|vodafone|\bvi\b)", combined):
+        return "5G smartphone mobile internet network", ["smartphone", "mobile", "internet"]
+
     mapped_terms: list[str] = []
     for hi_word, en_word in _HI_EVENT_NOUN_MAP.items():
         if hi_word in raw_title and en_word.lower() not in [m.lower() for m in mapped_terms]:
             mapped_terms.append(en_word)
 
     en_tokens = re.findall(r"[A-Za-z0-9]{3,}", raw_title)
-    concrete = [t for t in en_tokens if t.lower() not in _TITLE_STOPWORDS]
+    concrete = [
+        t for t in en_tokens
+        if t.lower() not in _TITLE_STOPWORDS
+        and not re.match(r"^\d+(?:gb|mb|tb|kb|mah|mp|hz|km|rs)?$", t, re.I)
+    ]
 
     # Prefer concrete nouns from title; fallback to prompt only if title had none (e.g. pure Hindi title)
     terms = mapped_terms + [t for t in concrete if t.lower() not in [m.lower() for m in mapped_terms]]
