@@ -277,8 +277,8 @@ def _extract_cited_sources_from_html(html: str, source_url: str, limit: int = 3)
 
 
 def find_official_primary_source(topic: str, source_url: str = "") -> tuple[str | None, str | None]:
-    """Prefer official company statement/tweet; fall back to the most trusted third-party outlet."""
-    # 1. Check official links inside the source article first
+    """Prefer primary/cited source referenced inside the news article; fall back to the source article itself."""
+    # 1. Check official or cited external source links inside the source article first
     if source_url and "news.google.com" not in source_url:
         try:
             resp = requests.get(source_url, headers=_HEADERS, timeout=12)
@@ -288,6 +288,10 @@ def find_official_primary_source(topic: str, source_url: str = "") -> tuple[str 
                     if _is_official_primary_url(u):
                         label = "Official Statement on X" if ("x.com/" in u or "twitter.com/" in u) else (_outlet_label_from_url(u) or "Official Announcement")
                         return u, label
+                cited = _extract_cited_sources_from_html(resp.text, source_url, limit=1)
+                if cited:
+                    cu, clbl = cited[0]
+                    return cu, (clbl or _outlet_label_from_url(cu) or "Primary Source")
         except Exception:
             pass
 
