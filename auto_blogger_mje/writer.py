@@ -1118,11 +1118,12 @@ def write_humanized_article(topic_plan: dict, recent_formats=None, recent_summar
         source_text = ""
     if len(source_text) < 450 or _source_word_count(source_text) < 300:
         # Source was blocked/too thin: search for the same story title and pick the top latest readable article
+        from urllib.parse import quote_plus as _qp
         from .trends import _scrape_bing_news_html
         _q_title = (source_title if source_title != "Original source" else "") or (topic_plan.get("topic") or "")
         if _q_title:
             _mkt = "hi-IN" if "en" == "hi" else "en-IN"
-            _alts = _scrape_bing_news_html(_up.quote_plus(_q_title[:120]), _mkt, topic_plan.get("category") or "News")
+            _alts = _scrape_bing_news_html(_qp(_q_title[:120]), _mkt, topic_plan.get("category") or "News")
             for _alt in _alts:
                 if not _alt.url or _alt.url.rstrip("/") == source_url.rstrip("/"):
                     continue
