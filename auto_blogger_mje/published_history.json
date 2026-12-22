@@ -53,6 +53,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-22T04:31:50.735884+00:00",
+      "title": "Preliminary Probe Links Fatal Delhi DTC Bus Crash to Excessive Speeding",
+      "category": "India",
+      "source_title": "Speeding likely caused Delhi DTC bus crash that killed 8, preliminary probe shows",
+      "source_url": "https://www.hindustantimes.com/india-news/dtc-bus-crash-sangam-vihar-delhi-police-preliminary-probe-indicates-speeding-by-driver-sanjay-101797870655917.html",
+      "fingerprint": "174c9414812b5a05",
+      "url": "https://en.manthanjankari.com/2026/12/delhi-dtc-bus-crash-investigation.html",
+      "image": "auto_blogger_mje/images/20261222-0431-delhi-dtc-bus-crash-investigation.jpg",
+      "format": "straight news brief",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
