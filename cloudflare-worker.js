@@ -41,7 +41,7 @@ self.addEventListener('notificationclick', (event) => {
 async function buildPinterestRss(origin) {
   const res = await fetch(`${origin}/feeds/posts/default?alt=rss`);
   let xml = await res.text();
-  if (!xml.includes('xmlns:media=')) {
+  if (!/<rss\b[^>]*xmlns:media=/i.test(xml)) {
     xml = xml.replace('<rss ', '<rss xmlns:media="http://search.yahoo.com/mrss/" ');
   }
   xml = xml.replace(/<item>[\s\S]*?<\/item>/g, (item) => {
