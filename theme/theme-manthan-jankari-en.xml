@@ -1432,7 +1432,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
     <b:section class='hidden-ad-section' id='vignette-ad-widget' maxwidgets='1' showaddelement='yes'>
       <b:widget id='HTML96' locked='false' title='Site-wide Ads (e.g. Vignette)' type='HTML' version='2' visible='false'>
         <b:widget-settings>
-          <b:widget-setting name='content'><![CDATA[<script async="async" data-cfasync="false" src="https://bellnewyork.org/14/ddc61ae4267608936b2043ac96a1895c"></script>]]></b:widget-setting>
+          <b:widget-setting name='content'/>
         </b:widget-settings>
         <b:includable id='main'><data:content/></b:includable>
       </b:widget>
@@ -2912,7 +2912,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
     }
 
     function buildAdSrcdoc(key, width, height) {
-      return `<!DOCTYPE html><html><head><style>html,body{margin:0;padding:0;width:${width}px;height:${height}px;overflow:hidden;background:transparent;}</style></head><body><script>atOptions={'key':'${key}','format':'iframe','height':${height},'width':${width},'params':{}};<\/script><script data-cfasync="false" src="https://bellnewyork.org/22/${key}"><\/script></body></html>`;
+      return '';
     }
 
     function createAdIframeElement(key, width, height) {
@@ -3110,16 +3110,23 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
           var relFeed = primaryCat
             ? '/feeds/posts/default/-/' + encodeURIComponent(primaryCat) + '?alt=json&max-results=13'
             : '/feeds/posts/default?alt=json&max-results=13';
-          fetch(relFeed).then(function(r) { return r.json(); }).then(function(data) {
-            var seen = {};
-            var cards = [];
-            ((data.feed && data.feed.entry) || []).forEach(function(e) {
+          var seen = {};
+          var cards = [];
+          function appendRelEntries(data) {
+            ((data && data.feed && data.feed.entry) || []).forEach(function(e) {
               if (cards.length >= 12) return;
               var linkObj = (e.link || []).find(function(l) { return l.rel === 'alternate'; });
               if (!linkObj || !linkObj.href || linkObj.href.indexOf(curPath) !== -1 || seen[linkObj.href]) return;
               seen[linkObj.href] = true;
               cards.push(buildCompactArticleCard(e, linkObj.href));
             });
+          }
+          fetch(relFeed).then(function(r) { return r.json(); }).then(function(data) {
+            appendRelEntries(data);
+            if (primaryCat && cards.length < 4) {
+              return fetch('/feeds/posts/default?alt=json&max-results=13').then(function(r2) { return r2.json(); }).then(function(d2) { appendRelEntries(d2); }).catch(function() {});
+            }
+          }).then(function() {
             if (cards.length > 0) {
               relGrid.innerHTML = cards.join('');
               relBox.style.display = 'block';

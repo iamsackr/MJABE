@@ -116,6 +116,12 @@ WRITING RULES
 9. Preserve the draft's approximate length; do not pad it.
 10. Keep useful section headings, but rewrite headings that are vague or repetitive.
 
+ANTI-AI PATTERNS TO ELIMINATE (from blader/humanizer):
+- Staging instead of stating: Cut "not X, but Y" / "isn't just X, it's Y" contrasts, staged run-ups ("Here's why this matters", "Let's break this down"), pseudo-deep sayings, strawman setups ("Some say X, but..."), and dramatic one-line closer fragments. State the fact directly.
+- Mechanical rhythm: Break up forced groups of three (triads), varied openings instead of repeating starters, and replace em-dashes used as universal connectors with normal punctuation or separate sentences. Use active subjects instead of vague passive ("is widely seen as", "it is worth noting").
+- Inflated or stock AI wording: Never use words like delve, crucial, pivotal, testament, landscape, tapestry, underscore, foster, showcase, vibrant, intricate, seamless, leverage, navigate, realm, paradigm, robust, elevate, empower, or game-changer. Cut inflated significance ("marks a turning point", "reshaping the future"), shallow "-ing" participle tails (", highlighting...", ", underscoring..."), vague "amid/against a backdrop of" framing, sales hype, and forced "serves as/stands as" substitutes for plain "is/are/has".
+- Formatting & draft leftovers: Do not add decorative bold lead-in labels on every bullet ("<strong>Key point:</strong> ...") unless the draft already needs them, do not repeat a section heading verbatim in the first sentence below it, and never write meta-commentary about the article ("In this post...").
+
 OUTPUT RULES
 - Return only the revised article body.
 - Preserve the existing HTML structure and tags. The supplied draft includes
