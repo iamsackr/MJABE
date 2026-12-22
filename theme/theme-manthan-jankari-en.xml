@@ -3406,13 +3406,13 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
             if (e.published && e.published.$t) {
               var d = new Date(e.published.$t);
               if (!isNaN(d.getTime())) {
-                parts.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Kolkata' }) + ' • ' + d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST');
+                parts.push(d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Kolkata' }) + ' • ' + d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST');
               }
             }
             if (e.content && e.content.$t) {
               var txt = e.content.$t.replace(/<[^>]+>/g, ' ').trim();
               var words = txt ? txt.split(/\s+/).filter(Boolean).length : 0;
-              if (words > 0) parts.push(Math.max(1, Math.ceil(words / 200)) + ' min read');
+              if (words > 0) parts.push(Math.max(1, Math.ceil(words / 200)) + ' min');
             }
             map[l.href.replace(/^https?:\/\/[^/]+/, '')] = { thumb: extractEntryThumb(e), meta: parts.join(' • ') };
           });
@@ -4297,7 +4297,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
       if (!hasText && rawDate) {
         var dt = new Date(rawDate);
         if (!isNaN(dt.getTime())) {
-          var dStr = dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Kolkata' }) + ' • ' + dt.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
+          var dStr = dt.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Kolkata' }) + ' • ' + dt.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
           metaEl.insertBefore(document.createTextNode(dStr), metaEl.firstChild);
         }
       }
