@@ -490,6 +490,9 @@ def generate_text(
                 text = "".join(p.get("text", "") for p in parts).strip()
                 if not text:
                     raise RuntimeError(f"Gemini returned empty text: {data}")
+                broken = _looks_broken(text, response_mime_type)
+                if broken:
+                    raise RuntimeError(f"Gemini {active_model} output rejected: {broken}")
                 _DISCOVERED_MODEL = active_model
                 record_ai_usage(_step, "gemini", active_model, time.time() - _t0, "ok")
                 return text
@@ -524,7 +527,7 @@ def generate_text(
             cand = resp.json().get("candidates") or []
             parts = cand[0].get("content", {}).get("parts") or [] if cand else []
             text = "".join(p.get("text", "") for p in parts).strip()
-            if text:
+            if text and not _looks_broken(text, response_mime_type):
                 _DISCOVERED_MODEL = active_model
                 record_ai_usage(_step, "gemini", active_model, time.time() - _t0, "ok")
                 return text
@@ -539,9 +542,16 @@ def generate_text(
 
 
 def extract_json(raw_text: str) -> dict:
-    """Parse JSON from model output, stripping optional markdown fences."""
-    cleaned = raw_text.strip()
+    """Parse JSON from model output, stripping optional markdown fences or surrounding prose."""
+    cleaned = (raw_text or "").strip()
     fence = re.search(r"```(?:json)?\s*([\s\S]*?)```", cleaned)
     if fence:
         cleaned = fence.group(1).strip()
-    return json.loads(cleaned)
+    try:
+        return json.loads(cleaned)
+    except json.JSONDecodeError:
+        start = cleaned.find("{")
+        end = cleaned.rfind("}")
+        if start != -1 and end > start:
+            return json.loads(cleaned[start:end + 1])
+        raise
