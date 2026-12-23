@@ -539,15 +539,21 @@ _CATEGORY_KEYWORDS = {
 }
 
 
+def _kw_in_text(kw: str, text: str) -> bool:
+    if not kw or not text:
+        return False
+    if re.search(r"[\u0900-\u097F]", kw):
+        return bool(re.search(r"(?<![\u0900-\u097F])" + re.escape(kw) + r"(?![\u0900-\u097F])", text))
+    return bool(re.search(r"\b" + re.escape(kw) + r"\b", text))
+
+
 def _category_match_score(c: TrendCandidate, category: str) -> int:
     kws = _CATEGORY_KEYWORDS.get(category, [])
     if not kws:
         return 0
     title = c.title.lower()
-    rest = f"{c.summary} {c.source} {c.url}".lower()
-    # Title matches count triple: a passing mention in the summary should
-    # not make an AI story count as Social Media or Latest Tech.
-    return sum(3 for kw in kws if kw in title) + sum(1 for kw in kws if kw in rest)
+    rest = f"{c.summary} {c.source}".lower()
+    return sum(3 for kw in kws if _kw_in_text(kw, title)) + sum(1 for kw in kws if _kw_in_text(kw, rest))
 
 
 def pick_best_discover_topic(
@@ -651,8 +657,12 @@ Return valid JSON only with these exact keys:
     choice["source_url"] = picked.url
     choice["fingerprint"] = picked.fingerprint
     choice["category_fallback"] = category_fallback
+    llm_cat = (choice.get("category") or "").strip()
     if target_category and not category_fallback:
-        choice["category"] = target_category
+        if llm_cat in MENU_CATEGORIES and llm_cat != target_category and _category_match_score(picked, llm_cat) > _category_match_score(picked, target_category):
+            choice["category"] = llm_cat
+        else:
+            choice["category"] = target_category
 
     # Guard against mismatched category labels
     if (choice.get("category") or "").strip() not in MENU_CATEGORIES:
