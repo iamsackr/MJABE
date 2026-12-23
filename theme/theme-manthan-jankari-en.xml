@@ -4832,6 +4832,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
           }).catch(function() {});
       }
 
+      if (window.location.hostname !== 'en.manthanjankari.com') return;
       if (!('Notification' in window) || !('serviceWorker' in navigator)) return;
 
       function loadScript(src) {
@@ -4857,7 +4858,7 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
           return fetch(DB_URL + '/fcm_tokens/' + tkId + '.json', {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ token: token, updated_at: Date.now() })
+            body: JSON.stringify({ token: token, origin: window.location.hostname, updated_at: Date.now() })
           }).then(function(res) {
             if (res && res.ok) { try { console.info('[MJ Push] Subscribed token saved'); } catch(e) {} }
           });
