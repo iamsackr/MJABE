@@ -103,6 +103,8 @@ def _is_official_primary_url(url: str) -> bool:
     low = (url or "").lower()
     if not low.startswith("http"):
         return False
+    if any(b in low for b in ("news.google.com", "trends.google.com", "google.com/trends", "/rss", "/feed", ".xml", "format=rss", "youtube.com/", "youtu.be/")):
+        return False
     if any(bad in low for bad in _NEWS_DOMAINS):
         return False
     if re.search(r"https?://(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", low):
@@ -117,7 +119,7 @@ def _is_official_primary_url(url: str) -> bool:
     if any(k in low for k in (
         "blog.google", "openai.com", "anthropic.com", "about.fb.com", "ai.meta.com",
         "support.google.com", "developers.", "github.com/", ".gov",
-        "youtube.com/watch", "youtu.be/", "apple.com/newsroom",
+        "apple.com/newsroom",
         "blogs.microsoft.com", "nvidianews.", "fujifilm.com",
         "pib.gov.in", "rbi.org.in", "isro.gov.in", "sebi.gov.in",
         "uidai.gov.in", "npci.org.in", "mygov.in",
@@ -185,7 +187,7 @@ def _trusted_outlet_label(url: str) -> str | None:
 
 def _outlet_label_from_url(url: str, fallback_name: str = "") -> str | None:
     low = (url or "").lower()
-    if not url or any(b in low for b in ("news.google.com", "trends.google.com", "google.com/trends")):
+    if not url or any(b in low for b in ("news.google.com", "trends.google.com", "google.com/trends", "/rss", "/feed", ".xml", "format=rss", "youtube.com/", "youtu.be/")):
         return None
     outlet = _trusted_outlet_label(url)
     if outlet:

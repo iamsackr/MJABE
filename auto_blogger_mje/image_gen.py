@@ -523,12 +523,17 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
 
 
 def _is_meaningful_image(img: Image.Image) -> bool:
-    """Reject blank, solid-color, or nearly featureless images."""
+    """Reject blank, solid-color, or white-background brand logo/wordmark banners."""
     from PIL import ImageStat
     small = img.convert("RGB").resize((64, 36))
     stat = ImageStat.Stat(small)
-    # Require noticeable pixel variance across RGB channels
-    return max(stat.stddev) >= 12.0
+    if max(stat.stddev) < 12.0:
+        return False
+    px = list(small.getdata())
+    near_white = sum(1 for r, g, b in px if min(r, g, b) >= 232)
+    if near_white / len(px) > 0.68:
+        return False
+    return True
 
 
 
@@ -1045,12 +1050,12 @@ def _fetch_source_article_image(source_url: str) -> Image.Image | None:
                     cand_urls.append(u)
         for img_u in cand_urls:
             low = img_u.lower()
-            if any(bad in low for bad in ("logo", "favicon", "default", "placeholder", "avatar", ".svg")):
+            if any(bad in low for bad in ("logo", "favicon", "default", "placeholder", "avatar", ".svg", "brand", "masthead", "wordmark", "no-image", "site-image", "share-img", "poster", "banner", "template")):
                 continue
             r = requests.get(img_u, headers=headers, timeout=20)
             if r.status_code == 200 and len(r.content) > 15000:
                 pil = Image.open(io.BytesIO(r.content)).convert("RGB")
-                if pil.width >= 500 and pil.height >= 280:
+                if pil.width >= 500 and pil.height >= 280 and _is_meaningful_image(pil):
                     print(f"[image_gen] Fetched real event photo from source ({pil.width}x{pil.height}): {img_u[:80]}")
                     return pil
     except Exception as exc:
@@ -1109,53 +1114,66 @@ def _try_gemini_clean_image(src_pil: Image.Image, model: str, api_key: str) -> b
     return None
 
 
+def _detect_face_x_ratio(src: Image.Image) -> float | None:
+    """Estimate horizontal center (0..1) of a face/head in the upper 55% of the image."""
+    sw = 120
+    sh = max(40, int(src.height * sw / max(1, src.width)))
+    small = src.resize((sw, sh), Image.Resampling.BILINEAR)
+    px = small.load()
+    y_limit = max(1, int(sh * 0.55))
+    xs = 0
+    cnt = 0
+    for y in range(y_limit):
+        for x in range(sw):
+            r, g, b = px[x, y]
+            if r > 95 and g > 40 and b > 20 and r > g and r > b and (r - min(g, b)) > 15:
+                xs += x
+                cnt += 1
+    if cnt < 18:
+        return None
+    return max(0.15, min(0.85, (xs / cnt) / sw))
+
+
 def _crop_panel_upper_center(img: Image.Image, panel_w: int, panel_h: int) -> Image.Image:
-    """Crop and resize an image to fill a split-screen panel cleanly without cutting off heads/subjects."""
+    """Crop and resize an image to fill a split-screen panel cleanly without cutting off faces/heads."""
     src = img.convert("RGB")
     w, h = src.size
     target_ratio = panel_w / max(1, panel_h)
     cur_ratio = w / max(1, h)
     if cur_ratio > target_ratio:
         new_w = max(1, int(h * target_ratio))
-        left = max(0, (w - new_w) // 2)
+        fx = _detect_face_x_ratio(src)
+        if fx is not None:
+            left = int(fx * w - new_w / 2)
+            left = max(0, min(w - new_w, left))
+        else:
+            left = max(0, (w - new_w) // 2)
         cropped = src.crop((left, 0, left + new_w, h))
     else:
         new_h = max(1, int(w / target_ratio))
-        top = min(max(0, int((h - new_h) * 0.12)), max(0, h - new_h))
-        cropped = src.crop((0, top, w, top + new_h))
+        # Anchor at top=0 so heads/hair/text at the top are never sliced off
+        cropped = src.crop((0, 0, w, min(h, new_h)))
     return cropped.resize((panel_w, panel_h), Image.Resampling.LANCZOS)
 
 
 def _compose_split_discover_1200x675(left_img: Image.Image, right_img: Image.Image) -> Image.Image:
-    """Create a seamlessly feather-merged 1200x675 editorial composition from 2 subjects (no hard divider line)."""
+    """Create a clean, non-overlapping 50/50 1200x675 editorial split (zero hidden text, crisp divider)."""
     target_w, target_h = DISCOVER_IMAGE_WIDTH, DISCOVER_IMAGE_HEIGHT
-    half_w = target_w // 2
-    blend_w = 120  # smooth 120px gradient feather across the center seam
-    overlap = blend_w // 2
+    gap = 4
+    left_w = (target_w - gap) // 2
+    right_w = target_w - gap - left_w
 
-    left_panel = _crop_panel_upper_center(left_img, half_w + overlap, target_h)
-    right_panel = _crop_panel_upper_center(right_img, (target_w - half_w) + overlap, target_h).convert("RGBA")
+    left_panel = _crop_panel_upper_center(left_img, left_w, target_h)
+    right_panel = _crop_panel_upper_center(right_img, right_w, target_h)
 
-    # Build smooth horizontal alpha ramp for the right panel over the overlap zone
-    alpha = Image.new("L", right_panel.size, 255)
-    alpha_px = alpha.load()
-    for x in range(blend_w):
-        # Smoothstep curve for natural seamless blending
-        t = x / max(1, blend_w - 1)
-        val = int(255 * (t * t * (3.0 - 2.0 * t)))
-        for y in range(target_h):
-            alpha_px[x, y] = val
-    right_panel.putalpha(alpha)
+    canvas = Image.new("RGB", (target_w, target_h), (248, 250, 252))
+    canvas.paste(left_panel, (0, 0))
+    canvas.paste(right_panel, (left_w + gap, 0))
 
-    canvas = Image.new("RGBA", (target_w, target_h))
-    canvas.paste(left_panel.convert("RGBA"), (0, 0))
-    canvas.alpha_composite(right_panel, (half_w - overlap, 0))
-
-    merged = canvas.convert("RGB")
-    merged = ImageEnhance.Contrast(merged).enhance(1.05)
-    merged = ImageEnhance.Color(merged).enhance(1.06)
-    merged = merged.filter(ImageFilter.UnsharpMask(radius=1.2, percent=40, threshold=2))
-    return merged
+    canvas = ImageEnhance.Contrast(canvas).enhance(1.04)
+    canvas = ImageEnhance.Color(canvas).enhance(1.05)
+    canvas = canvas.filter(ImageFilter.UnsharpMask(radius=1.1, percent=35, threshold=2))
+    return canvas
 
 
 _TITLE_STOPWORDS = {
