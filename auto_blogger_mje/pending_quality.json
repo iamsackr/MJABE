@@ -1,107 +1,109 @@
 [
   {
     "plan": {
-      "chosen_index": 1,
-      "topic": "Delivery agent wades into open sewer to retrieve phone in South Delhi\u2019s Sangam Vihar",
-      "category": "Auto",
+      "chosen_index": 24,
+      "topic": "Star cricketer Mohammed Shami set to enter politics, likely to share stage with PM Modi and Yogi Adityanath",
+      "category": "Cricket",
       "platform": "general",
-      "discover_angle": "The viral incident highlights the dangerous road conditions faced by delivery partners daily, sparking public outrage regarding road maintenance and safety for two-wheeler riders in Indian cities.",
-      "primary_keyword": "Delhi delivery agent sewer incident",
+      "discover_angle": "The transition of a high-profile Indian cricket star into mainstream politics creates massive curiosity, especially with the high-stakes association with top political leaders like PM Modi and Yogi Adityanath.",
+      "primary_keyword": "Mohammed Shami joining politics",
       "secondary_keywords": [
-        "Sangam Vihar road accident",
-        "delivery partner safety India",
-        "pothole accidents Delhi",
-        "road safety issues India"
+        "Mohammed Shami political career",
+        "Shami PM Modi Hapur rally",
+        "Indian cricketers in politics",
+        "Mohammed Shami latest news"
       ],
       "labels": [
-        "Auto",
-        "Road Safety",
-        "Delhi News"
+        "Cricket",
+        "Indian Politics",
+        "Celebrity News"
       ],
       "key_facts": [
-        "A delivery agent named Vijay lost his phone after his motorcycle hit an uncovered manhole.",
-        "The incident occurred on a pothole-riddled stretch near Mangal Bazar in South Delhi's Sangam Vihar.",
-        "The agent had to wade into an open sewer to retrieve his device, highlighting severe infrastructure neglect."
+        "Star Indian pacer Mohammed Shami is reportedly set to join active politics.",
+        "He is expected to share the stage with Prime Minister Narendra Modi and UP CM Yogi Adityanath in Hapur.",
+        "The move marks a significant shift for the cricketer following his recent international career milestones."
       ],
-      "source_title": "Delivery agent wades into open sewer to retrieve phone in South Delhi\u2019s Sangam Vihar",
-      "source_url": "https://www.hindustantimes.com/india-news/delivery-agent-wades-into-open-sewer-to-retrieve-phone-in-south-delhi-s-sangam-vihar-101798003941533.html",
-      "fingerprint": "a469ece55e3ef6b2",
-      "category_fallback": false
+      "source_title": "Mohammad Shami, star cricketer, set to join politics",
+      "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
+      "fingerprint": "822f41b7d6cfdb18",
+      "category_fallback": true
     },
     "article": {
-      "title": "Delivery Agent Wades Into Sangam Vihar Sewer to Retrieve Lost Phone",
-      "slug": "delhi-delivery-agent-sewer-incident",
-      "search_description": "A 25-year-old delivery agent in South Delhi's Sangam Vihar waded into a chest-deep open sewer to find his phone after hitting an uncovered manhole.",
-      "image_prompt": "A cinematic, eye-level shot of a delivery partner in a uniform standing inside a murky, water-filled, open manhole on a busy, debris-strewn street in Sangam Vihar, Delhi. The scene captures the challenging urban environment with surrounding potholes and unfinished road work. The lighting is low-light evening, with the warm glow of passing motorcycle headlights reflecting off the water. The composition emphasizes the hazardous conditions faced by delivery workers in Indian cities, focusing on the gritty, realistic textures of the street.",
-      "image_alt": "A delivery agent standing in an open sewer in Sangam Vihar after a road accident.",
-      "html_body": "<p>A 25-year-old delivery agent named Vijay waded into an open, water-filled sewer in South Delhi\u2019s Sangam Vihar on Sunday night in a desperate attempt to retrieve his mobile phone. The incident occurred after his motorcycle struck an uncovered manhole on a pothole-riddled stretch of road near Mangal Bazar, causing the device to fall into the deep, murky cavity.</p>\n<h2>The Search for the Device in Sangam Vihar</h2>\n<p>The ordeal was captured in a video that has since circulated online, showing the delivery worker attempting to clear the muddy water from the pit using a plastic container. As traffic continued to flow past the site, he eventually climbed directly into the cavity. The water level reached nearly his chest as he searched for the phone. Several passing two-wheeler riders stopped to assist, using their vehicle headlights to illuminate the dark water, but the search proved unsuccessful.</p>\n<h2>Civic Neglect and Infrastructure Hazards</h2>\n<p>The event has drawn attention to the hazardous living conditions and poor state of infrastructure in Sangam Vihar. Residents in the area frequently deal with dug-up roads, overflowing drains, and accumulated garbage heaps. Even in the absence of recent rainfall, the specific stretch near Mangal Bazar remains waterlogged and filled with deep potholes. By Tuesday, authorities had placed a police barricade over the open pit, serving as a temporary safety measure for commuters.</p>\n<h2>Accountability and Agency Jurisdiction</h2>\n<p>Establishing clear responsibility for the maintenance of the area is complicated by the involvement of multiple government bodies. The locality, which has expanded largely through unauthorized construction, falls under the oversight of several agencies, including the Municipal Corporation of Delhi (MCD), the Delhi State Industrial and Infrastructure Development Corporation (DSIIDC), and the irrigation and flood control department. Additionally, the Delhi Jal Board (DJB) manages the sewer infrastructure, creating a fragmented system that often makes it difficult to hold specific departments accountable for civic failures.</p>\n<p>When questioned about the incident, an official from the MCD stated that the department had inspected the stretch near Mangal Bazar and determined that it falls under the jurisdiction of the DSIIDC. The official further noted that, according to information from field workers, the Delhi Jal Board had previously conducted sewer repair work at that specific location. However, representatives from the Delhi Jal Board did not provide a response regarding why the manhole was left uncovered.</p>\n<p>Regarding the broader state of the roads, a government official mentioned that plans are in place for road recarpeting work in the area, alongside the installation of new sewer lines. Despite these stated plans, the incident remains a stark example of the daily risks faced by workers navigating the locality's current infrastructure.</p>\n<p><strong>Source:</strong> <a href=\"https://x.com/VivekBhandari84/status/2135328866583630285?ref_src=twsrc%5Etfw\" rel=\"nofollow noopener\" target=\"_blank\">Official Statement on X</a></p>",
+      "title": "Cricketer Mohammed Shami to Enter Politics, Targets Amroha Assembly Seat",
+      "slug": "mohammed-shami-joining-politics-hapur",
+      "search_description": "Indian pacer Mohammed Shami is set to join the Rashtriya Lok Dal and contest the Amroha assembly seat, following an appearance at PM Modi's Hapur rally.",
+      "image_prompt": "A professional, high-resolution portrait shot of Indian cricketer Mohammed Shami standing in a bright, modern outdoor setting. In the background, a soft-focus silhouette of a political rally stage with a large banner featuring the Rashtriya Lok Dal party symbol and the Indian tricolor. The lighting is natural and crisp, highlighting a determined expression. The composition follows professional news photography standards, emphasizing his transition from the cricket field to a public political platform.",
+      "image_alt": "Indian cricketer Mohammed Shami at a public event as he prepares to enter politics.",
+      "html_body": "<p>Indian cricketer Mohammad Shami is transitioning into the political arena, with plans to join the Rashtriya Lok Dal (RLD). The party, which operates as a key ally within the BJP-led National Democratic Alliance, is positioning the fast bowler as a candidate for the upcoming 2027 Assembly elections. His elder brother, Haseeb Ahmed, confirmed these details, noting that the cricketer has been invited to participate in a public rally hosted by Prime Minister Narendra Modi in Hapur on December 23, 2026.</p>\n<h2>Political Alignment and the Amroha Candidacy</h2>\n<p>According to Bhupendra Chaudhary, the media cell in-charge for the RLD, Mohammad Shami is expected to appear on stage during the Hapur event. The party plans for him to formally join their ranks the following day. Furthermore, the RLD has confirmed that Shami intends to contest the election from the Amroha constituency under the party\u2019s official symbol.</p>\n<p>This political shift follows a series of engagements between Shami and RLD chief Jayant Chaudhary. Their professional relationship dates back to 2023, when Jayant Chaudhary directed MPLADS funds toward the construction of sports infrastructure in Sahaspur Alinagar, which is Shami\u2019s native village in the Amroha district. Political analysts suggest this move is part of a broader strategy by the RLD to leverage the popularity of sports figures to engage younger demographics and strengthen the party's footprint in western Uttar Pradesh.</p>\n<h2>Local Dynamics in the Amroha Constituency</h2>\n<p>The decision for Shami to enter the race himself marks a shift from earlier local speculation, which had suggested he might seek a party ticket on behalf of his brother. Sources close to the family indicate that preparations for this political entry have been underway for some time, with Haseeb Ahmed reportedly holding discussions with local Bharatiya Janata Party leaders to establish a foundation for the campaign.</p>\n<p>The contest in Amroha is expected to be significant, as the seat is currently held by Mahboob Ali. A five-time MLA, Ali has represented the constituency for the Samajwadi Party continuously since 2002. While Ali is recognized for his accessibility across various social groups, the entry of Shami introduces a new dynamic. Shami belongs to the Turk community, a group with a substantial presence in the region. Local observers and journalists have noted that the combination of Shami\u2019s athletic profile and the specific demographic composition of the area is likely to result in a highly competitive electoral battle.</p>\n<p>Although Shami concluded his Test cricket career on November 6, 2026, he remains an active participant in domestic limited-overs cricket and white-ball formats. When he is not fulfilling national sporting duties, he is known to train at his home in Sahaspur Alinagar, where he has developed custom training facilities and pitches.</p>\n<p><strong>Source:</strong> <a href=\"https://x.com/the_hindu/status/2135679055458689238?ref_src=twsrc%5Etfw\" rel=\"nofollow noopener\" target=\"_blank\">Official Statement on X</a></p>",
       "style_problems_left": [
-        "stock phrase: additionally,"
+        "stock phrase: furthermore,"
       ],
       "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/delivery-agent-wades-into-open-sewer-to-retrieve-phone-in-south-delhi-s-sangam-vihar-101798003941533.html",
-      "source_title": "Delivery agent wades into open sewer to retrieve phone in South Delhi\u2019s Sangam Vihar",
-      "official_source_url": "https://x.com/VivekBhandari84/status/2135328866583630285?ref_src=twsrc%5Etfw",
+      "source_url": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
+      "source_title": "Mohammad Shami, star cricketer, set to join politics",
+      "official_source_url": "https://x.com/the_hindu/status/2135679055458689238?ref_src=twsrc%5Etfw",
       "official_source_label": "Official Statement on X",
       "sources": [
         {
-          "url": "https://x.com/VivekBhandari84/status/2135328866583630285?ref_src=twsrc%5Etfw",
+          "url": "https://x.com/the_hindu/status/2135679055458689238?ref_src=twsrc%5Etfw",
           "label": "Official Statement on X"
         }
       ],
-      "reference_text": "Delivery agent wades into open sewer to retrieve phone in South Delhi\u2019s Sangam Vihar\nVijay lost his cellphone after his motorcycle hit an uncovered manhole on a pothole-riddled stretch near Mangal Bazar.\nA 25-year-old delivery agent waded through an open, water-filled sewer in South Delhi\u2019s Sangam Vihar to retrieve his cellphone on Sunday night, bringing the spotlight back on civic neglect and hazardous living conditions in the locality.\nVijay lost his cellphone after his motorcycle hit an uncovered manhole on a pothole-riddled stretch near Mangal Bazar. The phone fell into the water-filled pit, prompting him to make a desperate attempt to retrieve it.\nIn a video that has since gone viral, the delivery agent is seen first trying to scoop out the muddy water with a plastic container as traffic continues to pass on the road. When that fails, he climbs into the cavity, where the water reaches nearly his chest, and continues searching for his phone. At one point, passing two-wheeler riders stop and direct their headlights into the pit to help him see, but to no avail.\n\u0926\u093f\u0932\u094d\u0932\u0940 \u0915\u0947 \u0938\u0902\u0917\u092e \u0935\u093f\u0939\u093e\u0930 \u0915\u093e \u092f\u0939 \u0935\u0940\u0921\u093f\u092f\u094b \u0926\u093f\u0932 \u091b\u0942 \u0932\u0947\u0928\u0947 \u0935\u093e\u0932\u093e \u0939\u0948! \u090f\u0915 \u0921\u093f\u0932\u0940\u0935\u0930\u0940 \u0930\u093e\u0907\u0921\u0930 \u0915\u093e \u092e\u094b\u092c\u093e\u0907\u0932 \u092a\u093e\u0928\u0940 \u0938\u0947 \u092d\u0930\u0947 \u0917\u0921\u094d\u0922\u0947 \u092e\u0947\u0902 \u0917\u093f\u0930 \u0917\u092f\u093e\u0964 \u0935\u0939 \u0916\u0941\u0926 \u092a\u093e\u0928\u0940 \u092e\u0947\u0902 \u0909\u0924\u0930\u093e, \u0915\u093e\u092b\u0940 \u0926\u0947\u0930 \u0924\u0915 \u0924\u0932\u093e\u0936 \u0915\u0930\u0924\u093e \u0930\u0939\u093e \u0914\u0930 \u092c\u093e\u0932\u094d\u091f\u0940 \u0938\u0947 \u092a\u093e\u0928\u0940 \u0924\u0915 \u0928\u093f\u0915\u093e\u0932\u0928\u0947 \u0915\u0940 \u0915\u094b\u0936\u093f\u0936 \u0915\u0940, \u0932\u0947\u0915\u093f\u0928 \u092e\u094b\u092c\u093e\u0907\u0932 \u0928\u0939\u0940\u0902 \u092e\u093f\u0932\u093e\u0964 \u0938\u094b\u091a\u093f\u090f, \u092e\u0947\u0939\u0928\u0924 \u0915\u0940 \u0915\u092e\u093e\u0908 \u0938\u0947 \u0916\u0930\u0940\u0926\u0940 \u0917\u0908 \u091a\u0940\u091c\u093c \u0915\u094b \u0915\u094b\u0908 \u0907\u0924\u0928\u0940 \u0906\u0938\u093e\u0928\u0940 \u0938\u0947 \u0915\u0948\u0938\u0947 \u091b\u094b\u0921\u093c \u0938\u0915\u0924\u093e \u0939\u0948! \u092f\u0939 \u0938\u093f\u0930\u094d\u092b \u090f\u0915 \u092e\u094b\u092c\u093e\u0907\u0932 \u0928\u0939\u0940\u0902, \u092c\u0932\u094d\u0915\u093f \u0915\u093f\u0938\u0940 \u092e\u0947\u0939\u0928\u0924\u0915\u0936 \u0915\u0940 \u0930\u094b\u091c\u093c\u092e\u0930\u094d\u0930\u093e \u0915\u0940 \u091c\u0930\u0942\u0930\u0924 \u0914\u0930 \u0909\u0938\u0915\u0940 \u0915\u092e\u093e\u0908 \u0915\u093e \u0939\u093f\u0938\u094d\u0938\u093e \u0939\u0948\u0964 \u092e\u0947\u0939\u0928\u0924\u0915\u0936 \u0915\u0940 \u092e\u091c\u092c\u0942\u0930\u0940 \u0914\u0930 \u0909\u0938\u0915\u0940 \u092e\u0947\u0939\u0928\u0924 \u0915\u0940 \u0915\u0940\u092e\u0924 \u0938\u092e\u091d\u093f\u090f! \ud83d\ude4f #SangamVihar #Delhi #DeliveryRider #GroundReality #RespectWorkers #Humanity #DelhiNews\n\u2014 vivek bhandari (@VivekBhandari84) December 22, 2026\nThe incident has also exposed the dangerous state of roads and drainage infrastructure in Sangam Vihar, where dug-up roads, overflowing drains and garbage heaps are commonplace. Despite the absence of rainfall, the stretch remains waterlogged and riddled with potholes. On Tuesday, a police barricade was placed over the uncovered pit as a temporary safety measure\u2014a stopgap for a systemic problem in the locality.\nThe locality, which has developed largely through unauthorised construction, has multiple agencies overseeing its civic infrastructure, including the Municipal Corporation of Delhi (MCD), Delhi State Industrial and Infrastructure Development Corporation (DSIIDC) and the irrigation and flood control department. The Delhi Jal Board (DJB) is also involved in sewer infrastructure, often making it difficult to establish accountability for civic failures.\nResponding to the query, an MCD official said the stretch near Mangal Bazar had been inspected and fell under the jurisdiction of DSIIDC.\n\u201cAccording to field workers, some sewer repair work was carried out by the Delhi Jal Board at this location,\u201d the official said.\nA government official said road recarpeting work was planned in the area and new sewer lines were also being laid. Delhi Jal Board officials did not respond to queries about why the manhole was left open.",
+      "reference_text": "Celebrated Indian cricketer Mohammad Shami is set to join politics. The accomplished fast bowler\u2019s elder brother, Haseeb Ahmed, confirmed to The Hindu that he has been invited to attend Prime Minister Narendra Modi\u2019s rally in Hapur on Wednesday (December 23, 2026) and will join the Rashtriya Lok Dal, a key ally of the BJP-led National Democratic Alliance (NDA), the day after. The party\u2019s media cell in-charge, Bhupendra Chaudhary, said Mr. Shami would be on stage at the Hapur event and would contest from Amroha on the party\u2019s symbol.\nThe development comes on the heels of Mr. Shami\u2019s meetings with RLD chief Jayant Chaudhary, whose association with the cricketer dates back to 2023 when Mr Chaudhary allocated MPLADS funds to build sports infrastructure in Mr. Shami\u2019s native Sahaspur Alinagar village in Amroha district. It is seen as Mr. Chaudhary\u2019s plan to use sports to connect with young voters and broaden the RLD\u2019s appeal in western Uttar Pradesh ahead of the 2027 Assembly elections.\nAlthough Mr. Shami retired from Test cricket on November 6, 2026, he continues to play white-ball formats and domestic limited-overs cricket.\nLocal sources say the family\u2019s political foray had been in the works for some time and Mr Haseeb has been meeting with local Bharatiya Janata Party leaders to prepare the ground. Earlier, the impression was that Mr Shami was seeking a ticket for his brother from Amroha, but now it seems he will contest himself. On his connections with people, sources say that when not on national duty, Mr Shami prefers training in his native village, where he has built custom pitches and training facilities.\nAmroha is a bastion of Mahboob Ali, the five-time MLA who has represented the constituency continuously since 2002, winning the last four elections on a Samajwadi Party (SP) ticket.\nWhile Mr. Ali hails from the backward Teli community among Muslims, Mr. Shami is a Turk, a dominant community present in large numbers in the region. Local observers say it will be a tough contest because Mr. Ali\u2019s popularity cuts across all communities due to his accessibility, while Mr. Shami has made the region proud with his exploits on the cricket field. \u201cAmroha hardly makes news during polls. This time it is going to be electrifying,\u201d said a local journalist.\nPublished - December 23, 2026 11:07 am IST",
       "format_used": "straight news brief",
-      "source_word_count": 489,
+      "source_word_count": 385,
       "summary_label": "",
       "editorial_review_required": true
     },
     "reasons": [
-      "unresolved style problems: ['stock phrase: additionally,']",
-      "repetition: key phrases repeated across sections: delhi jal, jal board, mangal bazar, near mangal"
+      "unresolved style problems: ['stock phrase: furthermore,']"
     ],
     "attempts": 0,
-    "saved_at": "2026-12-23T06:31:39.839755+00:00"
+    "saved_at": "2026-12-23T10:34:08.538462+00:00"
   },
   {
     "plan": {
-      "chosen_index": 2,
-      "topic": "AI agents threaten online travel platforms with personalized trip planning and booking",
+      "chosen_index": 5,
+      "topic": "CERT-In issues high-severity security warning for Apple users across India",
       "category": "Tech",
       "platform": "general",
-      "discover_angle": "Discover how AI agents could replace travel agents, offering instant, personalized itineraries and potentially cutting costs for Indian travelers",
-      "primary_keyword": "AI travel agents",
+      "discover_angle": "Indian users are highly protective of their expensive Apple devices; a high-severity government warning creates immediate urgency and curiosity to check if their specific device is at risk.",
+      "primary_keyword": "CERT-In Apple warning",
       "secondary_keywords": [
-        "online travel platforms",
-        "trip planning AI",
-        "Jefferies AI agents",
-        "personalized travel booking"
+        "Apple security vulnerability",
+        "iPhone security update",
+        "CERT-In advisory",
+        "is my iPhone safe"
       ],
       "labels": [
         "Tech",
-        "Artificial Intelligence",
-        "Travel"
+        "Cybersecurity",
+        "Apple"
       ],
       "key_facts": [
-        "AI agents can plan and book trips across multiple platforms",
-        "They offer more personalized trip planning",
-        "Jefferies reports AI agents could intensify competition for online travel platforms"
+        "CERT-In has issued a high-severity warning for Apple products",
+        "Vulnerabilities affect iPhones, iPads, Macs, and Apple Watches",
+        "Users are advised to check for immediate software updates to mitigate risks"
       ],
-      "source_title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
-      "source_url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html",
-      "fingerprint": "cbc9c24df688998e",
-      "category_fallback": false
+      "source_title": "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk",
+      "source_url": "https://www.livemint.com/technology/certin-issues-high-severity-warning-for-apple-users-iphones-ipads-macs-and-apple-watches-at-risk-11798020574097.html",
+      "fingerprint": "ac5ef3f55ae30778",
+      "category_fallback": true
     },
     "article": {
-      "title": "AI Agents Challenge Travel Apps With Better Personalized Trip Planning",
-      "slug": "ai-travel-agents-challenge-online-platforms-jefferies",
-      "search_description": "A Jefferies report compares MakeMyTrip's Myra with AI agent Instinct, revealing how personalized trip planning is shifting the travel booking landscape.",
-      "image_prompt": "A high-quality 16:9 editorial image showing a split-screen concept. On one side, a smartphone displays the MakeMyTrip logo with a fast list of flight prices. On the other side, a modern AI interface named Instinct generates a complete Jaipur travel itinerary including palace visits and dinner reservations. The scene is set in a bright, modern Indian apartment with soft morning light, focusing on the technology.",
-      "image_alt": "A comparison between a traditional travel app and a personalized AI itinerary generator.",
-      "html_body": "<p>External artificial intelligence agents could intensify competition for online travel platforms by offering personalized trip planning and handling bookings across multiple services. A Jefferies report released on December 23, 2026, indicates that while these agents demonstrate a strong capacity for complex itinerary execution, established platforms maintain an advantage through direct access to airline\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
-      "style_problems_left": [],
+      "title": "CERT-In Issues High-Severity Security Alert for All Apple Devices",
+      "slug": "cert-in-apple-security-warning",
+      "search_description": "India's CERT-In has issued a high-severity security warning for Apple users. Update your iPhone, Mac, and other devices to patch critical vulnerabilities.",
+      "image_prompt": "A close-up shot of a modern, sleek iPhone resting on a wooden desk next to a MacBook. The screens of both devices are dark, reflecting soft ambient office light. A large, stylized Apple logo is subtly visible on the back of the phone. The composition is professional and clean, focusing on the hardware design. High resolution, realistic textures, cinematic depth of field with a blurred office background, neutral color palette.",
+      "image_alt": "An iPhone and MacBook on a desk, representing the Apple devices affected by the recent security alert.",
+      "html_body": "<p>The Indian Computer Emergency Response Team (CERT-In), which functions as the national nodal agency for responding to computer security incidents, has issued a high-severity warning regarding several vulnerabilities identified in Apple software. These security flaws pose a significant risk to users across the company\u2019s entire hardware ecosystem, potentially enabling unauthorized parties to gain control over devices, steal sensitive information, or disrupt normal system operations.</p>\n<h2>Scope of the Apple Security Vulnerabilities</h2>\n<p>The advisory from CERT-In highlights that the security weaknesses are not limited to a single product line but span across Apple's diverse range of devices. The warning explicitly covers iPhones, iPads, MacBooks, Apple Watches, Apple TVs, and the Apple Vision Pro headset. Because these vulnerabilities exist within the core operating systems and integrated software components, the potential for exploitation is widespread among the company's user base.</p>\n<p>According to the agency, the technical roots of these vulnerabilities include a variety of software defects. These include improper input validation, which can allow malicious data to bypass security checks, as well as memory safety issues and integer overflows that can lead to system instability. Furthermore, the presence of race conditions and access control problems provides additional avenues for an attacker to manipulate how the software handles data and user permissions.</p>\n<h2>Impacted Apple Software and Components</h2>\n<p>The security gaps are embedded within multiple layers of Apple\u2019s software stack. Impacted components identified by CERT-In include Apple AVD, Apple CarPlay, the HomeView interface, and the Apple TV 4K software. Additionally, the advisory notes that the vulnerabilities affect the Safari web browser and Xcode, the development environment used to create applications for Apple platforms. This broad range of affected software means that users may be at risk whether they are browsing the web, using integrated vehicle systems, or interacting with home automation tools.</p>\n<p>If an attacker successfully exploits these weaknesses, the consequences for the device owner can be severe. The agency warns that unauthorized parties could execute malicious code remotely, gain elevated system privileges that bypass standard security restrictions, or access sensitive user data. In some scenarios, the exploitation of these flaws could lead to memory corruption or trigger a denial of service, rendering the device unresponsive or unusable.</p>\n<h2>Recommended Security Measures for Apple Users</h2>\n<p>CERT-In outlines specific methods that attackers might use to trigger these vulnerabilities. These include sending specially crafted requests to a device, tricking users into opening malicious files, or luring individuals to compromised webpages designed to exploit these software gaps. To mitigate these risks, the agency emphasizes that users must remain vigilant about their digital habits.</p>\n<p>The primary recommendation from the cybersecurity agency is for all Apple customers to immediately verify the software versions currently installed on their devices and ensure that all available security patches are applied. Keeping operating systems and applications updated is described as a critical step in minimizing the risk of exploitation. Furthermore, users are advised to exercise caution by avoiding suspicious email attachments, refraining from downloading files from unknown sources, and steering clear of untrusted or unknown websites that could serve as vectors for these attacks.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
+      "style_problems_left": [
+        "stock phrase: furthermore,",
+        "stock phrase: additionally,"
+      ],
       "has_source": true,
-      "source_url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html",
-      "source_title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
+      "source_url": "https://www.livemint.com/technology/certin-issues-high-severity-warning-for-apple-users-iphones-ipads-macs-and-apple-watches-at-risk-11798020574097.html",
+      "source_title": "CERT-In issues high-severity warning for Apple users: iPhones, iPads, Macs and Apple watches at risk",
       "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
       "official_source_label": "e-paper",
       "sources": [
@@ -110,9 +112,70 @@
           "label": "e-paper"
         }
       ],
-      "reference_text": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies\nExternal artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although established platforms retain an advantage through their direct access to airline and hotel inventories, a Jefferies report said.\nNew Delhi [India], December 23 (ANI): External artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although established platforms retain an advantage through their direct access to airline and hotel inventories, a Jefferies report said.\nIn a comparison of MakeMyTrip's AI assistant Myra and personal AI agent Instinct, Jefferies found that Instinct performed better in understanding travel preferences, preparing complete itineraries and adapting plans when requirements changed.\nMyra, however, was faster, offered better flight comparisons and used its direct inventory connections to provide targeted discounts.\nThe assessment was based on a one-night New Year's trip to Jaipur for two travellers from Mumbai, within an all-inclusive budget of \u20b990,000. Both platforms generated itineraries within the budget, but Instinct was able to plan flights, hotels, sightseeing and New Year's Eve dining through a single prompt, while Myra required separate instructions for different parts of the trip.\nInstinct also accounted for flight timings and hotel check-in requirements, helped enquire about restaurant reservations and provided links for activity bookings. It could revise the itinerary when users requested a later flight and a different hotel. Myra, in contrast, had limited flexibility once certain bookings were selected.\nJefferies said the findings highlighted how external AI agents could challenge established online travel agencies (OTAs), or platforms that allow customers to search and book travel services online.\n\u201cCombining deep inventory access with agentic execution will be critical to retaining customers,\u201d the report said, adding that the ability of external AI platforms to secure direct inventory access and booking capabilities could pose a competitive threat to existing players.\nHowever, Myra has been gaining traction, handling around 90,000 daily conversations in the second quarter of FY27, compared with 50,000 in the fourth quarter of FY26. It facilitates more than 3,000 bookings daily, while users convert at around 1.7 times the rate of non-users. It also resolves more than 53 per cent of post-booking flight and hotel queries.\nJefferies further said the adoption of in-house OTA assistants compared with external AI agents would be an important development to monitor in 2027. It also flagged privacy and security risks, including booking errors, unauthorised data access and transactions without user consent, as possible barriers to wider adoption.\nThe report added that the near-term disruption to traditional travel agents could remain limited, given their focus on high-value leisure bookings that require greater personalisation and service support. (ANI)",
+      "reference_text": "India's cybersecurity agency, the Indian Computer Emergency Response Team (CERT-In), has issued a high-severity security warning for users of Apple devices, including iPhones, iPads, MacBooks, Apple Watches and Apple TVs. The advisory details several vulnerabilities in Apple's operating systems and software that could allow devices to be compromised, resulting in data theft and unauthorised access.\nAccording to CERT-In, these security flaws could allow remote attackers to execute malicious code, gain elevated privileges, access sensitive information and bypass existing security restrictions. The weaknesses are found across multiple parts of Apple's software and can also lead to memory corruption or denial of service (DoS) attacks. The threat level is high, and the agency is asking users affected by the threat to take appropriate security measures. The advisory's publication date and time were not specified in the available notice.\nAccording to the CERT-In advisory, the vulnerabilities affect multiple Apple platforms and applications. The affected software versions include:\nThe guidance applies to people using Apple iPhones, iPads, Macs, Apple TVs, Apple Watches and Apple Vision Pro devices.\nThe vulnerabilities stem from numerous weaknesses in several of Apple's software components, such as improper input validation, access control problems, integer overflows, race conditions and memory safety issues, CERT-In said.\nThe impacted apps include Apple AVD, Apple CarPlay, Apple HomeView, Apple TV 4K and the various Apple OSes, Safari, and Xcode.\nAccording to the cybersecurity agency, attackers could exploit these weaknesses by sending specially crafted requests, convincing users to open malicious files or directing them to compromised webpages.\nIf successfully exploited, these vulnerabilities could allow attackers to run unauthorised code, obtain sensitive data, gain additional system privileges or disrupt device operations.\nApple customers should verify the versions of affected software on their devices and apply the latest security patches.\nUsers are also advised not to open suspicious attachments, download files from unknown sources or visit unknown websites. Ensuring that operating systems and applications are kept up to date is critical to minimising the risk of exploitation.\nPragya is a Technology reporter with over four years of experience in digital media and content writing. She holds a Master\u2019s degree in Journalism and has covered a wide range of stories spanning space, smartphones, gadgets, artificial intelligence, emerging technologies and the ways technology is transforming everyday life. She focuses on breaking down complex technology and science developments into clear, engaging, and reader-friendly stories, with a keen interest in emerging trends and their real-world impact. Before joining her current newsroom, Pragya worked with News9Live, where she covered the technology beat extensively, reporting on smartphones, consumer technology, AI, space and science, while also contributing to video and visual content. Her experience includes breaking news, explainers, SEO-driven stories, product coverage, interviews, unboxing videos and live event reporting. She has also covered major technology and AI events, giving her experience in both newsroom and on-ground reporting. Beyond journalism, Pragya is an avid gamer and a passionate reader of fiction. She enjoys exploring immersive worlds through games and books, with a particular interest in stories that offer new perspectives, ideas, and experiences.",
       "format_used": "narrative paragraphs",
-      "source_word_count": 462,
+      "source_word_count": 507,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: ['stock phrase: furthermore,', 'stock phrase: additionally,']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-23T10:34:24.158997+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 4,
+      "topic": "Top-performing Mutual Fund categories of 2026: Pharma, Innovation, and Small-cap funds lead the market",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "Investors are actively looking for portfolio validation at year-end. Highlighting the only three categories that managed double-digit returns provides actionable, high-value financial intelligence that readers use to rebalance their portfolios for the new year.",
+      "primary_keyword": "best performing mutual funds 2026",
+      "secondary_keywords": [
+        "top mutual fund schemes",
+        "pharma sectoral funds returns",
+        "small cap fund performance",
+        "investment strategy 2027"
+      ],
+      "labels": [
+        "Finance",
+        "Mutual Funds",
+        "Investment Strategy"
+      ],
+      "key_facts": [
+        "Only three mutual fund categories achieved double-digit returns in 2026",
+        "Pharma sectoral funds emerged as the top performer with 31.52% returns",
+        "Innovation thematic funds returned 12.70%",
+        "Small-cap funds rounded out the top three categories for the year"
+      ],
+      "source_title": "Only 3 mutual fund categories delivered double-digit returns in 2026: Check where investors made money; top schemes",
+      "source_url": "https://www.livemint.com/money/personal-finance/only-3-mutual-fund-categories-delivered-double-digit-returns-in-2026-check-where-investors-made-money-top-schemes-11798016744612.html",
+      "fingerprint": "61d1ccf6c498fd0f",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Kotak Healthcare Fund Yields 48.5% YTD, Leading 2026 Double\u2011Digit Returns",
+      "slug": "top-performing-mutual-funds-2026",
+      "search_description": "Pharma, innovation, and small-cap funds were the only categories to post double-digit returns in 2026. Review the top schemes for your portfolio planning.",
+      "image_prompt": "A professional financial workspace featuring a high-resolution monitor displaying a clean, rising stock market line graph in green, next to a sleek leather notebook and a fountain pen on a mahogany desk. The lighting is soft and natural, emphasizing a professional investment environment. In the background, a blurred, modern office setting suggests a quiet, focused analysis of financial data. The overall aesthetic is clean, premium, and calm, reflecting a serious approach to wealth management and portfolio evaluation.",
+      "image_alt": "A professional desk with a monitor showing rising investment charts representing market performance.",
+      "html_body": "<p>Pharma, innovation, and small-cap funds were the only categories to post double-digit returns in 2026. Review the top schemes for your portfolio planning.</p>\nMutual fund investors who sought double-digit gains in 2026 found them confined to just three equity segments, as debt, hybrid, gold, and silver products failed to breach the 10 percent threshold.\n\n<h2>Healthcare and Pharma Strategies Lead 2026 Returns</h2>\n\n<p>Sectoral funds focused on\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/money/personal-finance/only-3-mutual-fund-categories-delivered-double-digit-returns-in-2026-check-where-investors-made-money-top-schemes-11798016744612.html",
+      "source_title": "Only 3 mutual fund categories delivered double-digit returns in 2026: Check where investors made money; top schemes",
+      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+      "official_source_label": "e-paper",
+      "sources": [
+        {
+          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+          "label": "e-paper"
+        }
+      ],
+      "reference_text": "Only three mutual fund categories have delivered double-digit returns in 2026 across equity, debt, hybrid, gold and silver funds.\nThese are pharma sectoral funds, innovation thematic funds and small-cap funds, all of which fall under the equity mutual fund category. Here is how these categories performed and which schemes emerged as the top performers.\n| Category | YTD returns (%) | 3-year returns (%) | 5-year returns (%) | \n| Sectoral \u2013 Pharma | 31.52 | 22.51 | 17.97 | \n| Thematic \u2013 Innovation | 12.70 | 14.87 | 12.43 | \n| Small Cap | 10.88 | 10.37 | 14.37 | \nSource: Value Research Mutual Fund Monitor, Category average returns as on 22 December 2026\nHere is the list of top-performing schemes based on YTD, three-year, and five-year returns.\n| Fund name | YTD returns (%) | Fund name | 3-year returns (%) | Fund name | 5-year returns (%) | \n| Kotak Healthcare Fund | 48.47 | HDFC Pharma and Healthcare Fund | 32.18 | SBI Healthcare Opportunities Fund | 23.18 | \n| HDFC Pharma and Healthcare Fund | 45.20 | SBI Healthcare Opportunities Fund | 26.89 | Mirae Asset Healthcare Fund | 20.07 | \n| SBI Healthcare Opportunities Fund | 42.91 | Kotak Healthcare Fund | 26.44 | ICICI Prudential Healthcare Fund | 19.91 | \n| PGIM India Healthcare Fund | 41.12 | Mirae Asset Healthcare Fund | 25.57 | UTI Healthcare Fund | 19.59 | \n| WhiteOak Capital Pharma and Healthcare Fund | 40.85 | UTI Healthcare Fund | 24.15 | DSP Healthcare Fund | 18.78 | \nSource: Morningstar, Direct-growth plans, CAGR as on 22 December 2026\nAmong the top performers, Kotak Healthcare Fund led with 48.47% YTD returns, followed by HDFC Pharma and Healthcare Fund at 45.20%.\nInterestingly, SBI Healthcare Opportunities Fund was the only scheme to feature among the top five across all three investment horizons, indicating a relatively consistent showing across the periods considered.\n| Fund name | YTD returns (%) | Fund name | 3-year returns (%) | Fund name | 5-year returns (%) | \n| HDFC Innovation Fund | 26.11 | Union Innovation & Opportunities Fund | 19.23 | Kotak Pioneer Fund | 16.69 | \n| Bandhan Innovation Fund | 24.46 | Axis Innovation Fund | 17.94 | Axis Innovation Fund | 12.88 | \n| Union Innovation & Opportunities Fund | 21.02 | Kotak Pioneer Fund | 17.83 | \u2014 | \u2014 | \n| Axis Innovation Fund | 20.63 | ICICI Prudential Innovation Fund | 15.58 | \u2014 | \u2014 | \n| SBI Innovative Opportunities Fund | 17.63 | Nippon India Innovation Fund | 12.65 | \u2014 | \u2014 | \nSource: Value Research, Direct-growth plans, CAGR as on 22 December 2026\nHDFC Innovation Fund led with 26.11% YTD returns, followed by Bandhan Innovation Fund at 24.46%.\nHowever, Axis Innovation Fund is the only scheme to feature among the top five across all three investment horizons.\n| Fund name | YTD returns (%) | Fund name | 3-year returns (%) | Fund name | 5-year returns (%) | \n| TrustMF Small Cap Fund | 33.27 | Invesco India Small Cap Fund | 20.53 | Invesco India Small Cap Fund | 21.54 | \n| Samco Small Cap Fund | 29.41 | ITI Small Cap Fund | 18.98 | ITI Small Cap Fund | 20.50 | \n| Union Small Cap Fund | 27.63 | Bandhan Small Cap Fund | 17.41 | Bandhan Small Cap Fund | 20.04 | \n| Bank of India Small Cap Fund | 27.55 | Bank of India Small Cap Fund | 16.20 | Bank of India Small Cap Fund | 18.34 | \n| Invesco India Small Cap Fund | 26.48 | Union Small Cap Fund | 15.45 | Union Small Cap Fund | 17.96 | \nAmong the top five performers, TrustMF Small Cap Fund led with 33.27% YTD returns, followed by Samco Small Cap Fund at 29.41%.\nUnion Small Cap Fund, Bank of India Small Cap Fund and Invesco India Small Cap Fund featured among the top five performers across all three investment horizons, making them notable choices for investors comparing performance across periods.\nDisclaimer: This is for informational purposes only. Consult a SEBI-registered adviser before making investment decisions.\nSheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-related updates. She focuses on simplifying complex financial concepts and presenting them in a clear, reader-friendly manner, thereby helping audiences better understand investment trends, personal finance, and market developments. Her writing focuses on making finance more accessible to everyday readers while maintaining clarity, accuracy, and relevance. <br><br> She holds a degree in Economics (Hons.) along with an MBA in Finance, which has helped her develop a strong foundation in financial analysis, market understanding, and business reporting. Before joining journalism, she worked with finance and broking firms, where she closely followed market developments, investment strategies, and evolving industry trends. This practical exposure strengthened her understanding of financial markets. She has also written content across multiple formats and platforms, including YouTube, LinkedIn, and Instagram. <br><br> Over time, she has developed expertise in covering market-linked stories, investor-focused topics, and regulatory updates in a simplified yet informative style. She also enjoys reading and listening to Hindi poetry, reflecting her appreciation for literature and creative expression beyond the world of markets and numbers.",
+      "format_used": "source-matched structure",
+      "source_word_count": 885,
       "summary_label": "",
       "editorial_review_required": true
     },
@@ -120,66 +183,6 @@
       "article too short"
     ],
     "attempts": 0,
-    "saved_at": "2026-12-23T06:39:03.323806+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 17,
-      "topic": "Former Nokia India Head Tarun Chhabra appointed as new BSNL chairman",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "The appointment of a private-sector industry veteran to lead a major public sector telecom giant like BSNL is a significant shift that signals potential modernization and aggressive competition against private players like Jio and Airtel.",
-      "primary_keyword": "BSNL chairman appointment",
-      "secondary_keywords": [
-        "Tarun Chhabra BSNL",
-        "BSNL new chairman",
-        "Nokia India head",
-        "BSNL leadership change"
-      ],
-      "labels": [
-        "Tech",
-        "Telecom",
-        "Corporate News"
-      ],
-      "key_facts": [
-        "Tarun Chhabra is the former head of Nokia India",
-        "He is the first top-level executive from the private industry to be appointed to head BSNL",
-        "The appointment marks a strategic government move to revitalize the public sector telecom company"
-      ],
-      "source_title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
-      "source_url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html",
-      "fingerprint": "3da34cf2237b2ce9",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Former Nokia India Head Tarun Chhabra Appointed BSNL Chairman",
-      "slug": "tarun-chhabra-appointed-bsnl-chairman",
-      "search_description": "The Indian government has appointed former Nokia India head Tarun Chhabra as the new BSNL Chairman and Managing Director for a three-year term.",
-      "image_prompt": "A professional portrait of Tarun Chhabra standing in front of a modern office glass wall with a blurred Bharat Sanchar Nigam Ltd (BSNL) logo visible on a sleek corporate sign in the background. The scene features bright, natural indoor lighting, clean corporate aesthetics, and a shallow depth of field. The composition is professional, high-resolution, and captures a sense of corporate transition in a contemporary Indian office environment.",
-      "image_alt": "Tarun Chhabra, the newly appointed Chairman and Managing Director of BSNL, in an office setting.",
-      "html_body": "<p>The Union government has appointed Tarun Chhabra, the former head of Nokia India, as the new Chairman and Managing Director of Bharat Sanchar Nigam Ltd (BSNL). This decision represents a significant shift for the state-owned telecommunications provider, as it marks the first instance of the government selecting a senior executive from the private sector to lead the organization.</p>\n<h2>Terms of Appointment for Tarun Chhabra</h2>\n<p>The Department of Telecommunications issued an official order confirming that Chhabra will serve a three-year term in the role. The appointment was finalized under the authority granted by Article 111 of the Articles of Association of BSNL. According to the government order, the position is set at a pre-revised pay scale of \u20b980,000\u20131,25,000 (IDA).</p>\n<h2>Professional Background and Industry Experience</h2>\n<p>Chhabra brings over two decades of experience across sales, technology, and operations to the state-run firm. His career includes tenures at several prominent technology and telecommunications companies, including Siemens, Motorola, Nokia, and Nokia Siemens Networks. Most recently, he served as the country head for Nokia India, a position he assumed in April 2024. Prior to his time at Nokia, he managed APAC operations for a startup focused on artificial intelligence and big data analytics.</p>\n<p>His academic background includes a B.Tech degree from NIT Kurukshetra and an MBA from FMS Delhi. Throughout his career, Chhabra has engaged with the leadership teams of major Indian telecom operators, including Airtel, Vodafone, Idea, Reliance, Tata, and BSNL itself. His international experience spans operations in Malaysia, Indonesia, the Middle East, and North Africa.</p>\n<h2>Financial and Subscriber Challenges at BSNL</h2>\n<p>BSNL, which was established on October 1, 2000, and is headquartered in New Delhi, continues to navigate a difficult period regarding its subscriber metrics and financial health. Data cited from the Telecom Regulatory Authority of India (Trai) indicates that while the total mobile subscriber base reached 93 million by the end of June 2026, an increase from 92.9 million in the previous quarter and 90.5 million in June 2025, the company faces a persistent decline in its active user base. By the end of May 2026, the active subscriber count had fallen to 52.2 million.</p>\n<p>The financial performance of the company also reflects these pressures. In the first quarter of the 2027 fiscal year, BSNL reported a widened consolidated net loss of \u20b91,280 crore, compared to a loss of \u20b91,007 crore during the same period in the previous year. While the company saw a 4.2% increase in revenue from operations, reaching \u20b95,306 crore, this growth was outpaced by rising costs. Total expenses for the quarter grew by 5.5%, reaching a total of \u20b97,242.5 crore.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html",
-      "source_title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
-      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-      "official_source_label": "e-paper",
-      "sources": [
-        {
-          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-          "label": "e-paper"
-        }
-      ],
-      "reference_text": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years\nThe Centre has appointed former Nokia India head Tarun Chhabra as BSNL's CMD for three years, marking the first time a private-sector industry executive has been chosen to lead the state-owned telecom operator amid subscriber and financial challenges.\nThe Centre has appointed former Nokia India Country head Tarun Chhabra as the Chairman and Managing Director of Bharat Sanchar Nigam Ltd (BSNL), PTI reported.\nChhabra has been appointed for a period of three years.\n\"In exercise of the powers conferred under Article 111 of the Articles of Association of Bharat Sanchar Nigam Ltd (BSNL), competent authority is pleased to appoint Shri Tarun Chhabra, Head of MN Market India, Nokia Solutions and Networks India Pvt. Ltd, to the post of Chairman and Managing Director, Bharat Sanchar Nigam Limited (BSNL),\" an order issued by the Department of Telecommunications said.\n\"The appointment is in the pay scale of \u20b980,000-1,25,000 (IDA) (pre-revised),\" the order mentioned further.\nWho is Tarun Chhabra\nAccording to his LinkedIn profile, Chhabra has over 20 years of experience in sales, technology and operations. He has worked in companies including Siemens, Motorola, Nokia and Nokia Siemens Networks.\nHe is an alumnus of NIT Kurukshetra and FMS Delhi. He completed his B Tech from NIT and MBA from FMS.\nChhabra has worked with CXO's of all major telecom operators in India including Airtel, Vodafone, Idea, Reliance, TATA, BSNL and Maxis.\nHe has also worked with telecom operators in Indonesia, Malaysia, Middle East and North Africa region.\nChhabra was appointed as Nokia India Country in April 2024. Before joining Nokia he headed APAC operations for an Artificial Intelligence and Big Data analytics startup.\nChhabra's appointment is a first for the government, which has chosen a senior private-sector industry executive to head the state-owned telecom company.\nAbout BSNL\nBSNL is a state-owned telecommunications company providing mobile, broadband, fiber, and enterprise connectivity across the country. It's headquartered lies in New Delhi.\nIt was formed on October 1, 2000. According to an earlier report by Mint which cited data from the Trai, BSNL's total mobile subscriber base stood at 93 million at the end of June, compared to 92.9 million at the end of the preceding quarter. The subscriber base grew by 2.5 million from 90.5 million in June 2025.\nBSNL's active subscriber base has been on a consistent decline, falling to 52.2 million at the end of May, according to the Mint report.\nBSNL's consolidated net loss also widened to \u20b91,280 crore in Q1 FY27 from \u20b91,007 crore a year earlier, as expenses grew faster than revenue. Its total expenses rose 5.5% to \u20b97,242.5 crore, while revenue from operations increased 4.2% to \u20b95,306 crore.",
-      "format_used": "straight news brief",
-      "source_word_count": 455,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "numbers not found in source: ['2026', '2027']"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-23T08:33:43.728392+00:00"
+    "saved_at": "2026-12-23T10:40:25.621601+00:00"
   }
 ]
