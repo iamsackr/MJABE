@@ -3192,25 +3192,20 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
           var p7dCache = {};
           var p7dCurPath = window.location.pathname;
           function renderPostTrending(entries, catKey) {
-            var now = Date.now();
-            var list = [];
-            (entries || []).forEach(function(e) {
-              if (list.length >= 12) return;
-              var pub = (e.published && e.published.$t) ? Date.parse(e.published.$t) : 0;
-              var linkObj = (e.link || []).find(function(l) { return l.rel === 'alternate'; });
-              if (!linkObj || !linkObj.href || linkObj.href.indexOf(p7dCurPath) !== -1) return;
-              if (pub && pub >= now - 7 * 86400000) list.push(buildCompactArticleCard(e, linkObj.href));
-            });
-            if (list.length === 0 && (entries || []).length > 0) {
-              entries.forEach(function(e) {
+            mjGetViewsMap().then(function(vm) {
+              var sorted = mjSortTrendingEntries(entries, vm);
+              var list = [];
+              sorted.forEach(function(e) {
                 if (list.length >= 12) return;
                 var linkObj = (e.link || []).find(function(l) { return l.rel === 'alternate'; });
-                if (linkObj && linkObj.href && linkObj.href.indexOf(p7dCurPath) === -1) list.push(buildCompactArticleCard(e, linkObj.href));
+                if (!linkObj || !linkObj.href || linkObj.href.indexOf(p7dCurPath) !== -1) return;
+                list.push(buildCompactArticleCard(e, linkObj.href));
               });
-            }
-            p7dCache[catKey] = list.length ? list.join('') : '<p style="color:var(--text-muted);font-size:0.9rem;margin:8px 0;">No trending articles in this category yet.</p>';
-            grid7d.innerHTML = p7dCache[catKey];
-            box7d.style.display = 'block';
+              p7dCache[catKey] = list.length ? list.join('') : '<p style="color:var(--text-muted);font-size:0.9rem;margin:8px 0;">No trending articles in this category yet.</p>';
+              grid7d.innerHTML = p7dCache[catKey];
+              mjHydrateCardViews(grid7d);
+              box7d.style.display = 'block';
+            });
           }
           function loadPostTrending(cat) {
             var key = cat || 'all';
@@ -3234,6 +3229,39 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
         }
       }
 
+      function mjGetViewsMap() {
+        if (window.__mjViewsPromise) return window.__mjViewsPromise;
+        var dbUrl = 'https://manthan-jankari-46c54-default-rtdb.asia-southeast1.firebasedatabase.app';
+        window.__mjViewsPromise = fetch(dbUrl + '/views.json')
+          .then(function(r) { return r.ok ? r.json() : {}; })
+          .then(function(d) { window.__mjViewsData = (d && typeof d === 'object') ? d : {}; return window.__mjViewsData; })
+          .catch(function() { window.__mjViewsData = {}; return {}; });
+        return window.__mjViewsPromise;
+      }
+      function mjSortTrendingEntries(entries, viewsMap) {
+        var vm = viewsMap || window.__mjViewsData || {};
+        function slugOf(u) {
+          return (u.split('#')[0].split('/').pop() || 'home').replace(/\.html$/i, '').replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 80);
+        }
+        return (entries || []).slice().sort(function(a, b) {
+          var la = (a.link || []).find(function(l) { return l.rel === 'alternate'; });
+          var lb = (b.link || []).find(function(l) { return l.rel === 'alternate'; });
+          var va = la && la.href && typeof vm[slugOf(la.href)] === 'number' ? vm[slugOf(la.href)] : 0;
+          var vb = lb && lb.href && typeof vm[slugOf(lb.href)] === 'number' ? vm[slugOf(lb.href)] : 0;
+          if (vb !== va) return vb - va; // Most visited first
+          var pa = (a.published && a.published.$t) ? Date.parse(a.published.$t) : 0;
+          var pb = (b.published && b.published.$t) ? Date.parse(b.published.$t) : 0;
+          return pa - pb; // Tie-breaker: older post first, latest at bottom
+        });
+      }
+      function mjHydrateCardViews(root) {
+        var vm = window.__mjViewsData;
+        if (!vm || !root) return;
+        root.querySelectorAll('.skt-view-count[data-mj-slug]').forEach(function(el) {
+          var s = el.getAttribute('data-mj-slug');
+          if (s && typeof vm[s] === 'number') el.textContent = vm[s];
+        });
+      }
       function toFastThumb(u, w) {
         if (!u) return '';
         var tw = w || 320;
@@ -3498,25 +3526,19 @@ DISQUS_SHORTNAME=social-kit-tools</b:widget-setting>
         if (homeTrendGrid) {
           var trendCache = {};
           function renderTrendEntries(entries, catKey) {
-            var now = Date.now();
-            var c7d = [];
-            (entries || []).forEach(function(e) {
-              if (c7d.length >= 24) return;
-              var pub = (e.published && e.published.$t) ? Date.parse(e.published.$t) : 0;
-              var linkObj = (e.link || []).find(function(l) { return l.rel === 'alternate'; });
-              if (!linkObj || !linkObj.href) return;
-              if (pub && pub >= now - 7 * 86400000) c7d.push(buildCompactArticleCard(e, linkObj.href));
-            });
-            if (c7d.length === 0 && (entries || []).length > 0) {
-              entries.slice(0, 24).forEach(function(e) {
+            mjGetViewsMap().then(function(vm) {
+              var sorted = mjSortTrendingEntries(entries, vm);
+              var c7d = [];
+              sorted.slice(0, 24).forEach(function(e) {
                 var linkObj = (e.link || []).find(function(l) { return l.rel === 'alternate'; });
                 if (linkObj && linkObj.href) c7d.push(buildCompactArticleCard(e, linkObj.href));
               });
-            }
-            trendCache[catKey] = c7d.length
-              ? c7d.join('')
-              : '<p style="color:var(--text-muted);font-size:0.9rem;margin:8px 0;">No trending articles in this category yet.</p>';
-            homeTrendGrid.innerHTML = trendCache[catKey];
+              trendCache[catKey] = c7d.length
+                ? c7d.join('')
+                : '<p style="color:var(--text-muted);font-size:0.9rem;margin:8px 0;">No trending articles in this category yet.</p>';
+              homeTrendGrid.innerHTML = trendCache[catKey];
+              mjHydrateCardViews(homeTrendGrid);
+            });
           }
           function loadHomeTrending(cat) {
             var key = cat || 'all';
