@@ -57,8 +57,9 @@
       "article too short",
       "too much copied wording from source (14%)"
     ],
-    "attempts": 0,
-    "saved_at": "2026-12-23T18:37:44.212880+00:00"
+    "attempts": 1,
+    "saved_at": "2026-12-23T18:37:44.212880+00:00",
+    "next_retry_at": "2026-12-23T22:31:52.385077+00:00"
   },
   {
     "plan": {
