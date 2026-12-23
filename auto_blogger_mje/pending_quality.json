@@ -1,70 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 2,
-      "topic": "Infosys and NHAI among major firms named in record \u20b940,449 crore GST evasion cases for FY26",
-      "category": "Auto",
-      "platform": "general",
-      "discover_angle": "The involvement of blue-chip giants like Infosys and government bodies like NHAI in a massive GST evasion probe creates high curiosity and concern among Indian taxpayers and investors regarding corporate compliance.",
-      "primary_keyword": "Infosys GST evasion case",
-      "secondary_keywords": [
-        "NHAI GST evasion",
-        "GST evasion cases India FY26",
-        "corporate tax news India",
-        "GST investigation latest"
-      ],
-      "labels": [
-        "Finance",
-        "Corporate News",
-        "GST Updates"
-      ],
-      "key_facts": [
-        "India recorded 5,266 corporate GST evasion cases in FY26",
-        "Total amount involved in GST evasion reached \u20b940,449 crore",
-        "This represents the highest case count for GST evasion in the last five years",
-        "Infosys and the National Highways Authority of India (NHAI) are among the entities named in the government list"
-      ],
-      "source_title": "Infosys, NHAI among top 10 corporate entities named in GST irregularities",
-      "source_url": "https://www.newindianexpress.com/business/2026/Dec/23/infosys-nhai-among-top-10-corporate-entities-named-in-gst-irregularities",
-      "fingerprint": "e0d2dd498d4bc8a0",
-      "category_fallback": false
-    },
-    "article": {
-      "title": "Infosys, NHAI Among Top 10 Firms Linked to \u20b940,449 Crore GST Irregularities",
-      "slug": "infosys-nhai-gst-evasion-probe",
-      "search_description": "The Finance Ministry has named Infosys and NHAI among the top 10 entities linked to GST irregularities in a \u20b940,449 crore case list for the 2026 fiscal year.",
-      "image_prompt": "A high-angle professional photograph of a modern glass-fronted corporate office building exterior in India during daylight. A large, clear, official Infosys company logo is prominently displayed on a sleek metal sign near the entrance. In the background, a busy urban highway scene with traffic suggests the presence of public infrastructure. The lighting is natural and crisp, highlighting the textures of glass, steel, and concrete. The composition is clean, authoritative, and focused on corporate accountability.",
-      "image_alt": "The Infosys corporate logo displayed on a building exterior during a government tax investigation.",
-      "html_body": "<p>The Union Finance Ministry has officially identified Infosys Ltd and the National Highways Authority of India (NHAI) as two of the top 10 corporate entities associated with Goods and Services Tax (GST) irregularities. This disclosure was made public on Monday through a written response in the Rajya Sabha, provided by Minister of State for Finance Pankaj Chaudhary in answer to an unstarred parliamentary question.</p>\n<h2>Entities Linked to GST Irregularities</h2>\n<p>Beyond the inclusion of Infosys and the NHAI, the ministry\u2019s list highlights a significant presence of firms operating within the online gaming and technology sectors. The identified companies include Sporta Technologies, Bazzi Networks, Deltatech Gaming, Head Digital Works, Winzo Games, First Games Technology, Skillwin Technology, and Wegofin Digital Solutions, which is also known as Xsilica. Despite naming these organizations, the government did not release specific details regarding the nature of the alleged irregularities or the exact financial amounts linked to each individual entity.</p>\n<h2>Trends in GST Evasion Cases</h2>\n<p>Data released by the Central Board of Indirect Taxes and Customs (CBIC) reveals a consistent upward trend in the volume of GST evasion cases registered against corporate entities. Records show that the number of such cases grew from 2,821 in the 2021-22 financial year to 5,266 by the 2025-26 financial year. While the frequency of these cases has steadily increased, the total financial value associated with them has shown significant volatility over the same five-year window.</p>\n<p>The financial impact of these cases was recorded at \u20b925,824 crore in FY22, climbing to \u20b954,387 crore in FY23, and reaching a peak of \u20b91.19 lakh crore in FY24. Following that peak, the total amount involved dropped to \u20b983,815 crore in FY25 and further decreased to \u20b940,449 crore in FY26. Despite these fluctuations in evasion-related figures, the Finance Ministry noted that corporate entities collectively contributed a total of \u20b946.42 lakh crore in GST payments between FY22 and FY26.</p>\n<h2>Status of Infosys Tax Litigation</h2>\n<p>The annual report for Infosys for the 2025-26 period acknowledges ongoing GST litigation amounting to \u20b9326 crore. Notably, this report does not reference a \u20b932,403 crore integrated GST (IGST) demand notice that was issued to the company by tax authorities in 2024. According to subsequent media reports, the Directorate General of GST Intelligence (DGGI) concluded that specific case in 2025. When contacted for comment regarding these findings, Infosys did not provide a statement. Separately, tax authorities have issued demand notices totaling more than \u20b91 lakh crore specifically to companies within the online gaming industry.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.newindianexpress.com/?utm_source=NIEmenu&amp;utm_medium=HeaderMenu&amp;utm_campaign=NIEwebsite\" rel=\"nofollow noopener\" target=\"_blank\">E-PAPER</a></p>",
-      "style_problems_left": [
-        "uniform sentence length; vary sentence rhythm like a human editor"
-      ],
-      "has_source": true,
-      "source_url": "https://www.newindianexpress.com/business/2026/Dec/23/infosys-nhai-among-top-10-corporate-entities-named-in-gst-irregularities",
-      "source_title": "Infosys, NHAI among top 10 corporate entities named in GST irregularities",
-      "official_source_url": "https://epaper.newindianexpress.com/?utm_source=NIEmenu&amp;utm_medium=HeaderMenu&amp;utm_campaign=NIEwebsite",
-      "official_source_label": "E-PAPER",
-      "sources": [
-        {
-          "url": "https://epaper.newindianexpress.com/?utm_source=NIEmenu&amp;utm_medium=HeaderMenu&amp;utm_campaign=NIEwebsite",
-          "label": "E-PAPER"
-        }
-      ],
-      "reference_text": "NEW DELHI: The Finance Ministry has named Infosys Ltd and the National Highways Authority of India (NHAI) among the top 10 corporate entities linked to Goods and Services Tax (GST) irregularities, according to data tabled in the Rajya Sabha on Monday.\nThe list also includes several online gaming and technology companies, such as Sporta Technologies, Bazzi Networks, Deltatech Gaming, Head Digital Works, Winzo Games, First Games Technology, Skillwin Technology and Wegofin Digital Solutions (Xsilica).\nThe information was provided by Minister of State for Finance Pankaj Chaudhary in a written reply to an unstarred question on corporate tax payments and irregularities. However, the government did not disclose the amounts involved or provide details of the alleged irregularities.\nThe newspaper reached out to Infosys for its response but did not receive a comment at the time of filing this report. The company\u2019s annual report for 2025-26 shows ongoing GST litigation involving Rs 326 crore. However, it does not mention the Rs 32,403 crore integrated GST (IGST) demand notice issued by GST authorities in 2024.\nAccording to media reports, the Directorate General of GST Intelligence (DGGI) closed the case in 2025. GST authorities have also issued tax demand notices exceeding Rs 1 lakh crore to online companies.\nMeanwhile, data from the Central Board of Indirect Taxes and Customs (CBIC) show that the number of GST evasion cases booked against corporate entities increased from 2,821 in FY22 to 5,266 in FY26. However, the amount involved has fluctuated over the period.\nThe amount involved in GST evasion cases stood at Rs 25,824 crore in FY22, rising to Rs 54,387 crore in FY23 before surging to Rs 1.19 lakh crore in FY24. It subsequently declined to Rs 83,815 crore in FY25 and further to rs 40,449 crore in FY26.\nThus, while the number of cases booked has risen consistently over the five-year period, the amount involved has fallen sharply from its FY24 peak.\nThe Finance Ministry\u2019s reply also showed that corporate entities contributed a total of \u20b946.42 lakh crore in GST between FY22 and FY26.",
-      "format_used": "source-matched structure",
-      "source_word_count": 339,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['uniform sentence length; vary sentence rhythm like a human editor']",
-      "copied sentence structure from source (3 sentences)"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-23T06:31:27.155545+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 1,
       "topic": "Delivery agent wades into open sewer to retrieve phone in South Delhi\u2019s Sangam Vihar",
       "category": "Auto",
@@ -185,5 +121,65 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-23T06:39:03.323806+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 17,
+      "topic": "Former Nokia India Head Tarun Chhabra appointed as new BSNL chairman",
+      "category": "Tech",
+      "platform": "general",
+      "discover_angle": "The appointment of a private-sector industry veteran to lead a major public sector telecom giant like BSNL is a significant shift that signals potential modernization and aggressive competition against private players like Jio and Airtel.",
+      "primary_keyword": "BSNL chairman appointment",
+      "secondary_keywords": [
+        "Tarun Chhabra BSNL",
+        "BSNL new chairman",
+        "Nokia India head",
+        "BSNL leadership change"
+      ],
+      "labels": [
+        "Tech",
+        "Telecom",
+        "Corporate News"
+      ],
+      "key_facts": [
+        "Tarun Chhabra is the former head of Nokia India",
+        "He is the first top-level executive from the private industry to be appointed to head BSNL",
+        "The appointment marks a strategic government move to revitalize the public sector telecom company"
+      ],
+      "source_title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
+      "source_url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html",
+      "fingerprint": "3da34cf2237b2ce9",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Former Nokia India Head Tarun Chhabra Appointed BSNL Chairman",
+      "slug": "tarun-chhabra-appointed-bsnl-chairman",
+      "search_description": "The Indian government has appointed former Nokia India head Tarun Chhabra as the new BSNL Chairman and Managing Director for a three-year term.",
+      "image_prompt": "A professional portrait of Tarun Chhabra standing in front of a modern office glass wall with a blurred Bharat Sanchar Nigam Ltd (BSNL) logo visible on a sleek corporate sign in the background. The scene features bright, natural indoor lighting, clean corporate aesthetics, and a shallow depth of field. The composition is professional, high-resolution, and captures a sense of corporate transition in a contemporary Indian office environment.",
+      "image_alt": "Tarun Chhabra, the newly appointed Chairman and Managing Director of BSNL, in an office setting.",
+      "html_body": "<p>The Union government has appointed Tarun Chhabra, the former head of Nokia India, as the new Chairman and Managing Director of Bharat Sanchar Nigam Ltd (BSNL). This decision represents a significant shift for the state-owned telecommunications provider, as it marks the first instance of the government selecting a senior executive from the private sector to lead the organization.</p>\n<h2>Terms of Appointment for Tarun Chhabra</h2>\n<p>The Department of Telecommunications issued an official order confirming that Chhabra will serve a three-year term in the role. The appointment was finalized under the authority granted by Article 111 of the Articles of Association of BSNL. According to the government order, the position is set at a pre-revised pay scale of \u20b980,000\u20131,25,000 (IDA).</p>\n<h2>Professional Background and Industry Experience</h2>\n<p>Chhabra brings over two decades of experience across sales, technology, and operations to the state-run firm. His career includes tenures at several prominent technology and telecommunications companies, including Siemens, Motorola, Nokia, and Nokia Siemens Networks. Most recently, he served as the country head for Nokia India, a position he assumed in April 2024. Prior to his time at Nokia, he managed APAC operations for a startup focused on artificial intelligence and big data analytics.</p>\n<p>His academic background includes a B.Tech degree from NIT Kurukshetra and an MBA from FMS Delhi. Throughout his career, Chhabra has engaged with the leadership teams of major Indian telecom operators, including Airtel, Vodafone, Idea, Reliance, Tata, and BSNL itself. His international experience spans operations in Malaysia, Indonesia, the Middle East, and North Africa.</p>\n<h2>Financial and Subscriber Challenges at BSNL</h2>\n<p>BSNL, which was established on October 1, 2000, and is headquartered in New Delhi, continues to navigate a difficult period regarding its subscriber metrics and financial health. Data cited from the Telecom Regulatory Authority of India (Trai) indicates that while the total mobile subscriber base reached 93 million by the end of June 2026, an increase from 92.9 million in the previous quarter and 90.5 million in June 2025, the company faces a persistent decline in its active user base. By the end of May 2026, the active subscriber count had fallen to 52.2 million.</p>\n<p>The financial performance of the company also reflects these pressures. In the first quarter of the 2027 fiscal year, BSNL reported a widened consolidated net loss of \u20b91,280 crore, compared to a loss of \u20b91,007 crore during the same period in the previous year. While the company saw a 4.2% increase in revenue from operations, reaching \u20b95,306 crore, this growth was outpaced by rising costs. Total expenses for the quarter grew by 5.5%, reaching a total of \u20b97,242.5 crore.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/companies/news/who-is-tarun-chhabra-former-nokia-india-head-appointed-bsnl-chairman-and-managing-director-for-three-years-11798010890784.html",
+      "source_title": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years",
+      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+      "official_source_label": "e-paper",
+      "sources": [
+        {
+          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
+          "label": "e-paper"
+        }
+      ],
+      "reference_text": "Who is Tarun Chhabra? Former Nokia India head appointed BSNL chairman and managing director for three years\nThe Centre has appointed former Nokia India head Tarun Chhabra as BSNL's CMD for three years, marking the first time a private-sector industry executive has been chosen to lead the state-owned telecom operator amid subscriber and financial challenges.\nThe Centre has appointed former Nokia India Country head Tarun Chhabra as the Chairman and Managing Director of Bharat Sanchar Nigam Ltd (BSNL), PTI reported.\nChhabra has been appointed for a period of three years.\n\"In exercise of the powers conferred under Article 111 of the Articles of Association of Bharat Sanchar Nigam Ltd (BSNL), competent authority is pleased to appoint Shri Tarun Chhabra, Head of MN Market India, Nokia Solutions and Networks India Pvt. Ltd, to the post of Chairman and Managing Director, Bharat Sanchar Nigam Limited (BSNL),\" an order issued by the Department of Telecommunications said.\n\"The appointment is in the pay scale of \u20b980,000-1,25,000 (IDA) (pre-revised),\" the order mentioned further.\nWho is Tarun Chhabra\nAccording to his LinkedIn profile, Chhabra has over 20 years of experience in sales, technology and operations. He has worked in companies including Siemens, Motorola, Nokia and Nokia Siemens Networks.\nHe is an alumnus of NIT Kurukshetra and FMS Delhi. He completed his B Tech from NIT and MBA from FMS.\nChhabra has worked with CXO's of all major telecom operators in India including Airtel, Vodafone, Idea, Reliance, TATA, BSNL and Maxis.\nHe has also worked with telecom operators in Indonesia, Malaysia, Middle East and North Africa region.\nChhabra was appointed as Nokia India Country in April 2024. Before joining Nokia he headed APAC operations for an Artificial Intelligence and Big Data analytics startup.\nChhabra's appointment is a first for the government, which has chosen a senior private-sector industry executive to head the state-owned telecom company.\nAbout BSNL\nBSNL is a state-owned telecommunications company providing mobile, broadband, fiber, and enterprise connectivity across the country. It's headquartered lies in New Delhi.\nIt was formed on October 1, 2000. According to an earlier report by Mint which cited data from the Trai, BSNL's total mobile subscriber base stood at 93 million at the end of June, compared to 92.9 million at the end of the preceding quarter. The subscriber base grew by 2.5 million from 90.5 million in June 2025.\nBSNL's active subscriber base has been on a consistent decline, falling to 52.2 million at the end of May, according to the Mint report.\nBSNL's consolidated net loss also widened to \u20b91,280 crore in Q1 FY27 from \u20b91,007 crore a year earlier, as expenses grew faster than revenue. Its total expenses rose 5.5% to \u20b97,242.5 crore, while revenue from operations increased 4.2% to \u20b95,306 crore.",
+      "format_used": "straight news brief",
+      "source_word_count": 455,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "numbers not found in source: ['2026', '2027']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-23T08:33:43.728392+00:00"
   }
 ]
