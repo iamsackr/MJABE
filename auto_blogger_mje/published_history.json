@@ -179,6 +179,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-23T12:37:35.255552+00:00",
+      "title": "Raghav Chadha Accuses Swiggy and Zomato of Using Dark Patterns",
+      "category": "Finance",
+      "source_title": "Raghav Chadha claims Swiggy, Zomato are looting customers, restaurants, flags \u2018dark patterns\u2019",
+      "source_url": "https://www.hindustantimes.com/india-news/swiggy-zomato-looting-small-restaurants-customers-raghav-chadha-urges-transparency-in-food-delivery-platforms-101798024493089.html",
+      "fingerprint": "bc25bcf3bdff228c",
+      "url": "https://en.manthanjankari.com/2026/12/raghav-chadha-targets-swiggy-zomato.html",
+      "image": "auto_blogger_mje/images/20261223-1237-raghav-chadha-targets-swiggy-zomato-dark-patterns.jpg",
+      "format": "source-matched structure",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
