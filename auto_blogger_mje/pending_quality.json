@@ -2,130 +2,6 @@
   {
     "plan": {
       "chosen_index": 10,
-      "topic": "Government defers implementation of UPI Merchant Discount Rate (MDR) for transactions above \u20b92,000",
-      "category": "Finance",
-      "platform": "general",
-      "discover_angle": "This is a major relief for millions of small merchants and UPI users in India who were concerned about potential transaction fees. The 'no fresh date' announcement creates high curiosity for business owners and digital payment users.",
-      "primary_keyword": "UPI MDR charges",
-      "secondary_keywords": [
-        "UPI transaction fees",
-        "UPI payment rules India",
-        "Merchant Discount Rate news",
-        "UPI latest update"
-      ],
-      "labels": [
-        "Finance",
-        "Digital Payments",
-        "Government Policy"
-      ],
-      "key_facts": [
-        "The government has officially put the UPI MDR framework on hold for transactions above \u20b92,000.",
-        "No new implementation date has been announced by the authorities.",
-        "The proposal aimed to charge merchants for specific high-value UPI transactions."
-      ],
-      "source_title": "Relief for merchants? UPI MDR rollout for transactions above  \u20b92,000 put on hold; no fresh date announced yet",
-      "source_url": "https://www.livemint.com/money/relief-for-merchants-upi-mdr-rollout-for-transactions-above-rs-2-000-put-on-hold-no-fresh-date-announced-yet-11798046480519.html",
-      "fingerprint": "79619a72ee37a645",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Government Defers UPI Merchant Charges for Transactions Over \u20b92,000",
-      "slug": "government-defers-upi-mdr-charges",
-      "search_description": "The central government has officially deferred the implementation of the proposed UPI Merchant Discount Rate for transactions exceeding \u20b92,000.",
-      "image_prompt": "A professional, high-angle shot of a modern, clean digital storefront counter in an urban Indian market. A smartphone displaying a generic digital payment interface sits next to a QR code payment stand. The scene is brightly lit with warm, natural afternoon sunlight streaming through a window, reflecting off a polished wooden surface. No text on screens, no people, minimalist business aesthetic, soft depth of field.",
-      "image_alt": "A smartphone and a QR code payment stand on a wooden counter representing digital transactions.",
-      "html_body": "<p>The central government has officially deferred the implementation of the Merchant Discount Rate (MDR) framework for specific transactions on the Unified Payments Interface (UPI). The decision means that the proposed charges for transactions exceeding \u20b92,000 will not take effect for now, and authorities have not provided a fresh timeline for the rollout.</p>\n<div class=\"skt-quick-takeaway\">\n    <p><strong>Quick Takeaway:</strong> The central government has deferred the implementation of the Merchant Discount Rate (MDR) framework for UPI transactions. No new date has been set for the policy, which was originally intended to introduce fees for specific high-value merchant payments while exempting the vast majority of small-scale and personal transactions.</p>\n</div>\n<h2>Status of the UPI Merchant Discount Rate Framework</h2>\n\n<p>Minister of State for Finance Pankaj Chaudhary confirmed the development in a written reply to the Rajya Sabha on Tuesday. He stated that the National Payments Corporation of India (NPCI) informed the government that the UPI and Services Steering Committee, which holds the authority to decide on the applicability and implementation of such frameworks, has decided to put the plan on hold.</p>\n\n<p>The proposed framework had previously faced delays. Originally announced in September with a planned effective date of 15 October, the implementation was initially postponed until after the festive season. The government cited the importance of the festive period as the primary reason for the initial delay, opting to push the implementation back to avoid disruption during a peak period for retail activity.</p>\n\n<h2>Proposed Fee Structure and Exemptions</h2>\n\n<p>Under the proposed structure, merchants would have been subject to an MDR of 0.4% on transactions above \u20b92,000. The framework established a maximum charge of \u20b9300, which would apply specifically to transactions of \u20b975,000 and above. The MDR is a fee paid by merchants to banks or payment service providers to cover the costs of processing digital payments.</p>\n\n<p>The proposal also included specific flat charges of \u20b95 for transactions in sectors such as railways, telecommunications, insurance, and fuel. Despite these proposed changes, the Ministry of Finance previously noted that 96% of merchant transactions in India would remain unaffected by the framework. The policy was designed to provide a sustainable revenue stream for banks and payment service providers, intended to support ongoing investment in digital payment infrastructure, cybersecurity, and technological innovation.</p>\n\n<h2>Protections for Consumers and Small Businesses</h2>\n\n<p>The framework included explicit safeguards for both consumers and smaller merchants. The Ministry of Finance stated that merchants would not be permitted to pass these additional costs on to their customers. Furthermore, all person-to-person personal UPI transactions would continue to remain free of charge, ensuring that the daily financial habits of individual users remain unaffected by the policy.</p>\n\n<p>Small businesses also received specific protections under the proposal. Transactions up to \u20b91 lakh per month for street vendors, categorized under a specified small merchant classification, would remain exempt from the charges. By maintaining these exemptions, the government aimed to balance the need for sustainable digital payment infrastructure with the goal of protecting small businesses and consumers from additional payment costs.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
-      "style_problems_left": [
-        "stock phrase: furthermore,"
-      ],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/money/relief-for-merchants-upi-mdr-rollout-for-transactions-above-rs-2-000-put-on-hold-no-fresh-date-announced-yet-11798046480519.html",
-      "source_title": "Relief for merchants? UPI MDR rollout for transactions above  \u20b92,000 put on hold; no fresh date announced yet",
-      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-      "official_source_label": "e-paper",
-      "sources": [
-        {
-          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-          "label": "e-paper"
-        }
-      ],
-      "reference_text": "The central government has announced that the rollout of the Merchant Discount Rate (MDR) on some Unified Payments Interface (UPI) transactions will for now remain on hold. It has not announced a fresh date for the implementation of the same.\nMinister of State for Finance Pankaj Chaudhary said in a written reply to the Rajya Sabha on Tuesday that the implementation of the framework has been deferred.\n\"The National Payments Corporation of India (NPCI) has informed that the framework for Merchant Discount Rate (MDR) on Unified Payments Interface (UPI) transactions, including its applicability and implementation, has been decided by the UPI & Services Steering Committee. Further, the implementation has been deferred,\" Chaudhary said.\nThe framework, which was first announced in September, was set to come into effect on 15 October, but it was then postponed until after Diwali, with the festive season being cited as the reason.\nMDR is a fee which merchants pay to banks or payment service providers for processing digital payments.\nAs per the proposal, an MDR of 0.4% was proposed to be levied on transactions which exceed \u20b92,000. The maximum charge that can be levied is \u20b9300, and this fee is only applicable for transactions of \u20b975,000 and above.\nIn public sectors like railways, telecommunications, insurance and fuel, these transactions would attract a flat charge of \u20b95.\nBut this fee is only applicable for merchants. All other person-to-person personal UPI transactions would continue to be free.\nMoreover, transactions up to \u20b91 lakh per month for street vendors through UPI under a specified small merchant category, would also remain exempt from the charges.\nThe Finance Ministry had, on 15 September, had announced that 96% of merchant transactions in the country would continue to remain unaffected as per the framework proposed. The ministry had also announced that merchants would not be allowed to pass on these charges to their consumers.\nThe framework is aimed at providing a sustainable revenue stream for banks and payment service providers to invest in digital payment infrastructure, cybersecurity and technological innovation, while protecting small businesses and consumers from additional payment costs.\nWith ANI inputs\nFor about a decade, Livemint\u2014News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on all the listed companies on BSE and NSE, startups, mutual funds, Union ministries, geopolitics, and untapped human interest stories from around the world, helping our readers to stay informed on the latest developments around the globe. Our Coverage Areas 1. Companies: Comprehensive news and analysis on listed and unlisted companies, corporate announcements, corporate chatter, C-suite, business trends, hiring alerts, layoffs, work-life balance, world's top billionaires and richest and more. 2. Personal finance: Insights into mutual funds, small savings schemes like - PPF, SSY, post office savings scheme, stock to watch, personal loans, credit cards, top bank FDs, real estate, income tax and more. 3. Politics: Comprehensive coverage of general elections, state elections and bypolls, Lok Sabha, Vidhan Sabha, Parliament, PMO, PIB, finance ministry, home ministry, among other union ministries and government departments. 4. National News: From metro cities like Delhi, Mumbai, and e to untapped stories from rural India, we cover human interest, health, education, crime and courts, and law and order, among other areas of public interest. 5. Economy: In-depth analysis of India's macro and micro-economic indicators like- GDP, inflation, forex, fiscal deficit, current account deficit, interest rate cycle, economic recovery, RBI circulars, indirect taxes, GST, Insolvency and Bankruptcy imports, exports and everything that impacts Indian economy. 6. Geopolitics: Well-rounded and deeply researched coverage on US News, Oval Office European Union, Ukraine Russia War, middle-east crisis, royal families and global leaders like - Donald Trump, Vladimir Putin, Kim Jong Un, Xi Jinping and premiers of other leading economies in the world. Meet the Team 1. Gulam Jeelani, Political Affairs Editor 2. Sugam Singhal, Senior Assistant Editor 3. Chanchal, Assistant Editor 4. Sanchari Ghosh, Chief Content Producer 5. Pratik Prashant Mukane, Chief Content Producer 6. Sayantani Biswas, Chief Content Producer 7. Ravi Hari, Deputy Chief Content Producer 8. Garvit Bhirani, Deputy Chief Content Producer 9. Akriti Anand, Senior Content Producer 10. Jocelyn Felix Fernandes, Senior Content Producer 11. Swastika Das Sharma, Content Producer 12. Mausam Jha, Content Producer 13. Riya R Alex, Trainee Content Producer",
-      "format_used": "news report",
-      "source_word_count": 721,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['stock phrase: furthermore,']",
-      "copied sentence structure from source (2 sentences)"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-23T22:34:30.604048+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 13,
-      "topic": "Mohammed Shami's emotional meeting with PM Narendra Modi at National Farmers' Day event",
-      "category": "India",
-      "platform": "general",
-      "discover_angle": "The viral imagery of PM Modi hugging cricketer Mohammed Shami at a high-profile public event creates a strong emotional and patriotic hook for Indian readers, driving high CTR through curiosity about their interaction.",
-      "primary_keyword": "Mohammed Shami PM Modi meeting",
-      "secondary_keywords": [
-        "Mohammed Shami Hapur event",
-        "PM Narendra Modi National Farmers Day",
-        "Mohammed Shami latest news",
-        "Indian cricketer meets PM"
-      ],
-      "labels": [
-        "India",
-        "Cricket",
-        "Politics"
-      ],
-      "key_facts": [
-        "Cricketer Mohammed Shami met PM Narendra Modi at an event in Hapur.",
-        "The meeting took place on the occasion of National Farmers' Day.",
-        "Shami described the meeting as an 'honour' and expressed gratitude for the PM's warmth.",
-        "The interaction included a notable moment where the Prime Minister hugged the cricketer."
-      ],
-      "source_title": "\u2018Grateful for your warmth\u2019: Mohammed Shami's Insta post after meeting PM Modi",
-      "source_url": "https://www.hindustantimes.com/india-news/grateful-for-your-warmth-mohammed-shamis-insta-post-after-meeting-pm-modi-101798043976039.html",
-      "fingerprint": "d635fee470cd9e4f",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "PM Modi Hugs Mohammed Shami at National Farmers' Day Event in Hapur",
-      "slug": "mohammed-shami-pm-modi-meeting-hapur",
-      "search_description": "Cricketer Mohammed Shami met Prime Minister Narendra Modi during a National Farmers' Day event in Hapur, sparking discussion on his future career plans.",
-      "image_prompt": "A realistic, high-quality photograph showing Indian Prime Minister Narendra Modi sharing a warm, respectful moment with cricketer Mohammed Shami during a public event in Hapur. The scene captures the interaction with a professional documentary aesthetic, featuring natural daylight, a crowd in the blurred background, and a sense of formal occasion. The lighting is bright and even, highlighting the expressions of the two individuals as they engage in conversation.",
-      "image_alt": "Prime Minister Narendra Modi and cricketer Mohammed Shami at a public event in Hapur.",
-      "html_body": "<p>Indian fast bowler Mohammed Shami met Prime Minister Narendra Modi in Hapur on Wednesday during a public event held to mark National Farmers' Day. The gathering served as the official inauguration of year-long celebrations dedicated to the 125th birth anniversary of former Prime Minister Chaudhary Charan Singh.</p>\n<h2>Interaction Between Mohammed Shami and PM Narendra Modi</h2>\n<p>During the event, Prime Minister Narendra Modi and Mohammed Shami shared a public moment when the Prime Minister hugged the cricketer. Following the interaction, Shami utilized his Instagram account to share his thoughts on the meeting. In an Instagram story, the athlete described the encounter as an honour and publicly thanked the Prime Minister for his warmth and kind words.</p>\n<h2>Political Speculation and RLD Presence</h2>\n<p>The event was attended by Union Minister and Rashtriya Lok Dal (RLD) chief Jayant Chaudhary, who is the grandson of the late Chaudhary Charan Singh. Shami\u2019s presence at the function has fueled ongoing public speculation that the cricketer might join the RLD to contest the upcoming Uttar Pradesh Assembly elections. Despite these reports, Shami has not confirmed any political affiliation and remains non-committal regarding a potential career transition into politics.</p>\n<p>When approached by members of the media regarding these rumors, Shami did not provide a definitive confirmation or denial. He explained that his attendance was strictly due to an invitation extended by Jayant Chaudhary for the commemoration of the former Prime Minister. Shami stated that he would clarify his future intentions in due course. He further mentioned that he had received an additional invitation from the Union Minister for a sports-related event scheduled for January 16, noting that he felt compelled to accept the invitation.</p>\n<h2>Mohammed Shami's Cricket Career Status</h2>\n<p>The 36-year-old athlete continues to be an active participant in professional cricket. On November 6, Shami officially announced his retirement from Test cricket, concluding a 13-year tenure in the format. Throughout his Test career, he represented India in 64 matches, securing 229 wickets at an average of 27.71, a record that includes six five-wicket hauls.</p>\n<p>Shami is currently focusing on a return to India's white-ball cricket squad. His long-term professional goals include participating in the 2027 ICC Men's Cricket World Cup, which is scheduled to be hosted by South Africa, Namibia, and Zimbabwe. In addition to his Test statistics, Shami has been a significant contributor in limited-overs formats, having claimed 206 wickets across 108 One Day Internationals and 27 wickets in 25 T20 Internationals. His total international career tally stands at 462 wickets from 197 matches.</p>\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/grateful-for-your-warmth-mohammed-shamis-insta-post-after-meeting-pm-modi-101798043976039.html",
-      "source_title": "\u2018Grateful for your warmth\u2019: Mohammed Shami's Insta post after meeting PM Modi",
-      "official_source_url": "https://accounts.hindustantimes.com/ht/manage_profile",
-      "official_source_label": "Edit Profile",
-      "sources": [
-        {
-          "url": "https://accounts.hindustantimes.com/ht/manage_profile",
-          "label": "Edit Profile"
-        }
-      ],
-      "reference_text": "\u2018Grateful for your warmth\u2019: Mohammed Shami's Insta post after meeting PM Modi\nCricketer Mohammed Shami called it an 'honour' to meet PM Narendra Modi at a Hapur event on National Farmers' Day, where the PM hugged him.\nIndian cricketer Mohammed Shami on Wednesday said that it was an \"honour\" to meet Prime Minister Narendra Modi in Hapur on the occasion of National Farmers' Day.\nPM Modi and Shami met during a public event organised to inaugurate the year-long celebrations marking the 125th birth anniversary of former Prime Minister Chaudhary Charan Singh.\nPM Modi shared a warm moment with Shami, hugging the Indian fast bowler during the gathering.\nAlso read: Mohammed Shami meets PM Modi in Hapur, responds to questions on joining politics\nIn an Instagram story, Shami wrote, \u201cAn honour to meet Hon'ble Prime Minister Shri @narendramodi ji. Grateful for your warmth and kind words. @narendramodi.\u201d\nNotably, Shami\u2019s meeting with PM Modi came amid growing speculation that the cricketer could join the Rashtriya Lok Dal (RLD) soon and contest the upcoming Uttar Pradesh Assembly elections.\nHowever, Shami remained non-committal about speculation surrounding his possible entry into politics and is yet to announce an affiliation with any political party.\nRashtriya Lok Dal (RLD) chief and Union Minister Jayant Chaudhary, the grandson of Chaudhary Charan Singh, was also present at the event held in Hapur.\nWhen asked by the media whether Shami was planning to enter politics, he did not confirm or rule out the possibility, saying that he had attended the programme following an invitation from Jayant Chaudhary.\nReacting to the questions of the media, Shami said, \"It will be made clear in due course what needs to be done and what doesn\u2019t. For now, I was invited here, specifically by Jayant-bhai, to attend the 125th-anniversary commemoration (of former Prime Minister Chaudhary Charan Singh). I\u2019ve also received an invitation for the 16th (January) and that event is related to sports. Since sir has invited me, so there\u2019s no way I could say no.\"\nAlso read: Buzz grows over pacer Mohammed Shami as RLD pick for Uttar Pradesh polls\nThe 36-year-old fast bowler remains an active cricketer and is eyeing a return to India's white-ball set-up, with the 2027 ICC Men's Cricket World Cup scheduled to be held in South Africa, Zimbabwe and Namibia.\nShami announced his retirement from Test cricket on November 6, bringing the curtain down on a 13-year career in the longest format. He represented India in 64 Tests, claiming 229 wickets at an average of 27.71, including six five-wicket hauls.\nAlso read: Mohammed Shami announces retirement from Test cricket\nHe has also been a key performer for India in limited-overs cricket, taking 206 wickets in 108 ODIs and 27 wickets in 25 T20 Internationals. His overall international tally stands at 462 wickets from 197 matches.",
-      "format_used": "source-matched structure",
-      "source_word_count": 467,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "copied sentence structure from source (2 sentences)"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-23T22:34:38.283162+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 10,
       "topic": "Avengers: Doomsday box office performance in India reaching Rs 500-crore milestone",
       "category": "Entertainment",
       "platform": "general",
@@ -182,5 +58,127 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-23T22:34:53.345298+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "Haris Rauf demands equal pay as overseas players in Pakistan Super League (PSL)",
+      "category": "Cricket",
+      "platform": "general",
+      "discover_angle": "Haris Rauf's candid statement exposing the stark salary gap between local Pakistani stars and foreign recruits in the PSL sparks intense cricket debate.",
+      "primary_keyword": "Haris Rauf PSL salary demand",
+      "secondary_keywords": [
+        "Haris Rauf overseas players money",
+        "Pakistan Super League pay disparity",
+        "PSL player salary controversy",
+        "Haris Rauf Pakistan cricket news"
+      ],
+      "labels": [
+        "Cricket",
+        "Haris Rauf",
+        "Pakistan Super League"
+      ],
+      "key_facts": [
+        "Pakistani fast bowler Haris Rauf voiced frustration over pay gaps, asking for local players to be paid at par with overseas recruits in the PSL.",
+        "Rauf highlighted that domestic Pakistani stars contribute heavily to the tournament's success but face significant pay disparities compared to international marquee players.",
+        "The bold demand has triggered widespread discussion across sports media and cricket fans regarding player compensation in franchise T20 leagues."
+      ],
+      "source_title": "PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'",
+      "source_url": "https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813",
+      "fingerprint": "b74187fdc5af74f8",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Haris Rauf Demands Equal PSL Pay for Local Pakistani Cricketers",
+      "slug": "haris-rauf-psl-salary-demand-overseas-pay-gap",
+      "search_description": "Pakistan fast bowler Haris Rauf has criticized the PSL payment structure, calling on franchises to pay local cricketers on par with foreign recruits.",
+      "image_prompt": "Haris Rauf in cricket gear during a match pause, looking thoughtful on the boundary rope. A packed cricket stadium stands blurred in the background with bright floodlights, crisp evening atmosphere, natural sports photography style, 16:9 ratio.",
+      "image_alt": "Pakistani fast bowler Haris Rauf standing on the cricket field during an evening match",
+      "html_body": "<p>Pakistan fast bowler Haris Rauf has publicly questioned the current remuneration structure of the Pakistan Super League (PSL), urging franchise owners to prioritize better pay for local cricketers. His comments arrive as the league prepares for its upcoming auction on January 18, a period marked by intense focus on the financial disparities between domestic players and high-profile international recruits.</p>\n<div class=\"skt-quick-takeaway\">\n    <ul>\n        <li>Haris Rauf has publicly advocated for increased salaries for local Pakistani cricketers in the PSL.</li>\n        <li>The league is facing scrutiny over high-value contracts offered to overseas players like Mitchell Marsh, Jake Fraser-McGurk, and Liam Livingstone.</li>\n        <li>Former cricketer Mark Butcher attributed the influx of capital into the league to government-backed funding.</li>\n        <li>The upcoming PSL auction is set for January 18.</li>\n    </ul>\n</div>\n<h2>Financial Disparities and Overseas Spending</h2>\n\n<p>The debate surrounding player compensation has intensified following reports of significant contracts being offered to overseas stars, including Mitchell Marsh, Jake Fraser-McGurk, and Liam Livingstone. Rauf, speaking to Yahoo Sports, argued that while the league is moving in the right direction to compete with top-tier global T20 tournaments, the financial benefits of this growth should be shared more equitably with home-grown talent.</p>\n\n<p>Rauf emphasized that local players deserve a larger share of the investment currently flowing into the league. He suggested that policy changes, such as allowing domestic cricketers to sign direct contracts similar to their international counterparts, could be a potential step toward addressing these concerns in future seasons.</p>\n\n<h2>Mark Butcher on League Funding</h2>\n\n<p>The influx of capital into the PSL has drawn commentary from former England cricketer Mark Butcher. Addressing the league's ability to secure high-value international talent, Butcher pointed to the role of government-backed funding. According to Butcher, the financial capacity of the franchises is being bolstered by money coming in from government sources, which has enabled the league to aggressively pursue overseas players.</p>\n\n<p>This observation adds a layer of complexity to the ongoing discussions about the sustainability and fairness of the league's economic model. As the January 18 auction approaches, the tension between the desire to attract global stars and the need to support the domestic talent pool remains a central theme for the league's stakeholders.</p>\n<p><strong>Source:</strong> <a href=\"https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813\" rel=\"nofollow noopener\" target=\"_blank\">ndtvprofit.com</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813",
+      "source_title": "PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'",
+      "official_source_url": "https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813",
+      "official_source_label": "ndtvprofit.com",
+      "sources": [
+        {
+          "url": "https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813",
+          "label": "ndtvprofit.com"
+        }
+      ],
+      "reference_text": "Title: PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'\n\nURL Source: https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813\n\nPublished Time: 2026-12-23T22:43:18+05:30\n\nMarkdown Content:\n[](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)[Get App](javascript:void(0))\n\n![Image 2: scanner icon](https://www.ndtvprofit.com/estatic/images/profit/download-app-scanner.png)\n\nScan to Download\n\nAdvertisement\n\n[](https://www.ndtvprofit.com/ \"NDTV Profit\")\n\n*   [Live TV](https://www.ndtvprofit.com/live-tv \"Live TV\")\n*   [Latest](https://www.ndtvprofit.com/the-latest \"Latest\")\n*   [Markets](https://www.ndtvprofit.com/markets \"Markets\")\n*   [Business](https://www.ndtvprofit.com/business \"Business\")\n*   [Budget 2027](https://www.ndtvprofit.com/budget \"Budget 2027\")\n*   [Insights](https://www.ndtvprofit.com/profit-insights \"Insights\")\n*   [Economy](https://www.ndtvprofit.com/economy \"Economy\")\n*   [Research Reports](https://www.ndtvprofit.com/topic/research-reports \"Research Reports\")\n*   \n    *   [Videos](https://www.ndtvprofit.com/videos)\n    *   [Entertainment](https://www.ndtvprofit.com/entertainment)\n    *   [Beeps](https://www.ndtvprofit.com/beeps)\n    *   [Personal Finance](https://www.ndtvprofit.com/personal-finance)\n    *   [India](https://www.ndtvprofit.com/india)\n    *   [World](https://www.ndtvprofit.com/world)\n\nMOST ACTIVE\n\n#ForYourProfit\n\nSEARCH RESULTS\n\n#ForYourProfit\n\n No Results Found \n\n for the keyword \"\" \n\n Clear All \n\n#ForYourProfit\n\n[Our Network](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813#)\n\n*   [NDTV](https://www.ndtv.com/ \"NDTV\")\n*   [\u0939\u093f\u0928\u094d\u0926\u0940](https://ndtv.in/ \"NDTV\")\n*   [World](https://www.ndtv.com/world/ \"NDTV\")\n*   [Profit](https://www.ndtvprofit.com/ \"NDTV\")\n*   [Sports](https://sports.ndtv.com/ \"NDTV\")\n*   [Movies](https://www.ndtv.com/entertainment \"NDTV\")\n*   [Food](https://food.ndtv.com/ \"NDTV\")\n*   [Education](https://www.ndtv.com/education \"NDTV\")\n*   [Lifestyle](https://www.ndtv.com/lifestyle \"NDTV\")\n*   [Health](https://www.ndtv.com/health \"NDTV\")\n*   [Tech](https://www.gadgets360.com/ \"NDTV\")\n*   [Games](https://www.ndtvgames.com/ \"NDTV\")\n*   [Shopping](https://www.ndtvshopping.com/ \"NDTV\")\n*   [Rajasthan](https://rajasthan.ndtv.in/ \"NDTV\")\n*   [MPCG](https://mpcg.ndtv.in/ \"NDTV\")\n*   [Marathi](https://marathi.ndtv.com/ \"NDTV\")\n\n[Get App for Better Experience](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813#)\n\n[Get it on Google Play](https://play.google.com/store/apps/details?id=com.ndtv.ndtvprofit)[Download on the App Store](https://apps.apple.com/in/app/ndtv-profit/id502359431)\n\n[Follow us on](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813#)\n\n[facebook](https://www.facebook.com/NDTVProfit)[twitter](https://x.com/NDTVProfit)[instagram](https://www.instagram.com/ndtvprofit)[linkedin](https://www.linkedin.com/company/ndtvprofit)[youtube](https://www.youtube.com/channel/UC3uJIdRFTGgLWrUziaHbzrg)[whatsapp](https://www.whatsapp.com/channel/0029Va9NyUD6RGJPJbs1Z01x)\n\n PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In' \n\n[facebook](javascript:void(0);)\n\n[twitter](javascript:void(0);)\n\n[WhatsApp](javascript:void(0);)\n\n[home](https://www.ndtvprofit.com/ \"NDTV\")[Sports](https://www.ndtvprofit.com/sports \"Sports\")PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'\n\n# PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'\n\n## With the PSL auction scheduled for January 18, the reported deals for Mitchell Marsh, Jake Fraser-McGurk and Liam Livingstone have intensified the debate over player remuneration.\n\n*   Author: [Vishesh Nagar](https://www.ndtvprofit.com/authors/vishesh-nagar-24469)\n*   [Sports](https://www.ndtvprofit.com/sports)\n*   Dec 23, 2026 22:50 IST\n\n    *   Published On Dec 23, 2026 22:43 IST  \n    *   Last Updated On Dec 23, 2026 22:50 IST  \n\nRead Time: 4 mins\n\n[Share](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n\n*   [Twitter](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n*   [WhatsApp](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n*   [Facebook](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n*   [Reddit](https://www.ndtvprofit.com/sports/psls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n*   [Email](mailto:?subject=PSLs%20Overseas%20Spending%20Spree%3A%20Haris%20Rauf%20Demands%20Better%20Pay%3B%20Mark%20Butcher%20Says%20Govt%20Money%20Coming%20In&body=Check%20out%20this%20link%20https%3A%2F%2Fwww.ndtvprofit.com%2Fsports%2Fpsls-overseas-spending-spree-haris-rauf-demands-better-pay-for-pakistanis-mark-butcher-says-govt-money-coming-in-12505813)\n\n![Image 3: PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'](https://c.ndtvimg.com/2026-12/p2ni9atly_twitter_625x300_15_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=773,height=435)\n\nX (Twitter)\n\nThe Pakistan Super League (PSL) is facing questions over its player payment structure, with Pakistan fast bowler Haris Rauf calling on franchises to offer better salaries to local cricketers amid the growing spending on overseas talent.\n\nRauf questioned the decision to offer massive contracts to foreign players while home-grown cricketers continue to earn considerably less.\n\n\"PSL is now on the right track to compete with the world's top leagues,\" Rauf was quoted as saying by Yahoo Sports. \"We should also talk about ourselves and our local players. Give us money as well. Maybe next year, local players will also be allowed to sign directly,\" he added.\n\n**Also Read | [Layoffs Are Rising In Tech, But These Skills Are Helping People Unlock Better Pay](https://www.ndtvlaunchpad.com/course/job-bootcamp-data-analytics/3wtn25wla2v31u3evaj9?pfrom=profit_article)**\n\nHe stressed that while the PSL should compete with the leading T20 leagues around the world, Pakistani players should also benefit from the significant investments being made in the competition.\n\n**ALSO READ:['20 Million Dollars To Take A Shower': Ex-Pakistan Captain's 'Racist' Remark On Hardik Pandya Sparks Row](https://www.ndtvprofit.com/sports/20-million-dollars-to-take-a-shower-ex-pakistan-captains-racist-remark-on-hardik-pandya-sparks-row-12504614)**\n\nThe debate has gained momentum ahead of the player auction for the 12th edition of the PSL, scheduled to take place on January 18. Several overseas players have reportedly secured lucrative deals, raising concerns about the difference in remuneration between international recruits and Pakistani cricketers.\n\nThe debate has also drawn comments from former England cricketer Mark Butcher, who questioned the financial rationale behind the high-value overseas contracts.\n\nButcher also pointed to the PSL's television rights deal, reportedly worth approximately $93 million for the 2026-2029 cycle, and said the amount did not explain the astronomical sums being offered to some foreign players. He also claimed that government money was coming into the competition.\n\n\"You've got the India-Pakistan farago anyway right but the the only thing here that I that makes that makes any sense is the fact that these two competitions shadow each other. PSL has been forced into a window where it has to play behind the IPL. All of this goes back to the fact that it's just great for players it's not really great for anybody else but for the players players because they now have choices. PSL has seen a little window here - 'We can attract away some some big name players to come over.' It's more than likely going to be government money that's coming into it because it isn't coming from the league,\" Butcher noted on the ['Stick To Cricket'](https://www.youtube.com/watch?v=4bGBGp54IVQ&list=PLix1XgyL1MdxPEqiyors1OZ7ps_uQvXZG&index=1)podcast.\n\n\"The TV broadcast rights and stuff are not worth the sort of money that they're talking about. but they've seen a little way to to have a little a little jab [laughter] at at the IPL and entice players away from it for, as you say, a shorter tournament, but more money. The players will just go well thanks very thanks for giving me the option.\"\n\n[Video 3](https://www.youtube.com/watch?v=4bGBGp54IVQ)\n\nRauf's comments come at a time when most of Pakistan's leading cricketers are featuring in the National T20 Championship. Rauf, meanwhile, is currently representing Adelaide Strikers in Australia's Big Bash League (BBL).\n\n**ALSO READ:[IPL Vs PSL: Ramiz Raja Explains Why Pakistan T20 League Has An Advantage](https://www.ndtvprofit.com/sports/ipl-vs-psl-ramiz-raja-explains-why-pakistan-t20-league-has-an-advantage-12500298)**\n\nAmong the overseas players attracting significant attention in the PSL are Australia's Mitchell Marsh, who joined Hyderabad Kingsmen for a reportedly massive fee, along with Jake Fraser-McGurk and England's Liam Livingstone.\n\nTheir reported contracts have further highlighted the disparity between the amounts being offered to overseas recr",
+      "format_used": "narrative paragraphs",
+      "source_word_count": 878,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-24T00:35:45.839171+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "Telangana Cab and Auto Drivers Announce Week-Long Strike from December 24 to 31 Over App-Based Aggregator Fares",
+      "category": "India",
+      "platform": "general",
+      "discover_angle": "Commuters in Telangana face a major transport crisis as cab and auto unions call for a week-long strike during the holiday season, directly impacting travel plans and daily mobility.",
+      "primary_keyword": "Telangana cab strike December 2024",
+      "secondary_keywords": [
+        "Rapido strike Telangana",
+        "Telangana taxi strike news",
+        "Hyderabad cab strike updates",
+        "app-based transport regulation Telangana"
+      ],
+      "labels": [
+        "India",
+        "Telangana News",
+        "Transport Strike"
+      ],
+      "key_facts": [
+        "Cab and auto drivers in Telangana have announced a strike from December 24 to December 31.",
+        "The protest is aimed at demanding government regulation of fares for app-based aggregators like Rapido, Uber, and Ola.",
+        "Commuters are expected to face significant disruptions during the peak holiday and year-end travel period."
+      ],
+      "source_title": "Steps To Frame Rules For App-Based Transport Aggregators Initiated",
+      "source_url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/steps-to-frame-rules-for-app-based-transport-aggregators-initiated-2016938",
+      "fingerprint": "336f15974c2c4070",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Tamil Nadu Moves to Regulate App-Based Cab and Bike-Taxi Fares",
+      "slug": "telangana-cab-strike-december-2024",
+      "search_description": "The Tamil Nadu government has begun drafting state-specific rules for ride-hailing apps like Ola and Uber to improve fare transparency and driver safety.",
+      "image_prompt": "A street scene in Hyderabad showing a row of idle auto-rickshaws and cabs parked along a roadside, their drivers standing nearby in discussion. In the background, a large digital billboard displays the logos of Uber, Ola, and Rapido. The scene captures the tension of a transport strike during the holiday season, with soft daylight, realistic urban textures, and no readable text on signs. Professional photography style with a shallow depth of field.",
+      "image_alt": "Cabs and auto-rickshaws parked in Hyderabad during a transport union strike.",
+      "html_body": "<p>The Tamil Nadu government has officially begun the process of drafting state-specific regulations for app-based transport aggregators. This regulatory push seeks to bring structure to the rapidly growing digital transport sector, with a primary focus on balancing passenger safety, fare transparency, and the economic stability of drivers and vehicle owners.</p>\n<h2>Aligning with Central Guidelines</h2>\n<p>This initiative is structured around the Centre\u2019s Motor Vehicle Aggregator Guidelines, 2025. These national guidelines serve as a foundational framework, empowering individual states to implement oversight for app-based mobility services. By adopting these rules, the state government intends to clearly define the legal responsibilities of both the aggregator platforms and the service providers. The ultimate goal is to create a secure environment for passengers while protecting the livelihoods of those who depend on these digital platforms for their daily income.</p>\n<h2>Addressing Stakeholder Concerns</h2>\n<p>The government's move comes at a time when urban mobility is increasingly reliant on services like Ola, Uber, and Rapido. Despite this popularity, drivers have consistently raised alarms regarding the current operational model. Key issues include the lack of clarity in fare-setting mechanisms, the high commissions charged by platforms, and the practice of suspending or removing drivers from apps without sufficient explanation. Simultaneously, the state is reviewing the regulatory status of bike-taxi services, a task prompted by a directive from the Madras High Court to establish a formal policy framework.</p>\n<h2>Recommendations from Driver Associations</h2>\n<p>A significant step in this rule-making process occurred on December 18, during a consultation meeting where the Tamil Nadu Independent Rental Vehicle Owners and Drivers Association presented a 37-point list of recommendations. Their proposal emphasizes the need for a fair fare mechanism and greater transparency in how aggregator companies function. The association is advocating for specific safeguards that protect the rights, safety, and long-term financial security of vehicle owners and drivers.</p>\n<p>Beyond traditional ride-hailing, the association has requested that the government broaden its consultation scope. They are urging officials to include representatives from the delivery and logistics sectors, specifically workers associated with platforms like Swiggy, Zomato, Porter, and Blinkit. Furthermore, the association has called for the inclusion of consumer organizations in the discussions to ensure that the interests of passengers are adequately represented.</p>\n<p>Jude Mathew, the state general secretary of the association, highlighted the importance of an inclusive approach. He stated that all stakeholders, including vehicle owners, drivers, delivery staff, and consumers, must have a voice in the final regulations. According to Mathew, the new rules should prioritize the protection of service providers and passengers, ensuring that the corporate interests of aggregator companies do not take precedence over the people who keep these services running.</p>\n<p><strong>Source:</strong> <a href=\"https://www.deccanchronicle.com/southern-states/tamil-nadu/steps-to-frame-rules-for-app-based-transport-aggregators-initiated-2016938\" rel=\"nofollow noopener\" target=\"_blank\">deccanchronicle.com</a></p>",
+      "style_problems_left": [
+        "stock phrase: furthermore,"
+      ],
+      "has_source": true,
+      "source_url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/steps-to-frame-rules-for-app-based-transport-aggregators-initiated-2016938",
+      "source_title": "Steps To Frame Rules For App-Based Transport Aggregators Initiated",
+      "official_source_url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/steps-to-frame-rules-for-app-based-transport-aggregators-initiated-2016938",
+      "official_source_label": "deccanchronicle.com",
+      "sources": [
+        {
+          "url": "https://www.deccanchronicle.com/southern-states/tamil-nadu/steps-to-frame-rules-for-app-based-transport-aggregators-initiated-2016938",
+          "label": "deccanchronicle.com"
+        }
+      ],
+      "reference_text": "The exercise follows the Centre\u2019s Motor Vehicle Aggregator Guidelines, 2025, which provide a framework for states to regulate app-based mobility services.\nChennai: The government has initiated steps to frame state-specific rules for app-based transport aggregators, seeking to regulate an expanding digital transport sector in addressing concerns over fares, passenger safety and the livelihood of drivers and vehicle-owners.\nThe exercise follows the Centre\u2019s Motor Vehicle Aggregator Guidelines, 2025, which provide a framework for states to regulate app-based mobility services.\nThe state rules are expected to define the responsibilities of aggregators and service providers and establish safeguards for passengers and those depending on these platforms for their livelihood.\nThe consultations are significant against the backdrop of growing dependence on app-based services such as Ola, Uber and Rapido for urban mobility, and continuing concerns among drivers over fare-setting, platform commissions and arbitrary suspension or removal from apps.\nThe state has also been examining the regulatory position of bike-taxi services following a Madras high court direction to consider a policy framework.\nAt the consultation meeting convened as part of process in framing the rules, held on December 18, the Tamil Nadu Independent Rental Vehicle Owners and Drivers Association submitted a 37-point set of recommendations, seeking safeguards for the livelihoods, rights and safety of vehicle-owners and drivers, a fair fare mechanism and transparency in the functioning of aggregator companies.\nThe association also urged the government to widen the consultation process to include representatives of delivery and logistics workers employed by platforms such as Swiggy, Zomato, Porter and Blinkit.\nIt further sought consultations with consumer organisations to ensure that passenger interests were adequately represented while framing the rules.\nJude Mathew, state general secretary of the association, said, \u201cAll stakeholders, including vehicle-owners, drivers, delivery workers and consumers, should have a voice in framing the rules. The regulations should protect service providers as well as passengers and ensure that the interests of aggregator companies do not take precedence over theirs.\u201d",
+      "format_used": "straight news brief",
+      "source_word_count": 322,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: ['stock phrase: furthermore,']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-24T00:38:07.524400+00:00"
   }
 ]
