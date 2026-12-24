@@ -233,6 +233,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-24T02:37:47.075689+00:00",
+      "title": "Delhi Issues Red Alert for Dense Fog as Visibility Drops on Christmas Eve",
+      "category": "India",
+      "source_title": "Delhi On Fog Red Alert. Hill States May See Snowfall On Christmas Eve",
+      "source_url": "https://www.ndtv.com/india-news/weather-forecast-december-24-dense-fog-alert-in-delhi-ncr-rain-and-snowfall-likely-in-north-india-12505319",
+      "fingerprint": "90f8acee0d97546d",
+      "url": "https://en.manthanjankari.com/2026/12/delhi-ncr-fog-alert-december-24.html",
+      "image": "auto_blogger_mje/images/20261224-0237-delhi-ncr-fog-alert-december-24.jpg",
+      "format": "narrative paragraphs",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
