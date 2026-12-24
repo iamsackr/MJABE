@@ -34,7 +34,7 @@
       "search_description": "As former PM Sheikh Hasina prepares to return to Bangladesh without travel documents, the UN calls on both nations to resolve the issue diplomatically.",
       "image_prompt": "A photorealistic high-angle shot of the Benapole-Petrapole border crossing between India and Bangladesh. In the foreground, a modern border gate with official signage. In the background, a large, peaceful but dense crowd of people gathering on a dusty road under a clear sky. The lighting is bright afternoon sun, highlighting the textures of the road and the metal structures. Cinematic editorial style, sharp focus, 16:9 aspect ratio.",
       "image_alt": "The Benapole-Petrapole border crossing between India and Bangladesh with a crowd gathering.",
-      "html_body": "United Nations Urges India and Bangladesh to Resolve Sheikh Hasina Return Through Diplomatic Cooperation\n\n<p>The United Nations has called for diplomatic cooperation between India and Bangladesh as former Prime Minister Sheikh Hasina prepares for a planned return to her home country this week. UN deputy spokesperson Farhan Haq stated on Thursday that the two nations should address\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
+      "html_body": "<p>The United Nations has urged India and Bangladesh to handle the planned return of ousted former prime minister Sheikh Hasina in a spirit of good neighbourly relations, as political tensions rise over her announcement to cross the border later this week without valid travel documents.</p>\n\n<h2>UN Calls for Bilateral Cooperation Over Border Crossing</h2>\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
       "style_problems_left": [],
       "has_source": true,
       "source_url": "https://www.hindustantimes.com/india-news/un-official-calls-for-india-bangladesh-cooperation-over-sheikh-hasina-planned-return-101798087048472.html",
@@ -56,8 +56,9 @@
     "reasons": [
       "article too short"
     ],
-    "attempts": 0,
-    "saved_at": "2026-12-24T06:48:31.358606+00:00"
+    "attempts": 1,
+    "saved_at": "2026-12-24T06:48:31.358606+00:00",
+    "next_retry_at": "2026-12-24T22:32:40.452681+00:00"
   },
   {
     "plan": {
