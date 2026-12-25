@@ -1,67 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 7,
-      "topic": "Delhi High Court ruling on maintenance payments for wives",
-      "category": "India",
-      "platform": "general",
-      "discover_angle": "This addresses a high-interest legal issue regarding marriage and financial rights, providing clarity on a common point of contention in Indian family law that directly impacts thousands of households.",
-      "primary_keyword": "Delhi High Court maintenance rule",
-      "secondary_keywords": [
-        "wife maintenance rights India",
-        "divorce maintenance laws",
-        "Delhi High Court judgment",
-        "family court maintenance"
-      ],
-      "labels": [
-        "India",
-        "Legal News",
-        "Family Law"
-      ],
-      "key_facts": [
-        "The Delhi High Court ruled that a husband must prove his wife left without a valid cause to deny maintenance.",
-        "The case involved a challenge to a 2019 Family Court order directing a man to pay \u20b947,240 monthly.",
-        "The court emphasized that the burden of proof lies on the husband to justify the cessation of maintenance payments."
-      ],
-      "source_title": "Husband must prove wife left without valid cause to deny maintenance: Delhi high court",
-      "source_url": "https://www.hindustantimes.com/india-news/husband-must-prove-wife-left-without-valid-cause-to-deny-maintenance-delhi-high-court-101798177809418.html",
-      "fingerprint": "cce3a320c7af461b",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Delhi HC: Husbands Must Prove Wife Left Without Cause to Deny Maintenance",
-      "slug": "delhi-high-court-maintenance-ruling",
-      "search_description": "The Delhi High Court has ruled that a husband cannot deny maintenance unless he provides evidence that his wife left the matrimonial home without valid cause.",
-      "image_prompt": "A professional, high-angle shot of a polished wooden courtroom bench in a modern Indian legal setting. On the desk, a leather-bound legal folder rests beside a pair of reading glasses, with soft, natural light streaming through a nearby window to create a serious, academic atmosphere. The composition is clean and minimalist, focusing on the textures of the wood and paper, symbolizing the weight of judicial decision-making in family law cases.",
-      "image_alt": "A legal folder and glasses on a courtroom bench representing family law.",
-      "html_body": "<p>The Delhi High Court has ruled that a husband cannot refuse maintenance to his wife simply by asserting she left the matrimonial home without a valid reason. To disentitle her\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/husband-must-prove-wife-left-without-valid-cause-to-deny-maintenance-delhi-high-court-101798177809418.html",
-      "source_title": "Husband must prove wife left without valid cause to deny maintenance: Delhi high court",
-      "official_source_url": "https://accounts.hindustantimes.com/ht/manage_profile",
-      "official_source_label": "Edit Profile",
-      "sources": [
-        {
-          "url": "https://accounts.hindustantimes.com/ht/manage_profile",
-          "label": "Edit Profile"
-        }
-      ],
-      "reference_text": "Husband must prove wife left without valid cause to deny maintenance: Delhi high court\nThe court was hearing a man's challenge to a July 2019 Family Court order directing him to pay monthly maintenance of \u20b947,240 to his wife and daughter.\nThe Delhi high court has held that a husband cannot deny maintenance to his wife on the ground that she refused to live with him without sufficient reason unless he establishes that she had no justifiable cause for leaving the matrimonial home.\nA bench of justice Prateek Jalan passed the ruling on Thursday while hearing a man's challenge to a July 2019 Family Court order directing him to pay monthly maintenance of \u20b947,240 to his wife and daughter.\n\u201cIn order to disentitle a wife from maintenance by virtue of Section 125(4) CrPC, the evidence must demonstrate an absence of justifiable reasons for the wife\u2019s departure from the matrimonial home,\u201d the court held\nTo be sure, Section 125(4) of the CrPC provides that a wife is not entitled to maintenance if she is living in adultery, refuses to live with her husband without sufficient reason, or the parties are living separately by mutual consent. The corresponding provision under the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS) is Section 144(4), which came into force on July 1, 2024.\nThe case\nThe couple in question married in April 1996 and welcomed a daughter in February 1998. Divorce proceedings were initiated in 2001, following which the wife sought maintenance. The Family Court allowed her application in July 2019.\nThe court noted that although the husband had been acquitted of the criminal charges of cruelty, such acquittal did not, by itself, establish that the wife had left the matrimonial home without justifiable cause.\nThe husband's counsel said that as per section 125(4) CrPC, the wife was disentitled to maintenance as she had refused to live with him without sufficient reason. He contended that she had voluntarily withdrawn from the matrimonial relationship on several occasions between 1998 and 2001. He also relied on material from the divorce proceedings and referred to alleged incidents in April 2001, when the husband claimed to have been physically assaulted by his wife and her brother.\nOpposing these submissions, the wife's counsel alleged that she had been subjected to cruelty and maltreatment by her husband and his family.\nThe court, however, upheld the grant of maintenance to the wife, observing that the record contained rival allegations of cruelty and physical assault by both parties and, in view of the conflicting claims, it found no grounds to interfere, in its revisional jurisdiction, with the Family Court's assessment of the evidence.",
-      "format_used": "straight news brief",
-      "source_word_count": 438,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "article too short"
-    ],
-    "attempts": 1,
-    "saved_at": "2026-12-25T06:41:32.066716+00:00",
-    "next_retry_at": "2026-12-25T20:33:50.846958+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 5,
       "topic": "Government proposes new interoperability and portability rules for messaging apps alongside mandatory account verification",
       "category": "Tech",
@@ -183,5 +122,65 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-25T16:38:34.324112+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 6,
+      "topic": "Congress releases first list of 51 candidates for Punjab Assembly elections",
+      "category": "India",
+      "platform": "general",
+      "discover_angle": "High-stakes political update revealing key candidates and electoral strategy ahead of the crucial Punjab Vidhan Sabha polls.",
+      "primary_keyword": "Punjab Congress candidate list",
+      "secondary_keywords": [
+        "Punjab Assembly elections",
+        "Congress Punjab 51 candidates",
+        "Punjab election candidate list",
+        "Punjab politics news"
+      ],
+      "labels": [
+        "India",
+        "Punjab Elections",
+        "Congress Candidate List"
+      ],
+      "key_facts": [
+        "Congress officially declared its first list containing 51 candidate names for the Punjab Assembly polls.",
+        "The announcement sets off high-stakes campaigning across key constituencies in Punjab.",
+        "The selection reflects strategic seat distributions and key political inclusions for the party."
+      ],
+      "source_title": "Cong banks on old guard, fields AAP defector in first Punjab list of 51",
+      "source_url": "https://www.tribuneindia.com/news/punjab/cong-banks-on-old-guard-fields-aap-defector-in-first-punjab-list-of-51/",
+      "fingerprint": "8de75a3ab1ec5d3a",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Congress Names 51 Candidates for Punjab Polls, Fields AAP Defector",
+      "slug": "congress-punjab-assembly-candidates-list",
+      "search_description": "The Congress party has announced its first list of 51 candidates for the 2027 Punjab Assembly elections, prioritizing experienced veterans and new entrants.",
+      "image_prompt": "A professional political office setting in Punjab, India, featuring a large, clear Congress party logo displayed prominently on a wall. In the foreground, a stack of official candidate nomination papers sits on a wooden desk. The lighting is bright and formal, capturing a serious, high-stakes atmosphere. The background is slightly blurred with Indian office architecture, maintaining a clean, news-style aesthetic suitable for a political report.",
+      "image_alt": "The Congress party logo displayed in an office during the Punjab candidate announcement.",
+      "html_body": "<p>The Congress party released its first list of 51 candidates for the 2027 Punjab Assembly elections on Friday, signaling a strategic focus on electoral experience and established political networks. This initial rollout covers 51 of the state\u2019s 117 Assembly constituencies, marking the party's first major step in its attempt to challenge the Aam Aadmi Party (AAP) and reverse the decline that saw its seat count drop from 77 in 2017 to 18 in 2022.</p>\n<div class=\"skt-quick-takeaway\">\n    <ul>\n        <li>Congress announced 51 candidates for the 2027 Punjab Assembly elections, focusing on veterans and established political families.</li>\n        <li>The list includes Harmeet Singh Sandhu, who joined Congress from AAP just four days prior.</li>\n        <li>Prominent state leaders, including Partap Singh Bajwa and Charanjit Singh Channi, were absent from this initial announcement.</li>\n        <li>Women represent 9.8 per cent of the current list, with 15 candidates fielded from Scheduled Caste-reserved seats.</li>\n    </ul>\n</div>\n<h2>Strategic Accommodations and Veteran Dominance</h2>\n\n<p>The candidate selection process reflects a preference for seasoned politicians over a broad generational shift. In the Majha region, the party has fielded former Deputy Chief Minister Om Parkash Soni from Amritsar Central, alongside former minister Sukhbinder Singh Sarkaria for Raja Sansi. The list also incorporates former BJP minister Anil Joshi for Amritsar North and former MP Jasbir Singh Gill from Amritsar East. Other familiar names in the region include Barindermeet Singh Pahra, Raj Kumar Verka, Inderbir Singh Bolaria, Sukhpal Singh Bhullar, and Ramanjeet Singh Sahota Sikki.</p>\n\n<p>A notable development occurred in Tarn Taran, where the party nominated four-time MLA Harmeet Singh Sandhu. This decision came only four days after Sandhu defected from the AAP, where he had already been designated as their candidate. This rapid integration suggests that the Congress leadership is prioritizing electoral influence and local standing when evaluating new entrants, even when it requires bypassing standard organizational considerations.</p>\n\n<h2>Regional Distribution and Political Families</h2>\n\n<p>The party\u2019s strategy extends across Punjab's three main regions. In Doaba, the list features Sukhpal Singh Khaira for Bholath, Rana Gurjeet Singh for Kapurthala, and Vikramjit Singh Chaudhary for Phillaur, among others. The Malwa region, which holds the largest share of Assembly seats, sees the return of figures such as Bharat Bhushan Ashu for Ludhiana West, Balbir Singh Sidhu for Mohali, and Vijay Inder Singla for Sangrur.</p>\n\n<p>The nominations of candidates like Vikramjit Singh Chaudhary, Angad Singh, and Kaka Randeep Singh Nabha highlight the party's reliance on established political families. Reports suggest that the leadership relaxed the traditional one-family, one-ticket formula, providing more flexibility to accommodate multiple claimants from influential households.</p>\n\n<h2>Representation and Internal Dynamics</h2>\n\n<p>Regarding social representation, the party has allocated 15 tickets to candidates from constituencies reserved for the Scheduled Castes. Women's representation remains limited, with only five candidates, Aruna Chaudhary, Malvika Sood, Jewanjot Kaur Bhatti, Navpreet Kaur Jatana, and Nishat Akhtar, named in this first list, representing 9.8 per cent of the total.</p>\n\n<p>The announcement leaves several internal power equations unresolved. Prominent figures, including PPCC president Pargat Singh, Leader of Opposition Partap Singh Bajwa, and former Chief Minister Charanjit Singh Channi, were excluded from this initial list. The absence of Channi, who serves as the chairman of the party's campaign committee, is particularly notable given the backdrop of reported factional tensions. Party officials have stated that these omissions do not equate to a denial of candidacy, as the remaining 66 seats are expected to be addressed in subsequent announcements. These future lists will likely clarify whether the leadership has successfully balanced competing power centers within the state unit.</p>\n<p><strong>Source:</strong> <a href=\"https://www.tribuneindia.com/news/punjab/cong-banks-on-old-guard-fields-aap-defector-in-first-punjab-list-of-51/\" rel=\"nofollow noopener\" target=\"_blank\">tribuneindia.com</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.tribuneindia.com/news/punjab/cong-banks-on-old-guard-fields-aap-defector-in-first-punjab-list-of-51/",
+      "source_title": "Cong banks on old guard, fields AAP defector in first Punjab list of 51",
+      "official_source_url": "https://www.tribuneindia.com/news/punjab/cong-banks-on-old-guard-fields-aap-defector-in-first-punjab-list-of-51/",
+      "official_source_label": "tribuneindia.com",
+      "sources": [
+        {
+          "url": "https://www.tribuneindia.com/news/punjab/cong-banks-on-old-guard-fields-aap-defector-in-first-punjab-list-of-51/",
+          "label": "tribuneindia.com"
+        }
+      ],
+      "reference_text": "Cong banks on old guard, fields AAP defector in first Punjab list of 51\nPargat, Bajwa missing as party balances factions\nBanking on party veterans, former ministers and established political families, the Congress on Friday released its first list of 51 candidates for the 2027 Punjab Assembly elections, signalling a preference for electoral experience and winnability over a generational overhaul.\nThe party has also accommodated recent entrants, including four-time MLA Harmeet Singh Sandhu, even as several prominent state leaders have failed to figure in the first list.\nCovering 51 of the state\u2019s 117 Assembly constituencies, the list offers an early glimpse into the Congress\u2019 electoral calculations as it seeks to wrest power from the Aam Aadmi Party (AAP). Candidates for the remaining 66 seats are yet to be announced.\nThe most striking political message comes from Tarn Taran, where the Congress has fielded Sandhu just four days after he quit AAP and joined the party. Sandhu had already been declared the AAP candidate from the constituency. His quick accommodation suggests that the Congress leadership is willing to overlook organisational considerations and reward recent entrants if they are seen as electorally influential.\nThe list is otherwise dominated by familiar faces. Former Deputy Chief Minister Om Parkash Soni has been fielded from Amritsar Central, former BJP minister Anil Joshi from Amritsar North, former MP Jasbir Singh Gill (Dimpa) from Amritsar East and former minister Sukhbinder Singh Sarkaria from Raja Sansi.\nOther prominent candidates from Majha include Barindermeet Singh Pahra from Gurdaspur, Raj Kumar Verka from Amritsar West, Inderbir Singh Bolaria from Amritsar South, Sukhpal Singh Bhullar from Khem Karan and Ramanjeet Singh Sahota Sikki from Khadoor Sahib.\nIn Doaba, the party has fielded Sukhpal Singh Khaira from Bholath, Rana Gurjeet Singh from Kapurthala, Vikramjit Singh Chaudhary from Phillaur, Balwinder Singh Dhaliwal from Phagwara, Sangat Singh Gilzian from Urmar and Sukhwinder Singh Kotli from Adampur. Rajinder Beri will contest from Jalandhar Central, Avtar Singh Junior from Jalandhar North, Hardev Singh Laddi from Shahkot and Angad Singh from Nawanshahr.\nMalwa, which accounts for the largest share of the Assembly seats, has also seen the return of several familiar political faces. Bharat Bhushan Ashu has been fielded from Ludhiana West, Balbir Singh Sidhu from Mohali, Vijay Inder Singla from Sangrur, Kuljit Singh Nagra from Fatehgarh Sahib, Kaka Randeep Singh Nabha from Amloh and Gurkirat Singh from Khanna.\nFormer MP Mohammad Sadique will contest from Dirba, Capt Sandeep Singh Sandhu from Dakha, Kulbir Singh Zira from Zira, Parminder Singh Pinki from Ferozepur City, Ajit Inder Singh from Sardulgarh and Kuldeep Singh Dhillon (Kala Dhillon) from Barnala.\nThe prominence of political families is another feature of the list. The nominations of Vikramjit Singh Chaudhary, Angad Singh and Kaka Randeep Singh Nabha underline the party\u2019s reliance on established political networks. The reported relaxation of the one-family, one-ticket formula ahead of the announcement appears to have widened the leadership\u2019s room for accommodating multiple claimants from influential families.\nHowever, the first list has left the party\u2019s internal power equations unresolved. With the leadership yet to take a final call on whether sitting MPs should contest the Assembly elections, former Chief Minister Charanjit Singh Channi and former PPCC chief Amrinder Singh Raja Warring, or their family members, are missing from the list.\nChanni\u2019s omission is particularly significant given his position as a former Chief Minister and chairman of the party's campaign committee, amid reports of factional tensions within the state unit.\nEqually conspicuous is the absence of PPCC president Pargat Singh and Leader of Opposition Partap Singh Bajwa. Party leaders indicated that the names of several heavyweights would be announced in subsequent lists after the leadership settled internal equations.\nThe omissions, however, cannot be construed as a denial of tickets, with 66 constituencies still to be covered. The second list will be crucial in establishing whether the Congress leadership has accommodated the competing power centres or allowed one group to gain an advantage.\nThe party\u2019s claims of promoting women\u2019s representation also face scrutiny. Only five women \u2014 Aruna Chaudhary from Dina Nagar, Malvika Sood from Moga, Jewanjot Kaur Bhatti from Bathinda Rural, Navpreet Kaur Jatana from Talwandi Sabo and Nishat Akhtar from Malerkotla \u2014 have been nominated. They constitute just 9.8 per cent of the candidates announced so far.\nFifteen candidates have been fielded from constituencies reserved for the Scheduled Castes, underlining the importance of Dalit representation in the party\u2019s electoral calculations.\nThe first list follows two rounds of deliberations by the central election committee, including consultations with district Congress presidents in the presence of party president Mallikarjun Kharge and Leader of Opposition in the Lok Sabha Rahul Gandhi.\nThe Congress, which has decided to contest the Punjab elections on its own, faces the challenge of reversing its electoral decline. Its tally fell from 77 seats in 2017 to just 18 in 2022, when AAP swept the state with 92 seats.",
+      "format_used": "feature breakdown",
+      "source_word_count": 810,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "copied sentence structure from source (6 sentences)"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-25T20:37:56.369699+00:00"
   }
 ]
