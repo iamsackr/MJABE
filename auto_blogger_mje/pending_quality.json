@@ -34,10 +34,8 @@
       "search_description": "The Delhi High Court has ruled that a husband cannot deny maintenance unless he provides evidence that his wife left the matrimonial home without valid cause.",
       "image_prompt": "A professional, high-angle shot of a polished wooden courtroom bench in a modern Indian legal setting. On the desk, a leather-bound legal folder rests beside a pair of reading glasses, with soft, natural light streaming through a nearby window to create a serious, academic atmosphere. The composition is clean and minimalist, focusing on the textures of the wood and paper, symbolizing the weight of judicial decision-making in family law cases.",
       "image_alt": "A legal folder and glasses on a courtroom bench representing family law.",
-      "html_body": "<p>The Delhi High Court has clarified the legal burden placed on husbands seeking to deny maintenance to their spouses. In a recent ruling, the court held that a husband cannot avoid his obligation to provide financial support simply by claiming his wife left the matrimonial home without a valid reason. Instead, the onus lies on the husband to affirmatively establish that the wife lacked any justifiable cause for her departure.</p>\n<h2>Legal standards for maintenance under Section 125(4) CrPC</h2>\n<p>Justice Prateek Jalan delivered this ruling while presiding over a challenge to a July 2019 Family Court order. That original order had mandated that a husband pay a monthly maintenance sum of \u20b947,240 to his wife and daughter. The husband sought to overturn this decision by invoking Section 125(4) of the Code of Criminal Procedure (CrPC), which outlines specific conditions under which a wife may be disentitled to maintenance. These conditions include living in adultery, living separately by mutual consent, or refusing to live with a husband without sufficient reason.</p>\n<p>The court noted that the legal framework governing these maintenance claims has evolved with the introduction of the Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS). Section 144(4) of the BNSS, which became effective on July 1, 2024, serves as the successor to the previous CrPC provision. Regardless of the statute applied, the court emphasized that the evidentiary requirement remains consistent: the husband must demonstrate that the wife\u2019s decision to leave was devoid of any justifiable justification.</p>\n<h2>Background of the matrimonial dispute</h2>\n<p>The legal conflict stems from a marriage that began in April 1996, with the couple having a daughter in February 1998. Divorce proceedings between the parties were initiated in 2001, at which point the wife filed for maintenance. During the recent High Court proceedings, the husband\u2019s counsel argued that the wife had voluntarily withdrawn from the relationship on several occasions between 1998 and 2001. The husband further relied on records from the divorce proceedings, specifically citing alleged incidents from April 2001 where he claimed to have been physically assaulted by his wife and her brother.</p>\n<p>In response, the wife\u2019s counsel maintained that her departure was necessitated by ongoing cruelty and maltreatment at the hands of her husband and his family. The court observed that the husband had previously been acquitted of criminal charges related to cruelty. However, the bench clarified that this acquittal did not automatically prove that the wife had left the matrimonial home without a valid reason.</p>\n<h2>High Court decision on evidence</h2>\n<p>Ultimately, the High Court declined to interfere with the Family Court\u2019s 2019 assessment. The bench observed that the case record was filled with conflicting allegations of cruelty and physical assault leveled by both parties against one another. Because of these competing claims, the court determined there were no sufficient grounds to disturb the lower court's findings through its revisional jurisdiction.</p>\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
-      "style_problems_left": [
-        "uniform sentence length; vary sentence rhythm like a human editor"
-      ],
+      "html_body": "<p>The Delhi High Court has ruled that a husband cannot refuse maintenance to his wife simply by asserting she left the matrimonial home without a valid reason. To disentitle her\n<p><strong>Source:</strong> <a href=\"https://accounts.hindustantimes.com/ht/manage_profile\" rel=\"nofollow noopener\" target=\"_blank\">Edit Profile</a></p>",
+      "style_problems_left": [],
       "has_source": true,
       "source_url": "https://www.hindustantimes.com/india-news/husband-must-prove-wife-left-without-valid-cause-to-deny-maintenance-delhi-high-court-101798177809418.html",
       "source_title": "Husband must prove wife left without valid cause to deny maintenance: Delhi high court",
@@ -56,10 +54,11 @@
       "editorial_review_required": true
     },
     "reasons": [
-      "unresolved style problems: ['uniform sentence length; vary sentence rhythm like a human editor']"
+      "article too short"
     ],
-    "attempts": 0,
-    "saved_at": "2026-12-25T06:41:32.066716+00:00"
+    "attempts": 1,
+    "saved_at": "2026-12-25T06:41:32.066716+00:00",
+    "next_retry_at": "2026-12-25T20:33:50.846958+00:00"
   },
   {
     "plan": {
