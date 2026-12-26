@@ -359,6 +359,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-26T02:31:49.915176+00:00",
+      "title": "Seven Assam Workers Feared Dead in Meghalaya Illegal Mine Blast",
+      "category": "India",
+      "source_title": "Meghalaya mine blast traps many",
+      "source_url": "https://www.hindustantimes.com/india-news/meghalaya-mine-blast-traps-many-101798225660365.html",
+      "fingerprint": "19639583185e625a",
+      "url": "https://en.manthanjankari.com/2026/12/seven-dead-meghalaya-coal-mine-blast.html",
+      "image": "auto_blogger_mje/images/20261226-0231-seven-dead-meghalaya-coal-mine-blast.jpg",
+      "format": "narrative paragraphs",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
