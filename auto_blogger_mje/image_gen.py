@@ -502,10 +502,9 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
     if brands:
         names = " and ".join(b["display"] for b in brands)
         brand_line = (
-            f" The scene must show the exact situation described in the prompt, not a random "
-            f"device or person. Include the exact, accurate official {names} logo clearly and "
-            f"naturally inside the scene (large on a device screen, sign, or product) with true "
-            f"brand colors and clean geometry, as part of the scene rather than a corner badge."
+            f" Visually theme the lighting, hardware, and environment around {names} "
+            f"using clean brand colors and studio product aesthetics, leaving the bottom-left "
+            f"area uncluttered for an official logo badge. Do NOT spell or draw any letters or wordmarks."
         )
     if clean_prompt and len(clean_prompt) >= 45:
         base = clean_prompt
@@ -518,7 +517,8 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
     return (
         f"{base}{brand_line}. Shot on 50mm f/1.8 lens, shallow depth of field, crisp detail, "
         "ultra-sharp 4K DSLR editorial news photography, crisp focus, high micro-contrast, "
-        "16:9 widescreen, strictly NO maps, NO map of India, NO country outlines or borders, strictly no readable body text, no watermarks."
+        "16:9 widescreen, strictly NO maps, NO map of India, NO country outlines or borders, "
+        "strictly NO text, NO letters, NO words, NO numbers, NO typography, NO watermarks anywhere in the image."
     )
 
 
@@ -1157,23 +1157,38 @@ def _crop_panel_upper_center(img: Image.Image, panel_w: int, panel_h: int) -> Im
 
 
 def _compose_split_discover_1200x675(left_img: Image.Image, right_img: Image.Image) -> Image.Image:
-    """Create a clean, non-overlapping 50/50 1200x675 editorial split (zero hidden text, crisp divider)."""
+    """Create a 1200x675 50/50 split with a smooth blurred merge border (no hard straight line, no cut faces)."""
     target_w, target_h = DISCOVER_IMAGE_WIDTH, DISCOVER_IMAGE_HEIGHT
-    gap = 4
-    left_w = (target_w - gap) // 2
-    right_w = target_w - gap - left_w
+    half_w = target_w // 2
+    blend_w = 36
+    overlap = blend_w // 2
 
-    left_panel = _crop_panel_upper_center(left_img, left_w, target_h)
-    right_panel = _crop_panel_upper_center(right_img, right_w, target_h)
+    left_panel = _crop_panel_upper_center(left_img, half_w + overlap, target_h)
+    right_panel = _crop_panel_upper_center(right_img, (target_w - half_w) + overlap, target_h).convert("RGBA")
 
-    canvas = Image.new("RGB", (target_w, target_h), (248, 250, 252))
-    canvas.paste(left_panel, (0, 0))
-    canvas.paste(right_panel, (left_w + gap, 0))
+    alpha = Image.new("L", right_panel.size, 255)
+    alpha_px = alpha.load()
+    for x in range(blend_w):
+        t = x / max(1, blend_w - 1)
+        val = int(255 * (t * t * (3.0 - 2.0 * t)))
+        for y in range(target_h):
+            alpha_px[x, y] = val
+    right_panel.putalpha(alpha)
 
-    canvas = ImageEnhance.Contrast(canvas).enhance(1.04)
-    canvas = ImageEnhance.Color(canvas).enhance(1.05)
-    canvas = canvas.filter(ImageFilter.UnsharpMask(radius=1.1, percent=35, threshold=2))
-    return canvas
+    canvas = Image.new("RGBA", (target_w, target_h))
+    canvas.paste(left_panel.convert("RGBA"), (0, 0))
+    canvas.alpha_composite(right_panel, (half_w - overlap, 0))
+    merged = canvas.convert("RGB")
+
+    # Softly blur just the narrow center merge strip so there is no harsh straight seam
+    seam_box = (half_w - overlap, 0, half_w + overlap, target_h)
+    seam_blur = merged.crop(seam_box).filter(ImageFilter.GaussianBlur(radius=2.5))
+    merged.paste(seam_blur, seam_box)
+
+    merged = ImageEnhance.Contrast(merged).enhance(1.04)
+    merged = ImageEnhance.Color(merged).enhance(1.05)
+    merged = merged.filter(ImageFilter.UnsharpMask(radius=1.1, percent=35, threshold=2))
+    return merged
 
 
 _TITLE_STOPWORDS = {
@@ -1286,31 +1301,68 @@ def _remove_source_logos(src_pil: Image.Image) -> Image.Image:
     return cleaned_pil
 
 
+def _translate_title_to_english_keywords(title: str, prompt: str = "") -> list[str]:
+    """Convert Hindi/mixed title into concise English event keywords for accurate photo search."""
+    raw = (title or "").strip()
+    if re.search(r"[\u0900-\u097F]", raw):
+        try:
+            from .gemini_client import generate_text
+            en = generate_text(
+                f"Translate this Hindi news headline into 4 to 6 concise English search keywords describing the main physical scene, person, or event (no punctuation, just space-separated keywords): {raw}",
+                temperature=0.1,
+                max_output_tokens=40,
+            )
+            toks = [
+                t for t in re.findall(r"[A-Za-z0-9]{3,}", en or "")
+                if t.lower() not in _TITLE_STOPWORDS and t.lower() not in _HEADLINE_NON_NAME_WORDS
+            ]
+            if toks:
+                return toks[:6]
+        except Exception:
+            pass
+    q, _req = _extract_event_complement_query(title, prompt)
+    return [t for t in q.split() if len(t) >= 3][:6]
+
+
+def _search_event_photo_permutations(title: str, prompt: str, exclude_domains: list[str] | None = None) -> Image.Image | None:
+    """Search 3-word, 2-word, then 1-word English keyword combinations for an exact matching real photo."""
+    from itertools import combinations
+    terms = _translate_title_to_english_keywords(title, prompt)
+    if not terms:
+        return None
+    queries: list[tuple[str, list[str]]] = []
+    for k in (3, 2, 1):
+        if len(terms) >= k:
+            for combo in list(combinations(terms[:5], k))[:3]:
+                queries.append((" ".join(combo), [w.lower() for w in combo[:2]]))
+    for q_str, req in queries:
+        pil = _fetch_bing_photo(
+            q_str,
+            min_w=500,
+            min_h=300,
+            required_terms=req,
+            exclude_domains=exclude_domains,
+            require_all_terms=(len(req) > 1),
+        )
+        if pil is not None and _is_meaningful_image(pil):
+            return pil
+    return None
+
+
 def _add_related_inset_overlay(
     base_img: Image.Image,
     title: str,
     prompt: str,
     source_host: str = "",
 ) -> Image.Image:
-    """When title names another distinct event word/entity, pair source image 50/50 with a cleaned matching photo."""
+    """Pair source image 50/50 with a cleaned matching real photo found via Hindi->English permutation search."""
     exclude_domains = [source_host] if source_host and "news.google.com" not in source_host else None
-    query, required_terms = _extract_event_complement_query(title, prompt)
-    if not query or not required_terms:
-        return base_img
-
-    comp_pil = _fetch_bing_photo(
-        query,
-        min_w=480,
-        min_h=300,
-        required_terms=required_terms[:2],
-        exclude_domains=exclude_domains,
-        require_all_terms=False,
-    )
+    comp_pil = _search_event_photo_permutations(title, prompt, exclude_domains=exclude_domains)
     if comp_pil is None:
         return base_img
 
     comp_pil = _remove_source_logos(comp_pil)
-    print(f"[image_gen] Paired source event image 50/50 with title-matched photo ('{query[:40]}').")
+    print("[image_gen] Paired source event image 50/50 with permutation-matched photo.")
     return _compose_split_discover_1200x675(base_img, comp_pil)
 
 
