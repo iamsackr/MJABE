@@ -1,69 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 1,
-      "topic": "RBI consolidates digital payment regulations covering UPI, FASTag, and QR codes",
-      "category": "Finance",
-      "platform": "general",
-      "discover_angle": "Indian digital payment users are highly sensitive to changes in UPI and FASTag rules; this summary provides clarity on how the new RBI framework impacts their daily transaction limits and payment convenience.",
-      "primary_keyword": "RBI digital payment rules",
-      "secondary_keywords": [
-        "UPI transaction limits",
-        "FASTag new regulations",
-        "RBI circular 2025",
-        "UPI Lite updates"
-      ],
-      "labels": [
-        "Finance",
-        "Digital Payments",
-        "RBI"
-      ],
-      "key_facts": [
-        "RBI has brought 10 separate digital payment circulars under one consolidated regulatory framework.",
-        "The framework includes updated guidelines for UPI Lite, offline payment transaction limits, and credit facilities via UPI.",
-        "FASTag interoperability and QR code payment standards are now part of the unified regulatory structure."
-      ],
-      "source_title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
-      "source_url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
-      "fingerprint": "8745edb25a151d2e",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "New RBI Rules Cap Offline UPI Payments at \u20b9500 and Tighten Security",
-      "slug": "rbi-consolidates-digital-payment-regulations",
-      "search_description": "The RBI has consolidated 10 payment circulars into a single framework, setting new transaction limits for UPI Lite, offline payments, and FASTag.",
-      "image_prompt": "A professional, clean close-up of a modern digital payment kiosk in a busy Indian city setting, featuring a clear, high-resolution QR code sticker on the front. In the background, a blurred urban street scene with warm daylight. The composition is minimalist and focused on the payment interface, conveying efficiency and security in India's digital economy. The lighting is bright and even, highlighting the textures of the payment terminal.",
-      "image_alt": "A close-up of a digital payment QR code terminal used for transactions in India.",
-      "html_body": "<p>The Reserve Bank of India (RBI) has consolidated 10 distinct circulars and guidelines into a single regulatory framework, titled the Payment Systems \u2013 Miscellaneous Directions, 2026. Released on Thursday, December 24, 2026, these directions aim to streamline compliance for financial institutions while bolstering the security and accessibility of the nation\u2019s digital payment infrastructure. The new framework is effective immediately, providing a unified point of reference for banks and payment system operators.</p>\n<div class=\"skt-quick-takeaway\" style=\"border: 1px solid #ccc; padding: 15px; background-color: #f9f9f9;\">\n<strong>Quick Takeaway</strong>\n<ul>\n<li>Consolidation of 10 regulatory circulars into one framework.</li>\n<li>New caps on offline transactions (\u20b9500) and UPI Lite (\u20b95,000 balance).</li>\n<li>Formalization of UPI-linked pre-sanctioned credit lines.</li>\n<li>Mandatory seven-day reporting window for all payment fraud incidents.</li>\n<li>Stricter KYC requirements for AePS operators and improved accessibility mandates.</li>\n</ul>\n</div>\n<h2>Transaction Limits for Offline Payments and UPI Lite</h2>\n<p>The RBI has established clear boundaries for low-value digital transactions to maintain security while encouraging widespread adoption. For offline payment modes, the central bank has capped individual transactions at \u20b9500, with a cumulative limit of \u20b92,000 per payment instrument. Similarly, the framework specifies limits for UPI Lite, which allows for small-value payments without the need for a UPI PIN. Under these rules, the maximum transaction limit for UPI Lite is \u20b91,000, while the total balance or transaction limit is fixed at \u20b95,000.</p>\n\n<h2>Integration of UPI-Linked Credit Facilities</h2>\n<p>The new directions formally integrate pre-sanctioned credit facilities into the UPI ecosystem. Customers can now utilize credit lines offered by eligible scheduled commercial banks, provided they have given their prior consent. While the RBI allows banks the flexibility to set their own credit limits, interest rates, and repayment schedules, these terms must strictly adhere to internal policies approved by the respective bank boards. This expansion allows users to access credit through UPI, moving beyond traditional bank account-funded transactions.</p>\n\n<h2>Standardization of QR Codes and FASTag Interoperability</h2>\n<p>To reduce fragmentation in the payment landscape, the RBI has prohibited payment system operators from introducing new proprietary QR codes. Existing interoperable standards, specifically UPI QR and Bharat QR, will remain in operation. Furthermore, the framework broadens the utility of FASTags by allowing them to be linked with a wider range of authorized payment instruments. Users can now connect their FASTags to UPI, debit cards, credit cards, and prepaid instruments issued by non-bank entities, offering greater flexibility for toll and parking payments.</p>\n\n<h2>Security Protocols and Fraud Reporting Requirements</h2>\n<p>Strengthening the integrity of the digital payment ecosystem remains a priority for the central bank. The new directions mandate that all authorized payment system operators and participants report every instance of payment fraud, including attempted incidents, regardless of the transaction value. These reports must be submitted within seven calendar days of detection or customer notification. Regarding the Aadhaar-enabled Payment System (AePS), the RBI has introduced a requirement for operators who remain inactive for three consecutive months to undergo fresh Know Your Customer (KYC) verification before they can resume services.</p>\n\n<h2>Accessibility and Cross-Border Payment Standards</h2>\n<p>The RBI has directed payment service providers to evaluate and modify their systems and devices to better accommodate persons with disabilities, ensuring that these enhancements do not compromise overall transaction security. For inward cross-border payments, the framework requires banks to notify customers immediately upon receipt of payment messages. Banks are also expected to make efforts to credit these funds on the same business day, provided the receipt occurs during foreign exchange market hours and complies with existing regulatory requirements.</p>\n<p><strong>Source:</strong> <a href=\"https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper\" rel=\"nofollow noopener\" target=\"_blank\">e-paper</a></p>",
-      "style_problems_left": [
-        "stock phrase: furthermore,"
-      ],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/money/personal-finance/fraud-prevention-rbi-brings-10-digital-payment-circulars-under-one-regulatory-framework-fastag-upi-qr-codes-covered-11798213898650.html",
-      "source_title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
-      "official_source_url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-      "official_source_label": "e-paper",
-      "sources": [
-        {
-          "url": "https://epaper.livemint.com/?utm_source=subscriber&amp;utm_medium=email&amp;utm_campaign=desk_epaper",
-          "label": "e-paper"
-        }
-      ],
-      "reference_text": "The Reserve Bank of India (RBI) has consolidated 10 existing circulars and guidelines governing digital payment systems into a single regulatory framework, aiming to simplify compliance requirements and strengthen the security, accessibility and efficiency of India's payment infrastructure.\nThe central bank issued the Payment Systems \u2013 Miscellaneous Directions, 2026, on Thursday, with the new directions coming into effect immediately.\nThe consolidated framework covers several aspects of digital payments, including transaction limits for offline payments and UPI Lite, credit facilities through UPI, FASTag interoperability, QR code standardisation, fraud reporting and customer protection.\nIt also introduces requirements for improving access to digital payment services for persons with disabilities and strengthening the verification process for Aadhaar-enabled Payment System (AePS) operators.\nUnder the revised directions, the RBI has capped the maximum value of an individual offline payment transaction at \u20b9500. The total value of offline transactions on a payment instrument cannot exceed \u20b92,000 at any given time.\nThe central bank has also specified transaction limits for UPI Lite, which allows users to make small-value digital payments without entering their UPI PIN for every transaction.\nThe maximum transaction limit under UPI Lite will remain \u20b91,000, while the overall balance or transaction limit will be \u20b95,000.\nThese provisions seek to provide clarity on the permissible limits for low-value digital payments while maintaining safeguards against misuse.\nThe new directions also provide for payments through pre-sanctioned credit facilities linked to UPI.\nIndividuals will be able to make UPI payments using pre-sanctioned credit lines offered by eligible scheduled commercial banks, subject to their prior consent.\nBanks will have the flexibility to determine credit limits, repayment periods and applicable interest rates. However, these terms must be governed by their respective board-approved policies.\nThe provision expands the scope of UPI beyond payments funded directly through bank accounts, allowing customers to access eligible credit facilities through the platform.\nIn a move to strengthen digital payment security, the RBI has reiterated that authorised payment system operators and participants must report all payment fraud incidents, including attempted frauds, irrespective of the transaction amount.\nSuch incidents must be reported within seven calendar days of their detection or being reported by customers.\nThe requirement is intended to ensure timely reporting and improve monitoring of fraudulent activities across the payment ecosystem.\nThe central bank has allowed FASTags to be linked with authorised payment instruments, including UPI, debit and credit cards, and prepaid payment instruments issued by non-bank entities.\nThis will provide users with additional options for making toll and parking payments.\nThe RBI has also introduced greater standardisation of QR code infrastructure. It has prohibited payment system operators (PSOs) from launching new proprietary QR codes for payment transactions.\nHowever, existing interoperable UPI QR and Bharat QR codes will continue to operate.\nThe directions require banks to conduct due diligence and periodic Know Your Customer (KYC) updates of Aadhaar-enabled Payment System operators.\nOperators who remain inactive for three consecutive months will have to undergo fresh KYC verification before their services can be reactivated.\nThe measure is aimed at reducing the risk of unauthorised access and fraudulent transactions through AePS.\nFor inward cross-border payments, banks must immediately notify customers after receiving payment messages. They must also endeavour to credit funds received during foreign exchange market hours on the same business day, subject to applicable regulatory requirements.\nSeparately, the RBI has advised payment service providers to review and modify their payment systems and devices to improve accessibility for persons with disabilities without compromising transaction security.\nThe consolidated directions bring multiple regulatory requirements under one framework, providing a common reference point for banks, payment operators and other participants in India's digital payments ecosystem.\nFor about a decade, Livemint\u2014News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on all the listed companies on BSE and NSE, startups, mutual funds, Union ministries, geopolitics, and untapped human interest stories from around the world, helping our readers to stay informed on the latest developments around the globe. Our Coverage Areas 1. Companies: Comprehensive news and analysis on listed and unlisted companies, corporate announcements, corporate chatter, C-suite, business trends, hiring alerts, layoffs, work-life balance, world's top billionaires and richest and more. 2. Personal finance: Insights into mutual funds, small savings schemes like - PPF, SSY, post office savings scheme, stock to watch, personal loans, credit cards, top bank FDs, real estate, income tax and more. 3. Politics: Comprehensive coverage of general elections, state elections and bypolls, Lok Sabha, Vidhan Sabha, Parliament, PMO, PIB, finance ministry, home ministry, among other union ministries and government departments. 4. National News: From metro cities like Delhi, Mumbai, and e to untapped stories from rural India, we cover human interest, health, education, crime and courts, and law and order, among other areas of public interest. 5. Economy: In-depth analysis of India's macro and micro-economic indicators like- GDP, inflation, forex, fiscal deficit, current account deficit, interest rate cycle, economic recovery, RBI circulars, indirect taxes, GST, Insolvency and Bankruptcy imports, exports and everything that impacts Indian economy. 6. Geopolitics: Well-rounded and deeply researched coverage on US News, Oval Office European Union, Ukraine Russia War, middle-east crisis, royal families and global leaders like - Donald Trump, Vladimir Putin, Kim Jong Un, Xi Jinping and premiers of other leading economies in the world. Meet the Team 1. Gulam Jeelani, Political Affairs Editor 2. Sugam Singhal, Senior Assistant Editor 3. Chanchal, Assistant Editor 4. Sanchari Ghosh, Chief Content Producer 5. Pratik Prashant Mukane, Chief Content Producer 6. Sayantani Biswas, Chief Content Producer 7. Ravi Hari, Deputy Chief Content Producer 8. Garvit Bhirani, Deputy Chief Content Producer 9. Akriti Anand, Senior Content Producer 10. Jocelyn Felix Fernandes, Senior Content Producer 11. Swastika Das Sharma, Content Producer 12. Mausam Jha, Content Producer 13. Riya R Alex, Trainee Content Producer",
-      "format_used": "narrative paragraphs",
-      "source_word_count": 972,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['stock phrase: furthermore,']",
-      "repetition: key phrases repeated across sections: payment system, rbi has, system operators, upi lite"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-25T22:33:17.969380+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 3,
       "topic": "EPFO extends provident fund amnesty scheme by 6 months",
       "category": "Finance",
@@ -189,5 +126,65 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-25T22:33:53.157893+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 7,
+      "topic": "Ricky Ponting criticizes Cricket Australia's $4 million pay deals for Pat Cummins and Travis Head, claiming it disrupts team harmony",
+      "category": "Cricket",
+      "platform": "general",
+      "discover_angle": "Cricket fans are highly engaged in the ongoing debate regarding player salaries and team dynamics; Ponting's controversial critique of Australia's top stars creates a high-curiosity hook that drives clicks from sports enthusiasts.",
+      "primary_keyword": "Ricky Ponting on Pat Cummins salary",
+      "secondary_keywords": [
+        "Travis Head contract",
+        "Cricket Australia pay structure",
+        "Pat Cummins Ricky Ponting controversy",
+        "Australian cricket team news"
+      ],
+      "labels": [
+        "Cricket",
+        "International Cricket",
+        "Player Contracts"
+      ],
+      "key_facts": [
+        "Ricky Ponting publicly criticized the $4 million annual deals offered to top Australian players",
+        "Ponting argues that such high-value individual contracts can negatively impact team morale and locker room dynamics",
+        "Pat Cummins has hit back at the criticism, defending the current pay structure of Cricket Australia"
+      ],
+      "source_title": "Australian cricket",
+      "source_url": "https://www.theage.com.au/topic/australian-cricket-jf3",
+      "fingerprint": "5d1d45e50acc91c1",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Ricky Ponting Urges Cricket Australia to Overhaul Player Pay System",
+      "slug": "ricky-ponting-critiques-cricket-australia-pay",
+      "search_description": "Former captain Ricky Ponting is calling for a major review of Cricket Australia's contract system, arguing it fails to reward players across all formats.",
+      "image_prompt": "A professional sports editorial photograph of Ricky Ponting standing on a cricket field at the Melbourne Cricket Ground, wearing a formal blazer, looking thoughtful. In the blurred background, a large digital scoreboard displays the Cricket Australia logo. The lighting is bright and natural daylight, capturing a serious, professional atmosphere. High-quality, sharp focus on the subject, cinematic depth of field, 16:9 aspect ratio.",
+      "image_alt": "Ricky Ponting on a cricket field discussing professional player contract structures.",
+      "html_body": "<p>Former Australian Test captain Ricky Ponting has publicly advocated for a significant restructuring of the Cricket Australia contract system. Ponting contends that the current model fails to provide sufficient incentives or rewards for players who maintain high participation rates across all three formats of the game. His critique highlights a perceived imbalance in how the national governing body values multi-format availability compared to the existing remuneration framework.</p>\n<h2>Contract Reform and Player Compensation</h2>\n<p>The call for reform arrives at a critical juncture for the national team as they prepare for the high-pressure environment of the Boxing Day Test at the Melbourne Cricket Ground. While Ponting has pushed for a shift in how contracts are structured, current Test captain Pat Cummins has publicly defended the existing pay arrangements established by Cricket Australia. The tension between these perspectives underscores a broader discussion regarding how the sport manages the workload and financial recognition of its elite athletes.</p>\n<h2>Team Selection for the Boxing Day Test</h2>\n<p>Beyond the administrative debates, the Australian squad is undergoing significant personnel adjustments ahead of the Boxing Day fixture. Selectors have confirmed four changes to the playing XI, signaling a strategic shift in the team composition. Among the notable inclusions is Victorian spinner Todd Murphy, who replaces Mitchell Swepson in the side. This change reflects the selectors' ongoing efforts to refine the bowling attack, particularly as the team continues its search for a long-term successor to veteran spinner Nathan Lyon.</p>\n<p>The batting lineup has also seen a forced adjustment. Opener Matt Renshaw has been ruled out of the Boxing Day Test, a development that paves the way for the return of Jake Weatherald. These modifications occur as cricket authorities monitor weather conditions and pitch preparation at the MCG, aiming to avoid the conditions that characterized the previous year's match. The team's leadership, including key off-field figures, remains under pressure to manage these transitions effectively while navigating the complexities of the current international schedule. The focus remains on the immediate challenge at the MCG, where the team must balance these roster changes against the expectations of a high-stakes Test match.</p>\n<p><strong>Source:</strong> <a href=\"https://www.theage.com.au/topic/australian-cricket-jf3\" rel=\"nofollow noopener\" target=\"_blank\">theage.com.au</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.theage.com.au/topic/australian-cricket-jf3",
+      "source_title": "Australian cricket",
+      "official_source_url": "https://www.theage.com.au/topic/australian-cricket-jf3",
+      "official_source_label": "theage.com.au",
+      "sources": [
+        {
+          "url": "https://www.theage.com.au/topic/australian-cricket-jf3",
+          "label": "theage.com.au"
+        }
+      ],
+      "reference_text": "- Live\n- Test cricket\nAll the pressure is on Pat Cummins and Australia on the opening day of the famous Boxing Day Test. Follow all the action, and reaction, here.\n- Roy Ward, Andrew Wu, Daniel Brettig and Bridget McArthur\nDavid Boon\u2019s appointment as interim chair of Cricket Australia is not the first time he has stepped into temporary leadership in a moment of crisis.\n- Daniel Brettig\nReforms spell the end of a love affair between the wagering industry and sports influencers. Could a generation of AI influencers be birthed in the pivot?\n- Bridget McArthur and Elias Visontay\nThe Aussies have already confirmed four changes to their team for the Boxing Day Test, including the inclusion of Victorian spinner Todd Murphy at the expense of Mitchell Swepson.\n- Daniel Brettig\n- Opinion\n- Boxing Day Test\nFor Australia, the cycle has turned just as peak period arrives. Whether this is because of mismanagement or misfortune is a moot point now.\n- Greg Baum\nOpener Matt Renshaw is out of the Boxing Day Test, paving the way for Jake Weatherald to return, as cricket authorities look to the skies to avoid a repeat of the paceman\u2019s paradise that marred last year\u2019s game.\n- Andrew Wu\nThirty-nine years later, you can still hear the hurt in Ian Smith\u2019s voice when he talks about this particular MCG moment.\n- Daniel Brettig\n- Analysis\n- Analysis\nAustralia\u2019s search for Nathan Lyon\u2019s successor has raised more questions than answers. Now selectors face a massive call ahead of the Boxing Day Test.\n- Tom Decent\nThe former Test captain has called for an overhaul of CA\u2019s contract system, which he says is not rewarding players who play more frequently across the formats.\n- Daniel Brettig\nAustralia\u2019s key off-field leaders have been backed to lead the Test side\u2019s rebuild, while two gun bowlers are firming to play on Boxing Day.\n- Andrew Wu",
+      "format_used": "source-matched structure",
+      "source_word_count": 319,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unsupported claims: ['Pat Cummins has publicly defended the existing pay arrangements established by Cricket Australia']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-26T00:31:42.538172+00:00"
   }
 ]
