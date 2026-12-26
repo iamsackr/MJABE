@@ -522,6 +522,54 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
     )
 
 
+def _verify_image_vision(
+    img: Image.Image,
+    title: str = "",
+    person_name: str = "",
+) -> dict:
+    """Use Gemini Vision (when quota available) to verify no overlaid text/logos, right person, and single-image sufficiency."""
+    fallback = {"no_text_or_logo": True, "person_match": True, "single_image_enough": None}
+    try:
+        from .gemini_client import _discover_text_models, get_api_key, extract_json
+        api_key = get_api_key()
+        models = [m for m in _discover_text_models(api_key) if "flash" in m.lower()][:2]
+        if not models:
+            return fallback
+        thumb = img.convert("RGB").copy()
+        thumb.thumbnail((640, 360), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        thumb.save(buf, format="JPEG", quality=80)
+        b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+        p_note = f'Must clearly show the real person "{person_name}" (correct identity, face uncropped).' if person_name else "No specific person check required."
+        v_prompt = (
+            f'Inspect this news thumbnail candidate for headline: "{(title or "")[:140]}".\n'
+            f'1. "no_text_or_logo": true ONLY if there is NO overlaid text, NO headline banner, NO quote text, NO captions, and NO media/company logos pasted on the image (natural background street signs are okay).\n'
+            f'2. "person_match": {p_note} Return true if satisfied or if no person check required, false if wrong person or face cut off.\n'
+            f'3. "single_image_enough": true if this single clean photo already represents the headline well on its own; false if it needs a 50/50 companion photo.\n'
+            'Return ONLY valid JSON: {"no_text_or_logo": true, "person_match": true, "single_image_enough": true}'
+        )
+        for model in models:
+            url = f"{_BASE_URL}/models/{model}:generateContent?key={api_key}"
+            payload = {
+                "contents": [{"parts": [{"text": v_prompt}, {"inlineData": {"mimeType": "image/jpeg", "data": b64}}]}],
+                "generationConfig": {"temperature": 0.0, "responseMimeType": "application/json", "maxOutputTokens": 120},
+            }
+            resp = requests.post(url, json=payload, timeout=20)
+            if resp.status_code == 200:
+                cands = resp.json().get("candidates") or []
+                parts = cands[0].get("content", {}).get("parts") or [] if cands else []
+                txt = "".join(p.get("text", "") for p in parts).strip()
+                if txt:
+                    parsed = extract_json(txt)
+                    return {
+                        "no_text_or_logo": bool(parsed.get("no_text_or_logo", True)),
+                        "person_match": bool(parsed.get("person_match", True)),
+                        "single_image_enough": parsed.get("single_image_enough"),
+                    }
+    except Exception:
+        pass
+    return fallback
+
 def _is_meaningful_image(img: Image.Image) -> bool:
     """Reject blank, solid-color, or white-background brand logo/wordmark banners."""
     from PIL import ImageStat
@@ -767,14 +815,15 @@ def _fetch_bing_photo(
         items = re.findall(r'"purl":"([^"]*)","murl":"(https?://[^"]+)"[^}]*"t":"([^"]*)"', unescaped)
         if not items:
             items = [("", u, "") for u in re.findall(r'"murl":"(https?://[^"]+)"', unescaped)]
-        bad_domains = ("shutterstock", "gettyimages", "alamy", "istockphoto", "dreamstime", "123rf", "depositphotos", "vecteezy", "pikbest", "magnific", "freepik")
+        bad_domains = ("shutterstock", "gettyimages", "alamy", "istockphoto", "dreamstime", "123rf", "depositphotos", "vecteezy", "pikbest", "magnific", "freepik", "ytimg.com")
+        bad_words = ("logo", "wordmark", "masthead", "poster", "banner", "template", "infographic", "quote", "thumbnail")
         q_low = (query or "").lower()
         allow_office = any(k in q_low for k in ("office", "corporate", "business", "salary", "interview", "tcs", "infosys", "wipro", "layoff", "hiring"))
         generic_stock_words = ("businessman", "businesswoman", "office worker", "smiling man", "smiling woman", "corporate", "handshake", "stock-photo", "business-man")
         for purl, img_url, cap in items[:12]:
             low_u = img_url.lower()
             low_p = (purl or "").lower()
-            if any(b in low_u for b in bad_domains) or ".svg" in low_u:
+            if any(b in low_u for b in bad_domains) or ".svg" in low_u or any(bw in f"{low_u} {cap.lower()}" for bw in bad_words):
                 continue
             if excluded and any(dom in low_u or dom in low_p for dom in excluded):
                 continue
@@ -794,7 +843,7 @@ def _fetch_bing_photo(
                 ir = requests.get(img_url, headers=headers, timeout=12)
                 if ir.status_code == 200 and len(ir.content) > 12000:
                     pil = Image.open(io.BytesIO(ir.content)).convert("RGB")
-                    if pil.width >= min_w and pil.height >= min_h:
+                    if pil.width >= min_w and pil.height >= min_h and _is_meaningful_image(pil):
                         return pil
             except Exception:
                 continue
@@ -1402,9 +1451,8 @@ def generate_discover_image(
 
     # Detect named public figures in title first, then prompt (always cap at 2 for 50/50 split)
     person_candidates = _detect_real_person_candidates(title)
-    for cand in _detect_real_person_candidates(prompt):
-        if cand not in person_candidates:
-            person_candidates.append(cand)
+    if not person_candidates:
+        person_candidates = _detect_real_person_candidates(prompt)
 
     # Tier 0A: Use cleaned source event photograph for event/news categories (politics/India,
     # entertainment, cricket, festival) OR when a named person or real-world event is in the title.
@@ -1420,23 +1468,32 @@ def generate_discover_image(
     if source_url and (cat_low in event_categories or has_event_or_person):
         src_pil = _fetch_source_article_image(source_url)
         if src_pil is not None:
-            img = _clean_source_thumbnail(
-                src_pil,
-                slug,
-                title=title,
-                prompt=prompt,
-                source_host=source_host,
-            )
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(f"[image_gen] Saved cleaned source event thumbnail ({category or 'news'}): {out_path.name}")
-                return out_path
+            cleaned_src = _remove_source_logos(src_pil)
+            v_res = _verify_image_vision(cleaned_src, title=title, person_name=(person_candidates[0] if person_candidates else ""))
+            if v_res["no_text_or_logo"] and v_res["person_match"]:
+                allow_split_flag = (v_res["single_image_enough"] is False)
+                img = _clean_source_thumbnail(
+                    cleaned_src,
+                    slug,
+                    title=title,
+                    prompt=prompt,
+                    source_host=source_host,
+                    allow_split=allow_split_flag,
+                )
+                if _is_meaningful_image(img):
+                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                    print(f"[image_gen] Saved verified clean source thumbnail (split={allow_split_flag}): {out_path.name}")
+                    return out_path
+            else:
+                print(f"[image_gen] Rejected source image (text/logo or wrong person): {v_res}")
 
     # Tier 0-Split: If title/prompt mentions 2+ people, fetch top 2 real photos and build 50/50 split-screen
     if len(person_candidates) >= 2:
         fetched_people: list[tuple[str, Image.Image]] = []
         for person_name in person_candidates[:4]:
             p_pil = _fetch_real_person_photo(person_name)
+            if p_pil is not None and not _verify_image_vision(p_pil, title=person_name, person_name=person_name)["person_match"]:
+                p_pil = None
             if p_pil is not None:
                 fetched_people.append((person_name, p_pil))
             if len(fetched_people) == 2:
@@ -1455,6 +1512,8 @@ def generate_discover_image(
     # Tier 0B: Single named public figure -> pair 50/50 with strictly title-matched scene or clean portrait
     for person_name in person_candidates[:2]:
         person_pil = _fetch_real_person_photo(person_name)
+        if person_pil is not None and not _verify_image_vision(person_pil, title=person_name, person_name=person_name)["person_match"]:
+            person_pil = None
         if person_pil is not None:
             person_pil = _remove_source_logos(person_pil)
             scene_query, scene_req = _extract_event_complement_query(title, prompt)
