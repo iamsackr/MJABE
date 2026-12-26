@@ -58,8 +58,9 @@
       "article too short",
       "copied sentence structure from source (2 sentences)"
     ],
-    "attempts": 0,
-    "saved_at": "2026-12-26T04:37:25.289144+00:00"
+    "attempts": 1,
+    "saved_at": "2026-12-26T04:37:25.289144+00:00",
+    "next_retry_at": "2026-12-26T16:31:20.459446+00:00"
   },
   {
     "plan": {
