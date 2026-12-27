@@ -485,6 +485,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-27T14:39:11.714408+00:00",
+      "title": "Melbourne Stars Snap 8-Game Losing Streak Against Perth Scorchers",
+      "category": "Cricket",
+      "source_title": "Perth Scorchers vs Melbourne Stars , 13th Match",
+      "source_url": "https://www.cricbuzz.com/live-cricket-scores/167520/prs-vs-mls-13th-match-big-bash-league-2026-27",
+      "fingerprint": "32f6edb05cafe5ff",
+      "url": "https://en.manthanjankari.com/2026/12/melbourne-stars-defeat-perth-scorchers.html",
+      "image": "auto_blogger_mje/images/20261227-1439-melbourne-stars-defeat-perth-scorchers-bbl.jpg",
+      "format": "comparison analysis",
+      "summary_label": "Quick takeaway",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
