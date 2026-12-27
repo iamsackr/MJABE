@@ -1529,28 +1529,70 @@ def generate_discover_image(
             title or "",
         )
     )
+    # Fetch and clean source article image once so it can be used directly or paired 50/50 with a named person.
+    cleaned_src = None
+    src_v_res = {"no_text_or_logo": False, "person_match": True, "single_image_enough": None}
     if source_url and (cat_low in event_categories or has_event_or_person):
         src_pil = _fetch_source_article_image(source_url)
         if src_pil is not None:
-            cleaned_src = _remove_source_logos(src_pil)
-            v_res = _verify_image_vision(cleaned_src, title=title, person_name=(person_candidates[0] if person_candidates else ""))
-            if v_res["no_text_or_logo"] and v_res["person_match"]:
-                allow_split_flag = (v_res["single_image_enough"] is False)
-                img = _clean_source_thumbnail(
-                    cleaned_src,
-                    slug,
-                    title=title,
-                    prompt=prompt,
-                    source_host=source_host,
-                    allow_split=allow_split_flag,
-                    already_cleaned=True,
-                )
+            candidate_src = _remove_source_logos(src_pil)
+            src_v_res = _verify_image_vision(candidate_src, title=title, person_name=(person_candidates[0] if person_candidates else ""))
+            if src_v_res["no_text_or_logo"]:
+                cleaned_src = candidate_src
+            else:
+                print(f"[image_gen] Rejected source image (text/logo overlay): {src_v_res}")
+
+    # Tier 0-Person-50/50: Whenever a real person is named in the title, prioritize showing
+    # that person cleanly in a 50/50 split (either person1+person2, or person+source event image).
+    if person_candidates:
+        if len(person_candidates) >= 2:
+            fetched_people: list[tuple[str, Image.Image]] = []
+            for person_name in person_candidates[:4]:
+                p_pil = _fetch_real_person_photo(person_name)
+                if p_pil is not None and not _verify_image_vision(p_pil, title=person_name, person_name=person_name)["person_match"]:
+                    p_pil = None
+                if p_pil is not None:
+                    fetched_people.append((person_name, p_pil))
+                if len(fetched_people) == 2:
+                    break
+            if len(fetched_people) == 2:
+                img = _compose_split_discover_1200x675(fetched_people[0][1], fetched_people[1][1])
+                img = _apply_original_editorial_edits(img, slug)
                 if _is_meaningful_image(img):
                     img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                    print(f"[image_gen] Saved verified clean source thumbnail (split={allow_split_flag}): {out_path.name}")
+                    print(
+                        f"[image_gen] Saved 50/50 real-person split thumbnail: "
+                        f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
+                    )
                     return out_path
-            else:
-                print(f"[image_gen] Rejected source image (text/logo or wrong person): {v_res}")
+        if cleaned_src is not None:
+            p_pil = _fetch_real_person_photo(person_candidates[0])
+            if p_pil is not None and not _verify_image_vision(p_pil, title=person_candidates[0], person_name=person_candidates[0])["person_match"]:
+                p_pil = None
+            if p_pil is not None:
+                img = _compose_split_discover_1200x675(p_pil, cleaned_src)
+                img = _apply_original_editorial_edits(img, slug)
+                if _is_meaningful_image(img):
+                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                    print(f"[image_gen] Saved 50/50 person+source thumbnail for {person_candidates[0]}: {out_path.name}")
+                    return out_path
+
+    # Tier 0A (no real person in title, or person photo unavailable): use verified clean source image
+    if cleaned_src is not None and (not person_candidates or src_v_res["person_match"]):
+        allow_split_flag = (src_v_res["single_image_enough"] is False)
+        img = _clean_source_thumbnail(
+            cleaned_src,
+            slug,
+            title=title,
+            prompt=prompt,
+            source_host=source_host,
+            allow_split=allow_split_flag,
+            already_cleaned=True,
+        )
+        if _is_meaningful_image(img):
+            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+            print(f"[image_gen] Saved verified clean source thumbnail (split={allow_split_flag}): {out_path.name}")
+            return out_path
 
     # Tier 0-Split: If title/prompt mentions 2+ people, fetch top 2 real photos and build 50/50 split-screen
     if len(person_candidates) >= 2:
