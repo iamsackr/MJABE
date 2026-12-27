@@ -99,28 +99,63 @@ _NEWS_DOMAINS = (
 )
 
 
-def _is_official_primary_url(url: str) -> bool:
-    low = (url or "").lower()
+def _is_bad_source_url(url: str) -> bool:
+    """Reject ads, PDFs, redirects, RSS feeds, Google wrappers, and non-article utility pages."""
+    low = (url or "").strip().lower()
     if not low.startswith("http"):
+        return True
+    parsed = urllib.parse.urlparse(low)
+    path = parsed.path or ""
+    bad_substrs = (
+        "news.google.com", "trends.google.com", "google.com/trends",
+        "vertexaisearch.cloud.google.com", "grounding-api-redirect",
+        "doubleclick.", "googlesyndication.", "googleadservices.", "google-analytics.",
+        "googletagmanager.", "taboola.", "outbrain.", "mgid.", "amazon-adsystem.",
+        "adservice.", "adserver.", "bing.com/news/apiclick",
+        "bit.ly/", "tinyurl.com/", "goo.gl/", "ow.ly/",
+        "facebook.com/sharer", "twitter.com/intent", "x.com/intent", "linkedin.com/sharing",
+        "/rss", "/feed", "format=rss", ".xml",
+    )
+    if any(b in low for b in bad_substrs):
+        return True
+    bad_exts = (
+        ".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx", ".zip", ".rar",
+        ".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".css", ".js", ".mp4", ".mp3", ".json",
+    )
+    if any(path.endswith(ext) for ext in bad_exts):
+        return True
+    bad_paths = (
+        "/privacy", "/terms", "/about", "/contact", "/login", "/signin", "/signup",
+        "/register", "/advertise", "/careers", "/cookie", "/disclaimer", "/sitemap",
+        "/tag/", "/tags/", "/category/", "/author/", "/search",
+    )
+    if any(bp in path for bp in bad_paths):
+        return True
+    return False
+
+def _is_official_primary_url(url: str) -> bool:
+    if _is_bad_source_url(url):
         return False
-    if any(b in low for b in ("news.google.com", "trends.google.com", "google.com/trends", "/rss", "/feed", ".xml", "format=rss", "youtube.com/", "youtu.be/")):
-        return False
+    low = (url or "").strip().lower()
     if any(bad in low for bad in _NEWS_DOMAINS):
         return False
-    if re.search(r"https?://(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", low):
+    if re.search(r"^https?://(?:www\.)?(?:x|twitter)\.com/[A-Za-z0-9_]+/status/\d+", low):
+        return True
+    if re.search(r"^https?://(?:www\.)?(?:youtube\.com/watch\?v=|youtu\.be/)[A-Za-z0-9_-]{11}", low):
         return True
     parsed = urllib.parse.urlparse(low)
     host = parsed.netloc.lstrip("www.")
-    path = parsed.path or ""
+    path = (parsed.path or "").strip("/")
+    # Never treat a bare homepage (e.g. https://rbi.org.in/) as an official source link
+    if not path or len(path) < 4:
+        return False
     if host.startswith(("blog.", "newsroom.", "press.", "official.")):
         return True
-    if any(seg in path for seg in ("/newsroom", "/press-release", "/press/")):
+    if any(seg in f"/{path}" for seg in ("/newsroom/", "/press-release", "/pressreleases/", "/announcements/", "/blog/")):
         return True
-    if any(k in low for k in (
+    if any(k in host for k in (
         "blog.google", "openai.com", "anthropic.com", "about.fb.com", "ai.meta.com",
-        "support.google.com", "developers.", "github.com/", ".gov",
-        "apple.com/newsroom",
-        "blogs.microsoft.com", "nvidianews.", "fujifilm.com",
+        "support.google.com", "blogs.microsoft.com", "nvidianews.",
         "pib.gov.in", "rbi.org.in", "isro.gov.in", "sebi.gov.in",
         "uidai.gov.in", "npci.org.in", "mygov.in",
     )):
@@ -187,7 +222,7 @@ def _trusted_outlet_label(url: str) -> str | None:
 
 def _outlet_label_from_url(url: str, fallback_name: str = "") -> str | None:
     low = (url or "").lower()
-    if not url or any(b in low for b in ("news.google.com", "trends.google.com", "google.com/trends", "/rss", "/feed", ".xml", "format=rss", "youtube.com/", "youtu.be/")):
+    if not url or _is_bad_source_url(url):
         return None
     outlet = _trusted_outlet_label(url)
     if outlet:
@@ -265,7 +300,7 @@ def _extract_cited_sources_from_html(html: str, source_url: str, limit: int = 3)
         if any(low.endswith(ext) for ext in (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg", ".css", ".js")):
             continue
         host = urllib.parse.urlparse(low).netloc.replace("www.", "")
-        if not host or (src_host and host == src_host and ".pdf" not in low and "/press" not in low):
+        if _is_bad_source_url(u) or not host or (src_host and host == src_host):
             continue
         if host in seen_hosts:
             continue
@@ -273,29 +308,20 @@ def _extract_cited_sources_from_html(html: str, source_url: str, limit: int = 3)
         label = _clean_anchor_label(anchor_html, u)
         if _is_official_primary_url(u):
             official_hits.append((u, label))
-        elif _trusted_outlet_label(u) or ".pdf" in low or "/report" in low or "/study" in low:
+        elif _trusted_outlet_label(u):
             other_hits.append((u, label))
     return (official_hits + other_hits)[:limit]
 
 
 def find_official_primary_source(topic: str, source_url: str = "") -> tuple[str | None, str | None]:
     """Prefer primary/cited source referenced inside the news article; fall back to the source article itself."""
-    # 1. Check official or cited external source links inside the source article first
-    if source_url and "news.google.com" not in source_url:
-        try:
-            resp = requests.get(source_url, headers=_HEADERS, timeout=12)
-            if resp.status_code == 200:
-                links = re.findall(r'href=["\'](https?://[^"\'>\s]+)["\']', resp.text)
-                for u in links:
-                    if _is_official_primary_url(u):
-                        label = "Official Statement on X" if ("x.com/" in u or "twitter.com/" in u) else (_outlet_label_from_url(u) or "Official Announcement")
-                        return u, label
-                cited = _extract_cited_sources_from_html(resp.text, source_url, limit=1)
-                if cited:
-                    cu, clbl = cited[0]
-                    return cu, (clbl or _outlet_label_from_url(cu) or "Primary Source")
-        except Exception:
-            pass
+    # 1. Prefer the exact original source article URL if it is a valid, clean article URL.
+    # Only use Gemini grounding below to find a genuine official announcement (X post / official press release)
+    # when source_url itself is missing or unusable. Never scrape random page hrefs/ads/PDFs.
+    if source_url and not _is_bad_source_url(source_url):
+        src_label = _outlet_label_from_url(source_url)
+        if src_label:
+            return source_url.strip(), src_label
 
     # 2. Use Gemini Google Search grounding to find an official primary statement/tweet
     try:
@@ -334,7 +360,7 @@ def find_official_primary_source(topic: str, source_url: str = "") -> tuple[str 
             for u in urls:
                 u_clean = u.rstrip(".,;:)")
                 if _is_official_primary_url(u_clean):
-                    label = "Official Statement on X" if ("x.com/" in u_clean or "twitter.com/" in u_clean) else (_outlet_label_from_url(u_clean) or "Official Announcement")
+                    label = "Official Statement on X" if ("x.com/" in u_clean or "twitter.com/" in u_clean) else ("Official Video on YouTube" if ("youtube.com/watch" in u_clean or "youtu.be/" in u_clean) else (_outlet_label_from_url(u_clean) or "Official Announcement"))
                     print(f"[social_embeds] Found official primary source: {u_clean}")
                     return u_clean, label
     except Exception:

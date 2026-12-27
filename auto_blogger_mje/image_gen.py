@@ -26,19 +26,28 @@ def slugify(text: str, max_len: int = 60) -> str:
 
 
 def _fit_discover_1200x675(img: Image.Image) -> Image.Image:
-    """Center-crop and resize any image to exact 1200x675 RGB."""
+    """Face-aware crop and resize any image to exact 1200x675 RGB without slicing heads/faces."""
     img = img.convert("RGB")
     target_ratio = DISCOVER_IMAGE_WIDTH / DISCOVER_IMAGE_HEIGHT
     w, h = img.size
     current_ratio = w / max(1, h)
 
     if current_ratio > target_ratio:
-        new_w = int(h * target_ratio)
-        left = (w - new_w) // 2
+        new_w = max(1, int(h * target_ratio))
+        fx = None
+        if "_detect_face_x_ratio" in globals():
+            fx = _detect_face_x_ratio(img)
+        if fx is not None:
+            left = max(0, min(w - new_w, int(fx * w - new_w / 2)))
+        else:
+            left = (w - new_w) // 2
         img = img.crop((left, 0, left + new_w, h))
     elif current_ratio < target_ratio:
-        new_h = int(w / target_ratio)
-        top = (h - new_h) // 2
+        new_h = max(1, int(w / target_ratio))
+        # Anchor near top so portraits never slice off heads/foreheads
+        top = 0
+        if "_has_face_near_top" in globals() and not _has_face_near_top(img):
+            top = min(max(0, int((h - new_h) * 0.14)), max(0, h - new_h))
         img = img.crop((0, top, w, top + new_h))
 
     out = img.resize((DISCOVER_IMAGE_WIDTH, DISCOVER_IMAGE_HEIGHT), Image.Resampling.LANCZOS)
@@ -522,13 +531,66 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
     )
 
 
+def _has_face_near_top(src: Image.Image) -> bool:
+    """Return True if skin-tone face/head pixels appear in the top 22% of the image."""
+    sw = 96
+    sh = max(36, int(src.height * sw / max(1, src.width)))
+    small = src.convert("RGB").resize((sw, sh), Image.Resampling.BILINEAR)
+    px = small.load()
+    y_lim = max(1, int(sh * 0.22))
+    cnt = 0
+    for y in range(y_lim):
+        for x in range(int(sw * 0.1), int(sw * 0.9)):
+            r, g, b = px[x, y]
+            if r > 95 and g > 40 and b > 20 and r > g and r > b and (r - min(g, b)) > 15:
+                cnt += 1
+    return cnt >= 14
+
+
+def _has_text_or_banner_overlay(img: Image.Image) -> bool:
+    """Heuristic fallback to reject images with news ticker/header banners or heavy overlaid text."""
+    try:
+        from PIL import ImageStat
+        small = img.convert("RGB").resize((120, 68), Image.Resampling.BILINEAR)
+        gray = small.convert("L")
+        px_g = gray.load()
+        # Check bottom 18% and top 15% strips for classic breaking-news banner bars:
+        # very high horizontal edge transitions combined with low color diversity
+        for y0, y1 in ((0, 10), (56, 68)):
+            strip = small.crop((0, y0, 120, y1))
+            st = ImageStat.Stat(strip)
+            # Uniform saturated banner (e.g. solid red/yellow/blue/white bar)
+            if max(st.stddev) < 28.0:
+                edges = 0
+                for y in range(y0, y1):
+                    for x in range(1, 119):
+                        if abs(px_g[x, y] - px_g[x - 1, y]) > 45:
+                            edges += 1
+                if edges > (y1 - y0) * 14:
+                    return True
+        # Check extreme white/yellow/black headline text contrast across middle-left or lower-third
+        high_contrast_rows = 0
+        for y in range(18, 64):
+            transitions = 0
+            for x in range(1, 119):
+                if abs(px_g[x, y] - px_g[x - 1, y]) > 70:
+                    transitions += 1
+            if transitions >= 22:
+                high_contrast_rows += 1
+        if high_contrast_rows >= 14:
+            return True
+    except Exception:
+        pass
+    return False
+
 def _verify_image_vision(
     img: Image.Image,
     title: str = "",
     person_name: str = "",
 ) -> dict:
     """Use Gemini Vision (when quota available) to verify no overlaid text/logos, right person, and single-image sufficiency."""
-    fallback = {"no_text_or_logo": True, "person_match": True, "single_image_enough": None}
+    det_clean = not _has_text_or_banner_overlay(img)
+    fallback = {"no_text_or_logo": det_clean, "person_match": True, "single_image_enough": None}
     try:
         from .gemini_client import _discover_text_models, get_api_key, extract_json
         api_key = get_api_key()
@@ -987,7 +1049,8 @@ def _compose_person_discover_1200x675(person_img: Image.Image, bg_scene: Image.I
         cur_ratio = w / max(1, h)
         if cur_ratio > target_ratio:
             new_w = int(h * target_ratio)
-            left = (w - new_w) // 2
+            fx = _detect_face_x_ratio(person_img)
+            left = max(0, min(w - new_w, int(fx * w - new_w / 2))) if fx is not None else (w - new_w) // 2
             cropped = person_img.crop((left, 0, left + new_w, h))
         else:
             new_h = int(w / target_ratio)
@@ -1338,10 +1401,10 @@ def _remove_source_logos(src_pil: Image.Image) -> Image.Image:
     if cleaned_pil is None:
         # Deterministic margin trim: removes typical corner channel logos (top/left/right) and bottom news tickers
         w, h = src_pil.size
-        left = int(w * 0.08)
-        right = int(w * 0.92)
-        top = int(h * 0.07)
-        bottom = int(h * 0.88)
+        left = int(w * 0.04)
+        right = int(w * 0.96)
+        top = 0 if _has_face_near_top(src_pil) else int(h * 0.04)
+        bottom = int(h * 0.92)
         if (right - left) >= 400 and (bottom - top) >= 225:
             cleaned_pil = src_pil.convert("RGB").crop((left, top, right, bottom))
         else:
@@ -1422,9 +1485,10 @@ def _clean_source_thumbnail(
     prompt: str = "",
     source_host: str = "",
     allow_split: bool = True,
+    already_cleaned: bool = False,
 ) -> Image.Image:
-    """Remove source media logos/watermarks/tickers, optionally add 50/50 event visual, and enhance cleanly."""
-    cleaned_pil = _remove_source_logos(src_pil)
+    """Remove source media logos/watermarks/tickers (only once!), optionally add 50/50 event visual, and enhance cleanly."""
+    cleaned_pil = src_pil if already_cleaned else _remove_source_logos(src_pil)
     img = _fit_discover_1200x675(cleaned_pil)
     if allow_split:
         img = _add_related_inset_overlay(img, title=title, prompt=prompt, source_host=source_host)
@@ -1479,6 +1543,7 @@ def generate_discover_image(
                     prompt=prompt,
                     source_host=source_host,
                     allow_split=allow_split_flag,
+                    already_cleaned=True,
                 )
                 if _is_meaningful_image(img):
                     img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
