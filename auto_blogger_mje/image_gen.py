@@ -515,14 +515,24 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
             f"using clean brand colors and studio product aesthetics, leaving the bottom-left "
             f"area uncluttered for an official logo badge. Do NOT spell or draw any letters or wordmarks."
         )
-    if clean_prompt and len(clean_prompt) >= 45:
-        base = clean_prompt
-    else:
-        topic_hint = clean_title_ascii or "Indian breaking news editorial scene"
+    title_keywords = ""
+    if clean_title_ascii and len(clean_title_ascii) >= 8:
+        title_keywords = clean_title_ascii
+    elif title and re.search(r"[\u0900-\u097F]", title):
+        try:
+            en_kws = _translate_title_to_english_keywords(title, "")
+            title_keywords = " ".join(en_kws).strip()
+        except Exception:
+            title_keywords = ""
+    if title_keywords:
         base = (
-            f"Striking editorial news photograph representing {topic_hint}, "
-            f"in a real Indian setting, warm daylight, and a clear foreground subject"
+            f"Direct, literal editorial news photograph strictly depicting the exact subject of this headline: "
+            f"{title_keywords}. Clear foreground subject matching the headline, natural daylight, authentic setting"
         )
+    elif clean_prompt and len(clean_prompt) >= 25:
+        base = f"Direct editorial news photograph strictly depicting: {clean_prompt}"
+    else:
+        base = "Clean modern editorial news photograph, crisp natural daylight, clear foreground subject"
     return (
         f"{base}{brand_line}. Shot on 50mm f/1.8 lens, shallow depth of field, crisp detail, "
         "ultra-sharp 4K DSLR editorial news photography, crisp focus, high micro-contrast, "
@@ -1478,21 +1488,28 @@ def _add_related_inset_overlay(
     return _compose_split_discover_1200x675(base_img, comp_pil)
 
 
+def _apply_gentle_touch_up(img: Image.Image) -> Image.Image:
+    """Apply a very subtle clean-up (contrast, color, sharpness) without modifying image content."""
+    out = _fit_discover_1200x675(img.convert("RGB"))
+    out = ImageEnhance.Contrast(out).enhance(1.04)
+    out = ImageEnhance.Color(out).enhance(1.06)
+    out = ImageEnhance.Brightness(out).enhance(1.01)
+    out = out.filter(ImageFilter.UnsharpMask(radius=1.0, percent=30, threshold=3))
+    return out
+
+
 def _clean_source_thumbnail(
     src_pil: Image.Image,
     slug: str,
     title: str = "",
     prompt: str = "",
     source_host: str = "",
-    allow_split: bool = True,
+    allow_split: bool = False,
     already_cleaned: bool = False,
 ) -> Image.Image:
-    """Remove source media logos/watermarks/tickers (only once!), optionally add 50/50 event visual, and enhance cleanly."""
+    """Return a clean single source image (no 50/50 split) with subtle editorial polish."""
     cleaned_pil = src_pil if already_cleaned else _remove_source_logos(src_pil)
-    img = _fit_discover_1200x675(cleaned_pil)
-    if allow_split:
-        img = _add_related_inset_overlay(img, title=title, prompt=prompt, source_host=source_host)
-    return _apply_original_editorial_edits(img, slug)
+    return _apply_gentle_touch_up(cleaned_pil)
 
 
 def generate_discover_image(
@@ -1504,7 +1521,13 @@ def generate_discover_image(
     source_url: str = "",
     category: str = "",
 ) -> Path:
-    """Generate and save a clean 1200x675 JPEG image related to the title and post content."""
+    """Generate and save a clean single 1200x675 JPEG thumbnail (no 50/50 split).
+
+    Rules:
+    - Real person or real event in the article/title: prefer the source article image itself.
+      If it has no logo/text, use it directly with only a gentle touch-up (no content edits).
+    - No real person or real event in the title: use AI-generated imagery strictly matching the title.
+    """
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{slug}.jpg"
 
@@ -1513,10 +1536,10 @@ def generate_discover_image(
         source_host = urllib.parse.urlparse(source_url).netloc.lower().replace("www.", "")
     exclude_domains = [source_host] if source_host and "news.google.com" not in source_host else None
 
-    # Strict rule: ONLY detect real people from the TITLE (never add random faces from prompt).
+    # Detect real people strictly from the TITLE (never pull unrelated faces from prompt).
     person_candidates = _detect_real_person_candidates(title)
 
-    # Real-world events, sports, teams, or specific places always use REAL photos (never AI).
+    # Real-world events, sports, teams, or specific places use REAL photos (never AI).
     event_categories = {"india", "entertainment", "cricket", "festival"}
     cat_low = (category or "").strip().lower()
     is_sports = cat_low == "cricket" or bool(re.search(r"(?i)\b(?:ipl|wpl|cricket|match|odi|t20|test|stadium|team india|bcci|psl|rcb|csk|mi)\b", title or ""))
@@ -1544,143 +1567,67 @@ def generate_discover_image(
                 require_all_terms=(len(person_name.split()) >= 2),
             )
             if action_pil is not None:
+                ok_raw, _ = _is_strictly_clean(action_pil, person_name=person_name)
+                if ok_raw:
+                    print(f"[image_gen] Using clean on-field action photo for {person_name}")
+                    return action_pil
                 clean_action = _remove_source_logos(action_pil)
                 ok, _ = _is_strictly_clean(clean_action, person_name=person_name)
                 if ok:
-                    print(f"[image_gen] Using clean on-field action photo for {person_name}")
+                    print(f"[image_gen] Using logo-cleaned on-field action photo for {person_name}")
                     return clean_action
         p_pil = _fetch_real_person_photo(person_name)
         if p_pil is not None:
+            ok_raw, _ = _is_strictly_clean(p_pil, person_name=person_name)
+            if ok_raw:
+                return p_pil
             clean_p = _remove_source_logos(p_pil)
             ok, _ = _is_strictly_clean(clean_p, person_name=person_name)
             if ok:
                 return clean_p
         return None
 
-    # Fetch and clean source article image once
-    cleaned_src = None
-    src_v_res = {"no_text_or_logo": False, "person_match": True, "single_image_enough": None}
-    if source_url and (cat_low in event_categories or has_event_or_person):
+    needs_real_photo = (cat_low in event_categories) or has_event_or_person
+
+    # 1. Source article image first: if clean (no logo, no text), use it directly with gentle touch-up ONLY.
+    if source_url and needs_real_photo:
         src_pil = _fetch_source_article_image(source_url)
         if src_pil is not None:
-            candidate_src = _remove_source_logos(src_pil)
-            src_v_res = _verify_image_vision(candidate_src, title=title, person_name=(person_candidates[0] if person_candidates else ""))
-            if src_v_res["no_text_or_logo"]:
-                cleaned_src = candidate_src
+            p_check = person_candidates[0] if person_candidates else ""
+            raw_v_res = _verify_image_vision(src_pil, title=title, person_name=p_check)
+            if raw_v_res["no_text_or_logo"] and (not person_candidates or raw_v_res["person_match"]):
+                img = _apply_gentle_touch_up(src_pil)
+                if _is_meaningful_image(img):
+                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                    print(f"[image_gen] Saved untouched clean source photo with gentle touch-up: {out_path.name}")
+                    return out_path
             else:
-                print(f"[image_gen] Rejected source image (text/logo overlay): {src_v_res}")
+                print(f"[image_gen] Source image had text/logo overlay or mismatch, trying cleanup: {raw_v_res}")
+                cleaned_src = _remove_source_logos(src_pil)
+                clean_v_res = _verify_image_vision(cleaned_src, title=title, person_name=p_check)
+                if clean_v_res["no_text_or_logo"] and (not person_candidates or clean_v_res["person_match"]):
+                    img = _apply_gentle_touch_up(cleaned_src)
+                    if _is_meaningful_image(img):
+                        img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                        print(f"[image_gen] Saved cleaned source photo (no split): {out_path.name}")
+                        return out_path
+                print(f"[image_gen] Rejected source image even after cleanup: {clean_v_res}")
 
-    # Priority 1: Single clean accurate image that fulfills the title -> brush up and use directly (NO 50/50 needed)
-    if cleaned_src is not None and src_v_res["person_match"] and src_v_res["single_image_enough"] is True:
-        img = _fit_discover_1200x675(cleaned_src)
-        img = _apply_original_editorial_edits(img, slug)
-        if _is_meaningful_image(img):
-            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-            print(f"[image_gen] Saved single clean brushed-up source photo (no split needed): {out_path.name}")
-            return out_path
-
-    # Priority 2: If no single accurate image fulfills the title and real person(s) are named in the title -> 50/50 split
+    # 2. If source image was missing/rejected for a real person post -> single clean verified person photo.
     if person_candidates:
-        if len(person_candidates) >= 2:
-            fetched_people: list[tuple[str, Image.Image]] = []
-            for person_name in person_candidates[:4]:
-                p_pil = _fetch_verified_person_photo(person_name)
-                if p_pil is not None:
-                    fetched_people.append((person_name, p_pil))
-                if len(fetched_people) == 2:
-                    break
-            if len(fetched_people) == 2:
-                img = _compose_split_discover_1200x675(fetched_people[0][1], fetched_people[1][1])
-                img = _apply_original_editorial_edits(img, slug)
-                if _is_meaningful_image(img):
-                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                    print(
-                        f"[image_gen] Saved clean 50/50 real-person split thumbnail: "
-                        f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
-                    )
-                    return out_path
-        if cleaned_src is not None:
-            p_pil = _fetch_verified_person_photo(person_candidates[0])
-            if p_pil is not None:
-                img = _compose_split_discover_1200x675(p_pil, cleaned_src)
-                img = _apply_original_editorial_edits(img, slug)
-                if _is_meaningful_image(img):
-                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                    print(f"[image_gen] Saved clean 50/50 person+source thumbnail for {person_candidates[0]}: {out_path.name}")
-                    return out_path
-
-    # Priority 3: Clean source image (brushed up; 50/50 only if Vision says single image is not enough)
-    if cleaned_src is not None and (not person_candidates or src_v_res["person_match"]):
-        allow_split_flag = (src_v_res["single_image_enough"] is False)
-        img = _clean_source_thumbnail(
-            cleaned_src,
-            slug,
-            title=title,
-            prompt=prompt,
-            source_host=source_host,
-            allow_split=allow_split_flag,
-            already_cleaned=True,
-        )
-        if _is_meaningful_image(img):
-            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-            print(f"[image_gen] Saved verified clean source thumbnail (split={allow_split_flag}): {out_path.name}")
-            return out_path
-
-    # Tier 0-Split: If title/prompt mentions 2+ people, fetch top 2 real photos and build 50/50 split-screen
-    if len(person_candidates) >= 2:
-        fetched_people: list[tuple[str, Image.Image]] = []
-        for person_name in person_candidates[:4]:
-            p_pil = _fetch_real_person_photo(person_name)
-            if p_pil is not None and not _verify_image_vision(p_pil, title=person_name, person_name=person_name)["person_match"]:
-                p_pil = None
-            if p_pil is not None:
-                fetched_people.append((person_name, p_pil))
-            if len(fetched_people) == 2:
-                break
-        if len(fetched_people) == 2:
-            img = _compose_split_discover_1200x675(fetched_people[0][1], fetched_people[1][1])
-            img = _apply_original_editorial_edits(img, slug)
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(
-                    f"[image_gen] Saved 50/50 split real-person thumbnail: "
-                    f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
-                )
-                return out_path
-
-    # Tier 0B: Single named public figure -> pair 50/50 with strictly title-matched scene or clean portrait
-    for person_name in person_candidates[:2]:
-        person_pil = _fetch_real_person_photo(person_name)
-        if person_pil is not None and not _verify_image_vision(person_pil, title=person_name, person_name=person_name)["person_match"]:
-            person_pil = None
-        if person_pil is not None:
-            person_pil = _remove_source_logos(person_pil)
-            scene_query, scene_req = _extract_event_complement_query(title, prompt)
-            scene_pil = None
-            if scene_query and scene_req:
-                scene_pil = _fetch_bing_photo(
-                    scene_query,
-                    min_w=520,
-                    min_h=320,
-                    required_terms=scene_req[:2],
-                    exclude_domains=exclude_domains,
-                )
-            if scene_pil is not None:
-                scene_pil = _remove_source_logos(scene_pil)
-                img = _compose_split_discover_1200x675(person_pil, scene_pil)
-                mode = "50/50 person+title scene"
-            else:
+        for person_name in person_candidates[:2]:
+            person_pil = _fetch_verified_person_photo(person_name)
+            if person_pil is not None:
                 img = _compose_person_discover_1200x675(person_pil, bg_scene=None)
-                mode = "real person"
-            img = _apply_original_editorial_edits(img, slug)
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(f"[image_gen] Saved original-edited {mode} image for {person_name}: {out_path.name}")
-                return out_path
+                img = _apply_gentle_touch_up(img)
+                if _is_meaningful_image(img):
+                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                    print(f"[image_gen] Saved single clean real-person photo for {person_name}: {out_path.name}")
+                    return out_path
 
-    # Tier 0C: For real-person or real-event posts, NEVER fall back to AI image generation.
-    # Search web photos for the exact person/event, remove any source logos, and use it.
-    if cat_low in event_categories or has_event_or_person:
+    # 3. For real-person or real-event posts, NEVER fall back to AI image generation.
+    #    Search for a clean single real web photo matching the event/title.
+    if needs_real_photo:
         web_query = (
             f"{person_candidates[0]} {title}".strip()
             if person_candidates
@@ -1700,22 +1647,20 @@ def generate_discover_image(
             require_all_terms=bool(person_candidates),
         )
         if web_pil is not None:
-            img = _clean_source_thumbnail(
-                web_pil,
-                slug,
-                title=title,
-                prompt=prompt,
-                source_host=source_host,
-                allow_split=True,
-            )
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(f"[image_gen] Saved cleaned web photo for real person/event (no AI): {out_path.name}")
-                return out_path
+            ok_raw, _ = _is_strictly_clean(web_pil, person_name=(person_candidates[0] if person_candidates else ""))
+            chosen = web_pil if ok_raw else _remove_source_logos(web_pil)
+            ok_final, _ = _is_strictly_clean(chosen, person_name=(person_candidates[0] if person_candidates else ""))
+            if ok_final:
+                img = _apply_gentle_touch_up(chosen)
+                if _is_meaningful_image(img):
+                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                    print(f"[image_gen] Saved single clean web photo for real person/event (no AI): {out_path.name}")
+                    return out_path
         raise RuntimeError(
             "Real person/event image lookup failed (source + web); refusing to generate AI person/event image."
         )
 
+    # 4. No real person and no real event in the title -> AI-generated image strictly following the title.
     img_bytes = None
     full_prompt = _build_rich_visual_prompt(prompt, title, platform)
 
@@ -1753,18 +1698,16 @@ def generate_discover_image(
 
     if img_bytes:
         img = Image.open(io.BytesIO(img_bytes))
-        img = _fit_discover_1200x675(img)
-        img = _apply_original_editorial_edits(img, slug)
+        img = _apply_gentle_touch_up(img)
         if _is_meaningful_image(img):
             img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
             return out_path
 
     # Tier 5: Non-source related photo fallback (never from the source article's own domain)
-    fallback_query = re.sub(r"[\u0900-\u097F]+", " ", prompt or "").strip() or title or prompt
+    fallback_query = re.sub(r"[\u0900-\u097F]+", " ", title or "").strip() or title or prompt
     fallback_pil = _fetch_bing_photo(fallback_query, min_w=600, min_h=340, exclude_domains=exclude_domains)
     if fallback_pil is not None:
-        img = _fit_discover_1200x675(fallback_pil)
-        img = _apply_original_editorial_edits(img, slug)
+        img = _apply_gentle_touch_up(fallback_pil)
         if _is_meaningful_image(img):
             img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
             print(f"[image_gen] Saved distinct related web photo: {out_path.name}")
