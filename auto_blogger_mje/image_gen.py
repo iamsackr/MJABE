@@ -1513,23 +1513,51 @@ def generate_discover_image(
         source_host = urllib.parse.urlparse(source_url).netloc.lower().replace("www.", "")
     exclude_domains = [source_host] if source_host and "news.google.com" not in source_host else None
 
-    # Detect named public figures in title first, then prompt (always cap at 2 for 50/50 split)
+    # Strict rule: ONLY detect real people from the TITLE (never add random faces from prompt).
     person_candidates = _detect_real_person_candidates(title)
-    if not person_candidates:
-        person_candidates = _detect_real_person_candidates(prompt)
 
-    # Tier 0A: Use cleaned source event photograph for event/news categories (politics/India,
-    # entertainment, cricket, festival) OR when a named person or real-world event is in the title.
-    # For Tech, Health, Finance, Tips, etc. without a person/event, skip straight to AI generation.
+    # Real-world events, sports, teams, or specific places always use REAL photos (never AI).
     event_categories = {"india", "entertainment", "cricket", "festival"}
     cat_low = (category or "").strip().lower()
-    has_event_or_person = bool(person_candidates) or bool(
+    is_sports = cat_low == "cricket" or bool(re.search(r"(?i)\b(?:ipl|wpl|cricket|match|odi|t20|test|stadium|team india|bcci|psl|rcb|csk|mi)\b", title or ""))
+    has_event_or_person = bool(person_candidates) or is_sports or bool(
         re.search(
-            r"(?i)\b(?:crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event)\b",
+            r"(?i)\b(?:crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event|temple|airport|station|stadium|ipl|festival)\b",
             title or "",
         )
     )
-    # Fetch and clean source article image once so it can be used directly or paired 50/50 with a named person.
+
+    def _is_strictly_clean(pil_img: Image.Image, person_name: str = "") -> tuple[bool, dict]:
+        if pil_img is None or not _is_meaningful_image(pil_img):
+            return False, {"no_text_or_logo": False, "person_match": False, "single_image_enough": False}
+        vr = _verify_image_vision(pil_img, title=title, person_name=person_name)
+        ok = bool(vr.get("no_text_or_logo")) and bool(vr.get("person_match"))
+        return ok, vr
+
+    def _fetch_verified_person_photo(person_name: str) -> Image.Image | None:
+        if is_sports:
+            action_pil = _fetch_bing_photo(
+                f"{person_name} playing match field",
+                min_w=500,
+                min_h=300,
+                required_terms=[w.lower() for w in person_name.split() if len(w) >= 3][:2],
+                require_all_terms=(len(person_name.split()) >= 2),
+            )
+            if action_pil is not None:
+                clean_action = _remove_source_logos(action_pil)
+                ok, _ = _is_strictly_clean(clean_action, person_name=person_name)
+                if ok:
+                    print(f"[image_gen] Using clean on-field action photo for {person_name}")
+                    return clean_action
+        p_pil = _fetch_real_person_photo(person_name)
+        if p_pil is not None:
+            clean_p = _remove_source_logos(p_pil)
+            ok, _ = _is_strictly_clean(clean_p, person_name=person_name)
+            if ok:
+                return clean_p
+        return None
+
+    # Fetch and clean source article image once
     cleaned_src = None
     src_v_res = {"no_text_or_logo": False, "person_match": True, "single_image_enough": None}
     if source_url and (cat_low in event_categories or has_event_or_person):
@@ -1542,15 +1570,21 @@ def generate_discover_image(
             else:
                 print(f"[image_gen] Rejected source image (text/logo overlay): {src_v_res}")
 
-    # Tier 0-Person-50/50: Whenever a real person is named in the title, prioritize showing
-    # that person cleanly in a 50/50 split (either person1+person2, or person+source event image).
+    # Priority 1: Single clean accurate image that fulfills the title -> brush up and use directly (NO 50/50 needed)
+    if cleaned_src is not None and src_v_res["person_match"] and src_v_res["single_image_enough"] is True:
+        img = _fit_discover_1200x675(cleaned_src)
+        img = _apply_original_editorial_edits(img, slug)
+        if _is_meaningful_image(img):
+            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+            print(f"[image_gen] Saved single clean brushed-up source photo (no split needed): {out_path.name}")
+            return out_path
+
+    # Priority 2: If no single accurate image fulfills the title and real person(s) are named in the title -> 50/50 split
     if person_candidates:
         if len(person_candidates) >= 2:
             fetched_people: list[tuple[str, Image.Image]] = []
             for person_name in person_candidates[:4]:
-                p_pil = _fetch_real_person_photo(person_name)
-                if p_pil is not None and not _verify_image_vision(p_pil, title=person_name, person_name=person_name)["person_match"]:
-                    p_pil = None
+                p_pil = _fetch_verified_person_photo(person_name)
                 if p_pil is not None:
                     fetched_people.append((person_name, p_pil))
                 if len(fetched_people) == 2:
@@ -1561,23 +1595,21 @@ def generate_discover_image(
                 if _is_meaningful_image(img):
                     img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
                     print(
-                        f"[image_gen] Saved 50/50 real-person split thumbnail: "
+                        f"[image_gen] Saved clean 50/50 real-person split thumbnail: "
                         f"{fetched_people[0][0]} + {fetched_people[1][0]} -> {out_path.name}"
                     )
                     return out_path
         if cleaned_src is not None:
-            p_pil = _fetch_real_person_photo(person_candidates[0])
-            if p_pil is not None and not _verify_image_vision(p_pil, title=person_candidates[0], person_name=person_candidates[0])["person_match"]:
-                p_pil = None
+            p_pil = _fetch_verified_person_photo(person_candidates[0])
             if p_pil is not None:
                 img = _compose_split_discover_1200x675(p_pil, cleaned_src)
                 img = _apply_original_editorial_edits(img, slug)
                 if _is_meaningful_image(img):
                     img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                    print(f"[image_gen] Saved 50/50 person+source thumbnail for {person_candidates[0]}: {out_path.name}")
+                    print(f"[image_gen] Saved clean 50/50 person+source thumbnail for {person_candidates[0]}: {out_path.name}")
                     return out_path
 
-    # Tier 0A (no real person in title, or person photo unavailable): use verified clean source image
+    # Priority 3: Clean source image (brushed up; 50/50 only if Vision says single image is not enough)
     if cleaned_src is not None and (not person_candidates or src_v_res["person_match"]):
         allow_split_flag = (src_v_res["single_image_enough"] is False)
         img = _clean_source_thumbnail(
