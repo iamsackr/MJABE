@@ -1,69 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 6,
-      "topic": "Gold and Silver Price Surge on December 29: New Rates in Major Indian Cities",
-      "category": "Finance",
-      "platform": "general",
-      "discover_angle": "Indian readers are highly sensitive to gold price fluctuations. The significant single-day jump in gold and silver rates creates immediate urgency for investors and consumers planning festive or wedding-season purchases.",
-      "primary_keyword": "gold price today",
-      "secondary_keywords": [
-        "silver rate today",
-        "24k gold price in India",
-        "gold rate in Delhi",
-        "gold price hike"
-      ],
-      "labels": [
-        "Finance",
-        "Gold Rates",
-        "Market Trends"
-      ],
-      "key_facts": [
-        "24K gold price climbed by \u20b9460 to reach \u20b91,25,440 per 10 grams",
-        "999-purity silver gained \u20b91,360 to reach \u20b91,50,130 per kg",
-        "Price updates cover major metropolitan markets including Delhi, Mumbai, and Kolkata"
-      ],
-      "source_title": "Gold, silver prices today, 29 December Tuesday: 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others",
-      "source_url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html",
-      "fingerprint": "376a4d1eaaa687ac",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Gold Prices Rise \u20b9460 and Silver Jumps \u20b91,360 on December 29",
-      "slug": "gold-price-today-december-29-surge",
-      "search_description": "Gold and silver prices increased on December 29, 2026, with gold rising to \u20b91,25,440 per 10 grams. Check the latest city-wise rates for gold and silver.",
-      "image_prompt": "A close-up, high-detail photograph of polished gold bars and silver coins arranged on a dark, professional marble surface. The lighting is warm and dramatic, highlighting the metallic texture and reflections. In the background, a soft-focus digital screen displays fluctuating market data charts, suggesting a financial trading environment. The composition is clean and premium, focusing on the precious metals as the primary subject, with a shallow depth of field.",
-      "image_alt": "Shiny gold bars and silver coins resting on a dark surface representing market price updates.",
-      "html_body": "<p>Gold and silver prices trended upward in the Indian domestic market on Tuesday, December 29, despite persistent market expectations regarding a potential United States Federal Reserve interest rate hike slated for January 2027. In the retail sector, 24-carat gold increased by \u20b9460, marking a 0.37% rise to reach \u20b91,25,440 per 10 grams, compared to the previous session's closing price of \u20b91,24,980. Silver also experienced gains, with 999-purity silver rising by \u20b91,360, or 0.91%, to settle at \u20b91,50,130 per kilogram from its earlier price of \u20b91,48,770.</p>\n<p>The upward momentum extended to the futures market, where Multi Commodity Exchange (MCX) gold contracts for February 2027 delivery moved up by 0.73% to \u20b91,25,500 per 10 grams. Similarly, silver futures for March 2027 delivery saw a more pronounced climb of 1.53%, reaching \u20b91,50,881 per kilogram as of 9:20 am IST. International market data from TradingView, recorded at 9:11 am IST, showed spot gold trading 0.37% higher at $3,606.88 per ounce, while spot silver recorded a 1% gain to reach $42.2762 per ounce.</p>\n<p>Industry analysts attribute the current bullion performance to a temporary pause in the dollar's recent rally. Vikram Subburaj, CEO of Giottus.com, noted that this shift has provided precious metals with brief relief. However, he cautioned that the dollar index remains at approximately 106.38, while the US 10-year Treasury yield was recorded at 5.04% on December 28. These elevated levels mean gold continues to face competition from interest-bearing investment alternatives. Furthermore, Subburaj highlighted that the rupee's previous close at \u20b993.4950 against the US dollar suggests that domestic currency depreciation may prevent Indian consumers from fully benefiting from potential declines in international gold prices.</p>\n<p>The broader economic outlook remains tied to inflation data and upcoming policy signals. Kaynat Chainwala, AVP of Commodity Research at Kotak Neo, pointed out that US core Personal Consumption Expenditures (PCE) inflation reached 3.4% year-on-year in November, representing its highest level in nearly three years. This figure has reinforced market expectations for further monetary tightening. Looking ahead, Chainwala identified the release of the Federal Reserve\u2019s December meeting minutes, scheduled for Wednesday, as a critical factor that will likely influence precious metal prices, alongside ongoing fluctuations in the US dollar, Treasury yields, and global crude oil prices.</p>\n<p>Retail rates for precious metals continue to fluctuate across major urban centers. According to data provided by bullions.co.in for December 29, 24-karat gold was priced at \u20b9125,410 per 10 grams in New Delhi, while 22-karat gold stood at \u20b9114,959. In Mumbai, the 24-karat rate reached \u20b9125,590, with 22-karat gold at \u20b9115,124. Bengaluru reported 24-karat gold at \u20b9125,690 and 22-karat gold at \u20b9115,216. In Kolkata, the rates were \u20b9125,430 for 24-karat and \u20b9114,978 for 22-karat. Hyderabad saw 24-karat gold at \u20b9125,790 and 22-karat at \u20b9115,308, while Chennai recorded the highest rates among these cities, with 24-karat gold at \u20b9125,960 and 22-karat gold at \u20b9115,463 per 10 grams. Silver 999 fine rates per kilogram were reported at \u20b9150,300 in New Delhi, \u20b9150,600 in Mumbai, \u20b9150,720 in Bengaluru, \u20b9150,400 in Kolkata, \u20b9150,840 in Hyderabad, and \u20b9151,040 in Chennai.</p>\n<p><strong>Source:</strong>\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
-      "style_problems_left": [
-        "stock phrase: furthermore,"
-      ],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html",
-      "source_title": "Gold, silver prices today, 29 December Tuesday: 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others",
-      "official_source_url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html",
-      "official_source_label": "Mint",
-      "sources": [
-        {
-          "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-29-december-tuesday-24k-22k-gold-999-silver-rates-in-delhi-mumbai-kolkata-and-others-11798515192890.html",
-          "label": "Mint"
-        }
-      ],
-      "reference_text": "Gold and silver prices traded higher on Tuesday, December 29, despite elevated expectations of a US Federal Reserve rate hike in January 2027.\nIn the domestic retail market, 24-carat gold prices rose by \u20b9460, or 0.37%, to \u20b91,25,440 per 10 grams, compared with \u20b91,24,980 in the previous session. Silver prices also gained, with 999-purity silver rising by \u20b91,360, or 0.91%, to \u20b91,50,130 per kg from \u20b91,48,770 previously.\nIn the futures market, MCX gold contracts for February 2027 delivery advanced 0.73% to \u20b91,25,500 per 10 grams, while silver futures for March 2027 delivery climbed 1.53% to \u20b91,50,881 per kg as of 9:20 am IST.\nIn international markets, spot gold was trading 0.37% higher at $3,606.88 per ounce, while spot silver gained 1% to $42.2762 per ounce, according to TradingView data as of 9:11 am IST.\nHere is a look at the latest gold and silver prices in major Indian cities on 29 December, according to bullions.co.in.\n24 karat gold rate in New Delhi \u2014 \u20b9125,410/10 gm\n22 karat gold rate in New Delhi \u2014 \u20b9114,959/10 gm\nSilver 999 fine rate in New Delhi \u2014 \u20b9150,300/1 kg\n24 karat gold rate in Mumbai \u2014 \u20b9125,590/10 gm\n22 karat gold rate in Mumbai \u2014 \u20b9115,124/10 gm\nSilver 999 fine rate in Mumbai \u2014 \u20b9150,600/1 kg\n24 karat gold rate in Bengaluru \u2014 \u20b9125,690/10 gm\n22 karat gold rate in Bengaluru \u2014 \u20b9115,216/10 gm\nSilver 999 fine rate in Bengaluru \u2014 \u20b9150,720/1 kg\n24 karat gold rate in Kolkata \u2014 \u20b9125,430/10 gm\n22 karat gold rate in Kolkata \u2014 \u20b9114,978/10 gm\nSilver 999 fine rate in Kolkata \u2014 \u20b9150,400/1 kg\n24 karat gold rate in Hyderabad \u2014 \u20b9125,790/10 gm\n22 karat gold rate in Hyderabad \u2014 \u20b9115,308/10 gm\nSilver 999 fine rate in Hyderabad \u2014 \u20b9150,840/1 kg\n24 karat gold rate in Chennai \u2014 \u20b9125,960/10 gm\n22 karat gold rate in Chennai \u2014 \u20b9115,463/10 gm\nSilver 999 fine rate in Chennai \u2014 \u20b9151,040/1 kg\nVikram Subburaj, CEO, Giottus.com, told LiveMint that gold and silver prices rose on 29 December, with silver recording sharper gains in both domestic and international futures markets.\nThe dollar\u2019s rally pausing has given bullion some breathing room. However, the dollar index remains near 106.38, while the US 10-year Treasury yield stood at 5.04% on December 28. Those levels leave gold competing with attractive interest-bearing investments.\nWith the rupee's previous close at \u20b993.4950 against the US dollar, rupee depreciation could limit the benefit of any decline in overseas gold prices. As a result, Indian buyers may not see domestic prices fall as sharply as international prices, Subburaj added.\nKaynat Chainwala, AVP \u2013 Commodity Research at Kotak Neo, said US core PCE inflation accelerated to 3.4% year-on-year in November, its highest level in nearly three years, strengthening expectations of further monetary tightening.\nLooking ahead, Chainwala said the minutes of the Fed's December meeting, due on Wednesday, would be a key trigger for precious metals, alongside movements in the US dollar, Treasury yields and crude oil prices.\nDisclaimer: This is for informational purposes only. Prices may vary across cities and jewellery stores.\nSheetal Goel is a Content Producer at Livemint, where she covers corporate developments, personal finance, business trends, markets, and SEBI-related updates. She focuses on simplifying complex financial concepts and presenting them in a clear, reader-friendly manner, thereby helping audiences better understand investment trends, personal finance, and market developments. Her writing focuses on making finance more accessible to everyday readers while maintaining clarity, accuracy, and relevance. <br><br> She holds a degree in Economics (Hons.) along with an MBA in Finance, which has helped her develop a strong foundation in financial analysis, market understanding, and business reporting. Before joining journalism, she worked with finance and broking firms, where she closely followed market developments, investment strategies, and evolving industry trends. This practical exposure strengthened her understanding of financial markets. She has also written content across multiple formats and platforms, including YouTube, LinkedIn, and Instagram. <br><br> Over time, she has developed expertise in covering market-linked stories, investor-focused topics, and regulatory updates in a simplified yet informative style. She also enjoys reading and listening to Hindi poetry, reflecting her appreciation for literature and creative expression beyond the world of markets and numbers.",
-      "format_used": "narrative paragraphs",
-      "source_word_count": 696,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['stock phrase: furthermore,']",
-      "copied sentence structure from source (5 sentences)"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-29T04:32:19.987098+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 3,
       "topic": "Bank KYC Update Without Branch Visit: Centre and RBI Mandate Smooth Online Verification for Senior Citizens and Pensioners",
       "category": "Finance",
@@ -182,5 +119,65 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-29T18:37:20.156233+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "DRDO successfully test-fires advanced Pinaka long-range guided rocket system",
+      "category": "India",
+      "platform": "general",
+      "discover_angle": "The successful test of the advanced Pinaka rocket is a major milestone for India's defense self-reliance (Atmanirbhar Bharat), appealing to readers interested in national security, military hardware, and India's growing defense capabilities.",
+      "primary_keyword": "DRDO Pinaka rocket test",
+      "secondary_keywords": [
+        "Pinaka long-range guided rocket",
+        "DRDO latest news",
+        "Indian military defense updates",
+        "Pinaka weapon system"
+      ],
+      "labels": [
+        "India",
+        "Defense",
+        "Technology"
+      ],
+      "key_facts": [
+        "The DRDO successfully test-fired the advanced version of the Pinaka long-range guided rocket system.",
+        "The Ministry of Defence (MoD) has officially labeled the successful test as a major milestone for the Indian armed forces.",
+        "The Pinaka system is a critical component of India's artillery modernization and indigenous defense production."
+      ],
+      "source_title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
+      "source_url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
+      "fingerprint": "89fcb72fdacdc749",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "DRDO Successfully Test-Fires Advanced Pinaka Long-Range Guided Rocket",
+      "slug": "drdo-pinaka-long-range-guided-rocket-test",
+      "search_description": "The DRDO has successfully flight-tested an advanced Pinaka long-range guided rocket in Odisha, meeting key Indian Army requirements for defense precision.",
+      "image_prompt": "A high-precision, wide-angle shot of a Pinaka rocket launcher vehicle stationed at the Chandipur integrated test range at dusk. The scene captures the military vehicle in a desert-like coastal landscape with a clear sky, emphasizing the rugged industrial design of the indigenous defense equipment. The lighting is dramatic, highlighting the texture of the launcher tubes and the surrounding sand. High-definition, realistic, cinematic style, professional photography.",
+      "image_alt": "A Pinaka long-range guided rocket system at the integrated test range in Odisha.",
+      "html_body": "<p>The Defence Research and Development Organisation (DRDO) has successfully conducted a flight test of an advanced version of the Pinaka long-range guided rocket. The demonstration took place at the integrated test range in Chandipur, Odisha, as confirmed by the Ministry of Defence on Tuesday.</p>\n<h2>Performance and Technical Specifications of the Pinaka Long-Range Guided Rocket</h2>\n<p>Defence Minister Rajnath Singh announced the completion of the mission, noting that the rocket performed according to its desired maximum range parameters. The test successfully met the Indian Army's provisional staff qualitative requirements (PSQR), which evaluate critical factors such as accuracy, range, and consistency in military hardware. According to the Ministry of Defence, the rocket executed all planned in-flight maneuvers and struck its target with precision, following the trajectory predicted by range instrumentation systems that tracked the flight throughout its trajectory.</p>\n<p>The ministry reported that the rocket was launched from an in-service launcher, highlighting the system's operational versatility. This capability allows the military to fire different variants of the Pinaka system from the same platform. This advanced variant incorporates specific guidance and control technologies developed by the DRDO to enhance its operational effectiveness.</p>\n<h2>Development and Collaboration Behind the Pinaka Project</h2>\n<p>The project involved a collaborative effort with the High Energy Materials Research Laboratory, with additional support from the Defence Research and Development Laboratory and the Research Centre Imarat. The flight trial itself was coordinated by the Integrated Test Range and the Proof and Experimental Establishment.</p>\n<p>Government officials described the successful trial as a significant milestone for indigenous design and development capability. Defence Minister Rajnath Singh emphasized that the advancement of such platforms is essential for maintaining deep striking capabilities and strengthening the nation's security through self-reliance in critical defense technologies. Rajesh Kumar Singh, Defence Secretary and Secretary of the Department of Defence Research and Development, alongside DRDO Chairman Jagannath Nayak, congratulated the teams involved for achieving the mission objectives.</p>\n<p><strong>Source:</strong> <a href=\"https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html\" rel=\"nofollow noopener\" target=\"_blank\">Hindustan Times</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
+      "source_title": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone",
+      "official_source_url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
+      "official_source_label": "Hindustan Times",
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-101798573112345.html",
+          "label": "Hindustan Times"
+        }
+      ],
+      "reference_text": "DRDO test-fires advanced version of Pinaka long-range guided rocket; MoD calls it major milestone\nNew Delhi, The DRDO on Tuesday test-fired an advanced version of the Pinaka long-range guided rocket from the integrated test range in Odisha's Chandipur, Defence Minister Rajnath Singh said, and asserted that development of such platforms will ensure the country's safety with deep striking capabilities.\nHe also shared some visuals of the demonstration on X.\n\"The DRDO flight-tested an advanced version of Pinaka Long Range Guided Rocket from ITR, Chandipur, today for its desired maximum range, meeting the Indian Army PSQR. Congratulations to DRDO, the Indian Army and the industry on the successful demonstration of Pinaka long-range guided rocket,\" he said on X.\nPSQR stands for provisional staff qualitative requirements, and its parameters include factors such as range, accuracy and consistency.\nThe development of long-range guided rockets will ensure the country's safety with deep striking capabilities, he added.\n\"This is a major step in Aatmanirbharta in critical defence technologies and will strengthen the security of the country,\" the minister said.\nThe LRGR was launched from the in-service launcher, demonstrating its versatility and providing launch capability for Pinaka variants of different ranges from the same launcher, the defence ministry said.\nThis advanced variant incorporates some of the niche guidance and control technologies developed by the Defence Research and Development Organisation , it said in a statement.\n\"Demonstrating all in-flight manoeuvres as planned, the LRGR impacted the target with textbook precision, exactly following the predicted trajectory. All the deployed range instruments tracked the flight throughout its trajectory,\" the ministry said.\nThe Pinaka LRGR is designed by the Armament Research and Development Establishment in association with the High Energy Materials Research Laboratory and with support from the Defence Research and Development Laboratory and Research Centre Imarat.\nThe flight trial was coordinated by ITR and the Proof and Experimental Establishment.\n\"This is a major milestone in indigenous design and development capability for long-range guided rockets,\" the ministry said.\nRajesh Kumar Singh, Defence Secretary who also holds charge as Secretary, Department of Defence Research and Development , and Jagannath Nayak, Chairman, DRDO, congratulated the teams for \"achieving the mission objectives\".\nThis article was generated from an automated news agency feed without modifications to text.",
+      "format_used": "straight news brief",
+      "source_word_count": 373,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-29T20:35:03.500891+00:00"
   }
 ]
