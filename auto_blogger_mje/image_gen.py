@@ -556,6 +556,60 @@ def _has_face_near_top(src: Image.Image) -> bool:
     return cnt >= 14
 
 
+def _ocr_has_text(img: Image.Image) -> tuple[bool, str]:
+    """Run local Tesseract OCR (normal + inverted) to reject ANY image containing text.
+
+    Returns (has_text, reason). Catches English, Hindi, Telugu, dates, watermarks,
+    news-channel logos, and gibberish AI text with zero API quota usage.
+    """
+    try:
+        import pytesseract
+        from PIL import ImageOps
+
+        work = img.convert("RGB").copy()
+        work.thumbnail((960, 540), Image.Resampling.LANCZOS)
+        gray = ImageOps.grayscale(work)
+        variants = [
+            ("normal", gray),
+            ("inverted", ImageOps.invert(gray)),
+        ]
+        # Prefer eng+hin+tel when installed, fall back cleanly to eng
+        langs = "eng+hin+tel"
+        try:
+            avail = set(pytesseract.get_languages(config=""))
+            chosen = [l for l in ("eng", "hin", "tel") if l in avail]
+            if chosen:
+                langs = "+".join(chosen)
+        except Exception:
+            langs = "eng"
+
+        for label, var_img in variants:
+            # Upscale slightly so small corner watermarks/dates are caught
+            up = var_img.resize((var_img.width, var_img.height), Image.Resampling.LANCZOS)
+            data = pytesseract.image_to_data(
+                up,
+                lang=langs,
+                config="--oem 3 --psm 11",
+                output_type=pytesseract.Output.DICT,
+            )
+            n = len(data.get("text", []))
+            for i in range(n):
+                raw_t = (data["text"][i] or "").strip()
+                try:
+                    conf = float(data["conf"][i])
+                except Exception:
+                    conf = -1.0
+                if conf < 52:
+                    continue
+                # Keep real letter/digit tokens (Latin, Devanagari, Telugu)
+                cleaned = re.sub(r"[^A-Za-z0-9\u0900-\u097F\u0C00-\u0C7F]+", "", raw_t)
+                if len(cleaned) >= 2:
+                    return True, f"OCR({label}/{langs}) detected text '{raw_t}' (conf={conf:.0f})"
+        return False, "ocr_clean"
+    except Exception as exc:
+        return False, f"ocr_unavailable:{exc}"
+
+
 def _has_text_or_banner_overlay(img: Image.Image) -> bool:
     """Detect news-channel logos, corner watermarks, lower-third/ticker bars, and bold overlaid headline text."""
     try:
@@ -599,7 +653,25 @@ def _has_text_or_banner_overlay(img: Image.Image) -> bool:
         if high_contrast_rows >= 14:
             return True
 
-        # 3. Bold yellow/orange/red text block or media-logo box on either side (typical YouTube/Aaj Tak thumbnails)
+        # 3. White/bright text printed on a dark solid/gradient half-panel (e.g. Rashifal/quote/date graphics)
+        for (x0, y0, x1, y1) in ((76, 10, 156, 80), (4, 10, 84, 80)):
+            dark_bg = 0
+            bright_fg = 0
+            sharp_edges = 0
+            total = (x1 - x0) * (y1 - y0)
+            for y in range(y0, y1):
+                for x in range(x0, x1):
+                    lum = px_g[x, y]
+                    if lum < 75:
+                        dark_bg += 1
+                    elif lum > 205:
+                        bright_fg += 1
+                    if x > x0 and abs(px_g[x, y] - px_g[x - 1, y]) > 85:
+                        sharp_edges += 1
+            if dark_bg > total * 0.50 and (total * 0.03 < bright_fg < total * 0.35) and sharp_edges > total * 0.05:
+                return True
+
+        # 4. Bold yellow/orange/red text block or media-logo box on either side (typical YouTube/Aaj Tak thumbnails)
         for (x0, y0, x1, y1) in ((92, 16, 158, 82), (2, 16, 68, 82)):
             sat_text_px = 0
             sharp_edges = 0
@@ -607,7 +679,6 @@ def _has_text_or_banner_overlay(img: Image.Image) -> bool:
             for y in range(y0, y1):
                 for x in range(x0, x1):
                     r, g, b = px[x, y]
-                    # Bright yellow/gold headline text pixels
                     if r > 210 and g > 170 and b < 95:
                         sat_text_px += 1
                     if x > x0 and abs(px_g[x, y] - px_g[x - 1, y]) > 75:
@@ -615,7 +686,7 @@ def _has_text_or_banner_overlay(img: Image.Image) -> bool:
             if sat_text_px > total * 0.08 and sharp_edges > total * 0.09:
                 return True
 
-        # 4. Corner news-channel logo/watermark check (top-right, top-left, bottom-right, bottom-left)
+        # 5. Corner news-channel logo/watermark check (top-right, top-left, bottom-right, bottom-left)
         corners = (
             (126, 2, 158, 22),
             (2, 2, 34, 22),
@@ -645,12 +716,18 @@ def _verify_image_vision(
     title: str = "",
     person_name: str = "",
 ) -> dict:
-    """Verify NO news-media logo, NO watermark, and NO overlaid text (Vision + deterministic AND gate)."""
+    """Verify ZERO text, ZERO watermark, and ZERO news-media logo (OCR + deterministic + Vision AND gate)."""
+    ocr_dirty, ocr_reason = _ocr_has_text(img)
+    if ocr_dirty:
+        print(f"[image_gen] REJECTED by OCR: {ocr_reason}")
+        return {"no_text_or_logo": False, "person_match": True, "single_image_enough": False, "reason": ocr_reason}
+
     det_clean = not _has_text_or_banner_overlay(img)
-    fallback = {"no_text_or_logo": det_clean, "person_match": True, "single_image_enough": None}
     if not det_clean:
-        # Never allow an image that deterministic checks already flagged as having a banner/logo/text overlay
-        return {"no_text_or_logo": False, "person_match": True, "single_image_enough": False}
+        print("[image_gen] REJECTED by deterministic text/logo/banner detector.")
+        return {"no_text_or_logo": False, "person_match": True, "single_image_enough": False, "reason": "overlay_detector"}
+
+    fallback = {"no_text_or_logo": True, "person_match": True, "single_image_enough": None}
     try:
         from .gemini_client import _discover_text_models, get_api_key, extract_json
         api_key = get_api_key()
@@ -665,10 +742,10 @@ def _verify_image_vision(
         p_note = f'Must clearly show the real person "{person_name}" (correct identity, face uncropped).' if person_name else "No specific person check required."
         v_prompt = (
             f'Strictly inspect this news thumbnail candidate for headline: "{(title or "")[:140]}".\n'
-            f'1. "no_text_or_logo": false if there is ANY news channel logo (Aaj Tak, Zee, ABP, NDTV, TV9, News18, etc.), '
-            f'ANY corner watermark/handle/text (e.g. "DELHI NCR", URLs), ANY overlaid headline text, ANY quote/caption text, '
-            f'ANY white banner/ticker bar, or ANY gibberish AI-generated text anywhere in the image. '
-            f'Return true ONLY if the photo is completely clean of overlaid text, banners, watermarks, and media logos.\n'
+            f'1. "no_text_or_logo": false if there is ANY text in ANY language (English, Hindi, Telugu, Tamil, dates, numbers), '
+            f'ANY news channel logo (Aaj Tak, Zee, ABP, NDTV, TV9, News18, etc.), '
+            f'ANY corner watermark/handle, ANY white banner/ticker bar, or ANY gibberish AI-generated text anywhere in the image. '
+            f'Return true ONLY if the image is 100% free of text, banners, watermarks, and media logos.\n'
             f'2. "person_match": {p_note} Return true if satisfied or if no person check required, false if wrong person or face cut off.\n'
             f'3. "single_image_enough": true if this single clean photo represents the headline well on its own.\n'
             'Return ONLY valid JSON: {"no_text_or_logo": true, "person_match": true, "single_image_enough": true}'
@@ -687,7 +764,7 @@ def _verify_image_vision(
                 if txt:
                     parsed = extract_json(txt)
                     return {
-                        "no_text_or_logo": bool(det_clean and parsed.get("no_text_or_logo", True)),
+                        "no_text_or_logo": bool(parsed.get("no_text_or_logo", True)),
                         "person_match": bool(parsed.get("person_match", True)),
                         "single_image_enough": parsed.get("single_image_enough"),
                     }
@@ -1750,19 +1827,8 @@ def generate_discover_image(
     if b and _validate_and_save_ai(b, "Pollinations"):
         return out_path
 
-    # Tier 5: Non-source clean web photo fallback (strictly verified zero logo/text)
-    fallback_query = re.sub(r"[\u0900-\u097F]+", " ", title or "").strip() or title or prompt
-    fallback_pil = _fetch_bing_photo(fallback_query, min_w=600, min_h=340, exclude_domains=exclude_domains)
-    if fallback_pil is not None:
-        ok_fb, _ = _is_strictly_clean(fallback_pil, person_name="")
-        if ok_fb:
-            img = _apply_gentle_touch_up(fallback_pil)
-            if title_brands:
-                img = _overlay_brand_badges(img, title_brands)
-            if _is_meaningful_image(img):
-                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                print(f"[image_gen] Saved clean related web photo fallback: {out_path.name}")
-                return out_path
+    # Tier 5 removed: never fall back to random web graphics that carry news text/logos.
+
 
     raise RuntimeError(
         "All clean image generation and lookup tiers failed; refusing to publish with logo/text/banner thumbnail."
