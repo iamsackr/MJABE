@@ -611,6 +611,24 @@
       "reddit_shared": false,
       "tumblr_shared": false,
       "threads_shared": false
+    },
+    {
+      "published_at": "2026-12-29T08:36:30.621227+00:00",
+      "title": "RBI Warns Banks Over Accountability Risks of Autonomous AI Agents",
+      "category": "Tech",
+      "source_title": "RBI flags accountability risks as autonomous AI agents gain ground in banking",
+      "source_url": "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+      "fingerprint": "17b66df13c5907c9",
+      "url": "https://en.manthanjankari.com/2026/12/rbi-warns-autonomous-ai-banking.html",
+      "image": "auto_blogger_mje/images/20261229-0836-rbi-warns-autonomous-ai-banking.jpg",
+      "format": "straight news brief",
+      "summary_label": "",
+      "x_shared": true,
+      "telegram_shared": true,
+      "whatsapp_shared": false,
+      "reddit_shared": false,
+      "tumblr_shared": false,
+      "threads_shared": false
     }
   ]
 }
