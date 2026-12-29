@@ -1,66 +1,6 @@
 [
   {
     "plan": {
-      "chosen_index": 3,
-      "topic": "Bank KYC Update Without Branch Visit: Centre and RBI Mandate Smooth Online Verification for Senior Citizens and Pensioners",
-      "category": "Finance",
-      "platform": "general",
-      "discover_angle": "Senior citizens and pensioners no longer need to endure long bank branch queues for periodic KYC updates, as new directives require lenders to fetch Central KYC (CKYC) records and accept self-declarations digitally.",
-      "primary_keyword": "bank kyc update without visiting branch",
-      "secondary_keywords": [
-        "ckyc update online rules",
-        "bank re kyc for senior citizens",
-        "central kyc registry guidelines",
-        "periodic kyc update without branch visit"
-      ],
-      "labels": [
-        "Finance",
-        "Banking",
-        "Personal Finance"
-      ],
-      "key_facts": [
-        "Banks must fetch customer records directly from the Central KYC (CKYC) registry instead of demanding fresh physical documents for periodic updates.",
-        "Account holders with unchanged personal details can complete re-KYC through self-declaration via mobile banking, net banking, email, or ATMs without stepping into a branch.",
-        "The directive brings major relief to senior citizens, pensioners, and differently-abled individuals who previously faced branch visits or frozen accounts due to pending KYC."
-      ],
-      "source_title": "Bank KYC update without visiting branch? Centre shares good news for senior citizens and pensioners",
-      "source_url": "https://www.livemint.com/money/personal-finance/bank-kyc-update-without-visiting-branch-centre-shares-good-news-for-senior-citizens-and-pensioners-11798552670345.html",
-      "fingerprint": "0384b11419e20151",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Bank KYC Update: Centre Details Remote Options for Senior Citizens",
-      "slug": "bank-kyc-update-without-visiting-branch-rules",
-      "search_description": "Senior citizens can update bank KYC details remotely via mobile banking, ATMs, or email without visiting branches, the Finance Ministry confirmed.",
-      "image_prompt": "An elderly Indian pensioner sitting comfortably on a wooden chair in a sunlit living room, holding a smartphone while checking banking details. A passbook and spectacles rest on a small wooden side table nearby. Photorealistic, warm indoor lighting, medium close-up shot capturing a relaxed and authentic domestic environment.",
-      "image_alt": "Senior Indian pensioner updating banking details online from home on a smartphone",
-      "html_body": "<p>Senior citizens, pensioners, and other bank customers are not strictly required to visit physical bank branches to complete their periodic Know Your Customer updates. Minister of State for Finance\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/money/personal-finance/bank-kyc-update-without-visiting-branch-centre-shares-good-news-for-senior-citizens-and-pensioners-11798552670345.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/money/personal-finance/bank-kyc-update-without-visiting-branch-centre-shares-good-news-for-senior-citizens-and-pensioners-11798552670345.html",
-      "source_title": "Bank KYC update without visiting branch? Centre shares good news for senior citizens and pensioners",
-      "official_source_url": "https://www.livemint.com/money/personal-finance/bank-kyc-update-without-visiting-branch-centre-shares-good-news-for-senior-citizens-and-pensioners-11798552670345.html",
-      "official_source_label": "Mint",
-      "sources": [
-        {
-          "url": "https://www.livemint.com/money/personal-finance/bank-kyc-update-without-visiting-branch-centre-shares-good-news-for-senior-citizens-and-pensioners-11798552670345.html",
-          "label": "Mint"
-        }
-      ],
-      "reference_text": "Senior citizens and pensioners may not always need to visit bank branches to update their KYC. The government has outlined several alternative options for customers who find branch visits difficult.\nMinister of State for Finance Pankaj Chaudhary shared the information in the Rajya Sabha. He responded to a question in a written reply on December 29, 2026, Upstox reported.\nCustomers can submit a self-declaration if their Know Your Customer (KYC) information remains unchanged. The same facility is available to customers who have only changed their address.\nCustomers can submit their declarations through their registered mobile number or email ID. They can also use ATMs, internet banking and mobile banking apps. Banks may also accept declarations via letters and other permitted channels.\nThe Reserve Bank of India (RBI) has prescribed dedicated counters for senior citizens and pensioners. The facility also covers persons with disabilities.\nThe government's reply highlighted another requirement for banks. Their customer acceptance policies must not deny banking facilities to financially or socially disadvantaged people.\nSenior citizens may find certain requirements during video KYC difficult to follow.\nHowever, the Finance Ministry clarified that specific facial gestures are not compulsory during video KYC. Customers are not required to blink, smile or frown during liveness checks.\nBanks must consider customers' special needs when conducting these checks.\nBanks must send three or more advance notifications before a customer's periodic KYC update deadline. At least one of these notifications must be sent by letter. Some customers may not complete their KYC updates despite receiving these notifications.\nIn such cases, banks must send at least three additional reminders. At least one reminder must again be sent by letter.\nBanks have been instructed to consider offering periodic KYC updates at any branch. They may also provide the facility through their authorised Business Correspondents.\nThe government was asked about customers who have faced KYC difficulties over the past three years. It said such data is not centrally maintained.\nThe Central KYC Records Registry was established in 2016. It provides customers with a unique 14-digit Central KYC Identifier.\nThe Prevention of Money Laundering Rules were amended in July 2024. Regulated entities must now seek or retrieve this identifier. They must obtain the available KYC records online rather than request the same documents again.\nThe RBI has conducted public awareness campaigns through television, newspapers, digital platforms, WhatsApp and SMS.\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates with clear context for everyday readers. <br><br> Sounak brings newsroom experience across breaking news, explainers and long-form features. He has a strong emphasis on accuracy, verification and responsible storytelling. His work tracks audience behaviour, celebrity influence and the business of sport and cinema. He helps readers understand why a story matters beyond the headline. <br><br> Sounak has contributed to widely read digital publications. He continues to build a body of journalism shaped by consistency, speed and editorial clarity. He is particularly interested in the intersection of media, popular culture and public conversation in contemporary India. <br><br> At LiveMint, he writes daily coverage as well as analytical pieces that interpret numbers, trends and cultural moments in accessible language. His approach prioritises factual depth, balanced framing and reader trust. The reporting aligns with modern newsroom standards of transparency and credibility. <br><br> Outside daily reporting, he explores storytelling across formats including podcasts, filmmaking and narrative non-fiction. Through his journalism, Sounak aims to document the rhythms of modern entertainment and sports while maintaining rigorous editorial integrity. <br><br> Sounak continues to develop audience-focused journalism that connects speed with substance in a rapidly-changing information environment. His work seeks clarity, trust and lasting public value in every story he reports.",
-      "format_used": "straight news brief",
-      "source_word_count": 623,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "article too short"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-29T14:36:46.746073+00:00"
-  },
-  {
-    "plan": {
       "chosen_index": 5,
       "topic": "World Blitz Chess Championship 2026: R Praggnanandhaa Defeats Defending Champion Magnus Carlsen",
       "category": "India",
@@ -179,5 +119,67 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-29T20:35:03.500891+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 1,
+      "topic": "Premier League Matchweek 18: Key Fixtures, Standings, and Tactical Battles to Watch",
+      "category": "Cricket",
+      "platform": "general",
+      "discover_angle": "Indian sports fans are highly engaged with the Premier League; this story provides a high-stakes preview of the title race and top-four battles, offering the analytical depth that drives repeat clicks.",
+      "primary_keyword": "Premier League Matchweek 18",
+      "secondary_keywords": [
+        "Premier League standings",
+        "Premier League fixtures",
+        "Spurs vs Brighton",
+        "Man Utd match preview"
+      ],
+      "labels": [
+        "Cricket",
+        "Sports",
+        "Premier League"
+      ],
+      "key_facts": [
+        "Matchweek 18 features critical tests for Tottenham Hotspur and Manchester United",
+        "Liverpool and Aston Villa are preparing for a high-stakes tactical showdown",
+        "The current Premier League standings remain tight as the season enters a crucial winter phase"
+      ],
+      "source_title": "Ten KEY questions for Matchweek 18's fixtures",
+      "source_url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+      "fingerprint": "ac68e44a8b246bfd",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Premier League Matchweek 18: Title Race Stakes and Tactical Battles",
+      "slug": "premier-league-matchweek-18-preview",
+      "search_description": "Matchweek 18 features a high-scoring showdown between Aston Villa and Liverpool, while Arsenal faces tactical tests against defensive-minded opponents.",
+      "image_prompt": "A professional sports editorial photograph showing a vibrant football stadium at night under bright stadium lights. In the foreground, a close-up of a high-quality leather football resting on the perfectly manicured green grass of the pitch. The background is slightly blurred, showing the grandstand of a stadium with spectators. The Premier League logo is displayed clearly on a large digital advertising board at the edge of the pitch. High contrast, cinematic lighting, professional sports photography style.",
+      "image_alt": "A football on the pitch during a Premier League match under stadium lights.",
+      "html_body": "<html>\n<body>\n<p>As the Premier League season enters a demanding winter phase, Matchweek 18 brings a series of high-stakes fixtures that could define the trajectory of the title race and the battle for European qualification.</p>\n<div class=\"skt-quick-takeaway\">\n    <p><strong>Matchweek 18 Outlook</strong></p>\n    <ul>\n        <li>Aston Villa and Liverpool meet with just two points separating them in the table.</li>\n        <li>Arsenal faces a tactical test against low-block opponents following a blunt attacking display against Crystal Palace.</li>\n        <li>Manchester United\u2019s recent momentum faces a challenge from a defensively sound Sunderland side.</li>\n        <li>Chelsea\u2019s reliance on Joao Pedro is highlighted by his 71 per cent win rate when starting.</li>\n    </ul>\n</div>\n<h2>Tactical Risks at Villa Park</h2>\n<p>A major focus falls on the encounter between Aston Villa and Liverpool, two sides separated by just two points. Liverpool are under pressure to secure wins to remain in the title hunt, while Villa, currently on a 13-game unbeaten run, are pushing to maintain their challenge for a UEFA Champions League spot. History suggests a high-scoring affair, with the last nine meetings at Villa Park averaging 4.8 goals per game.</p>\n\n<p>Tactically, the match promises to be open. Unai Emery and Andoni Iraola are known for their willingness to take risks, often inviting pressure to create gaps for counter-attacks. Key players to watch include Liverpool\u2019s Florian Wirtz, who leads the division in open-play chances created (48) and open-play expected assists (3.6), and Villa\u2019s Johan Manzambi and Nicolas Jackson, who have been instrumental in their recent form.</p>\n\n<h2>Arsenal\u2019s Challenge Against the Low Block</h2>\n<p>Arsenal face a challenge in breaking down defensive opponents. Despite sitting four points clear at the top, Mikel Arteta\u2019s side struggled for attacking verve against Crystal Palace, managing only nine shots on goal. With upcoming fixtures against Fulham, Ipswich Town, Brentford, and Hull City, teams likely to employ a low block, the league leaders face the pressure of maintaining their lead after drawing five of their last seven matches.</p>\n\n<h2>Manchester United and the Sunderland Threat</h2>\n<p>Manchester United\u2019s recent revival continues to be a point of interest. Under Mauricio Pochettino, the team has secured two wins in their last four matches, showing improved structure with contributions from Marcus Rashford, Mason Mount, and Youri Tielemans. However, their momentum will be tested by a resurgent Sunderland side, which has won its last two away matches against Newcastle United and Everton without conceding a goal.</p>\n\n<h2>Chelsea\u2019s Reliance on Joao Pedro</h2>\n<p>Ipswich Town\u2019s caretaker manager Sone Aluko has already made an impact, switching to a 4-3-3 formation and securing a clean sheet against Brentford. This defensive improvement makes the fitness of Chelsea\u2019s Joao Pedro critical. Chelsea\u2019s win ratio stands at 71 per cent when Pedro starts, compared to 30 per cent when he does not. After limping off during his hat-trick performance against Coventry City, his availability remains a significant factor for Chelsea.</p>\n\n<h2>Coventry City\u2019s Defensive Struggle</h2>\n<p>The situation is becoming increasingly urgent for Coventry City. Frank Lampard\u2019s side has lost their last two home matches at the CBS Arena by a combined score of 9-1 and currently holds a defensive record of 37 goals conceded, their highest at this stage of a season since 1967/68. They face a difficult test against a Brentford side that has kept clean sheets in each of their last three away games.</p>\n\n<h2>Crystal Palace\u2019s Momentum</h2>\n<p>Crystal Palace, buoyed by a strong performance against Arsenal, will look to capitalize on momentum against a Bournemouth side that has lost three of their last four league matches. Palace\u2019s recent 1-1 draw with the league leaders, which extended their unbeaten run to six matches in all competitions, has moved the club to within one point of safety.</p>\n\n\n</body>\n</html>\n<p><strong>Source:</strong> <a href=\"https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool\" rel=\"nofollow noopener\" target=\"_blank\">premierleague.com</a></p>",
+      "style_problems_left": [
+        "repeated sentence openings: ['chelsea s']"
+      ],
+      "has_source": true,
+      "source_url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+      "source_title": "Ten KEY questions for Matchweek 18's fixtures",
+      "official_source_url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+      "official_source_label": "premierleague.com",
+      "sources": [
+        {
+          "url": "https://www.premierleague.com/en/news/4809284/ten-key-questions-for-matchweek-18-fixtures-including-aston-villa-v-liverpool",
+          "label": "premierleague.com"
+        }
+      ],
+      "reference_text": "Alex Keble analyses where the Matchweek 18 fixtures could be won and lost, including:\nWill Emery and Iraola produce yet another high-scoring classic for this fixture?\nThere is plenty riding on Wednesday's match between Aston Villa and Liverpool, who are separated by just two points in the Premier League table.\nLiverpool need to start stringing wins together if they are to enter the title race while Villa, on a 13-game unbeaten run, are desperate to maintain momentum as they chase down the UEFA Champions League places.\nBut for neutrals relieved of that pressure, this should be a very fun watch. The last nine Premier League meetings between these clubs at Villa Park have produced a whopping total of 43 goals, or an average of 4.8 goals per game.\nOn current form, there is every reason to assume we will get another classic.\nFirst of all, Unai Emery and Andoni Iraola are two head coaches who like to take risks even when the opponent is pressing high, meaning the tactical battle is likely to produce an end-to-end game, with counter-attacks flying one way and then the other.\nThen there are the exciting attackers on show.\nFor Villa, Johan Manzambi has contributed five goals or assists in his last three Premier League appearances and\u00a0Nicolas Jackson has scored 10 goals in the competition already this season.\nLiverpool's Florian Wirtz is statistically the most creative player in the division, creating more open-play chances (48) and amassing more open-play \"expected assists\" (3.6) than anyone else, while his team-mates Alexander Isak and Bradley Barcola will fancy their chances in a game that should see plenty of space in the final third.\nHow do Arsenal overcome their creativity issue against defensive opponents?\nArsenal\u2019s difficulty creating chances against Crystal Palace was a concerning sight for their supporters, primarily because it appears that defensive solidity has come at the expense of attacking verve.\nMikel Arteta\u2019s side looked far more controlled than in the chaotic 3-2 victory against Manchester United, but they were far blunter in the final third, amassing just nine shots on goal against Palace, who had just replaced Man Utd as the league\u2019s bottom side.\nArsenal remain four points clear at the top, but if there is a slight worry, it is the nature of their upcoming fixtures. Fulham and Ipswich Town, followed by Brentford and Hull City, represents a period of games against teams likely to deploy a low block \u2013 just like Palace.\nThen again, Fulham are winless in their last nine Premier League games (D5 L4) and have lost each of their last three without scoring a goal.\nThe champions are clear favourites \u2013 but the pressure is cranking up. After drawing five of their last seven league matches, Arsenal cannot afford the psychological blow of more dropped points.\nCan Man Utd build some momentum \u2013 or is Sunderland\u2019s away form a new threat?\nMauricio Pochettino appears to have found the right formula to get Man Utd moving back up the table. They have won two of their last four Premier League matches, more victories than they managed in their first 13 games this season, and were thoroughly deserving winners against Nottingham Forest at the weekend.\nMarcus Rashford was sharp leading the line, Mason Mount added guile from the left \u2014 in a similar way to how Christian Eriksen used to perform this role for Pochettino's Tottenham Hotspur \u2014 and Youri Tielemans controlled central midfield.\nSuddenly the clouds are beginning to lift, or at least they will if Man Utd carry that momentum into the midweek round.\nBut there could be a twist in the tale. Sunderland have won their last two away Premier League games, beating Newcastle United and Everton to nil.\nThis recent improvement has flown under the radar \u2014 it has certainly been reported less than Man Utd\u2019s revival \u2014 but Sunderland are quietly building their way back too.\nWill Joao Pedro\u2019s fitness prove vital against defensively improving Ipswich?\nIpswich's caretaker manager Sone Aluko instantly improved the team last weekend, as his series of changes halted a four-match losing streak with a 0-0 draw at home to Brentford. It was the Tractor Boys' first clean sheet of a difficult Premier League season so far.\nAluko switched their 3-4-3 formation to 4-3-3 and brought numerous players in from the cold, handing rare starts to Jack Clarke, Azor Matusiwa and Zian Flemming. It worked against Brentford, but Chelsea is a very different kind of test.\nNevertheless, Ipswich\u2019s vast improvement in defence could make Joao Pedro\u2019s fitness all the more significant for Chelsea.\nPedro highlighted his importance to Xabi Alonso\u2019s side when he marked his first start since October by scoring all their goals in their 3-1 win at Coventry City. Chelsea\u2019s Premier League win ratio this season is 71 per cent when Joao Pedro starts (P7 W5 D1 L1) and just 30 per cent when he does not (P10 W3 D1 L6).\nThe No 9 limped off four minutes after scoring the third goal of his hat-trick. If Ipswich\u2019s defence remains strong under Aluko, Chelsea fans may be sweating on Joao Pedro\u2019s availability.\nHow does Lampard stem the tide at the CBS Arena?\nThere are signs that Coventry City are beginning to fall into trouble.\nThey are winless in four Premier League matches and, more pertinently, have lost their last two at the CBS Arena by an aggregate score of 9-1, a dramatic decline after winning four of their previous five at home.\nIt goes without saying that good home form is essential to Coventry\u2019s survival, which is why it is so important they do not fall into a habit of losing heavily at the CBS Arena.\nThe visit of Brentford is arguably a little easier than Villa and Chelsea, Coventry\u2019s previous two opponents, in that Keith Andrews\u2019 side aren\u2019t quite so open and free-flowing in their attacking football.\nThen again, Brentford have kept a clean sheet in each of their last three away games (their longest-ever run in the top flight) while Coventry have conceded 37 goals this season, their most after 17 league games since 1967/68 (40).\nCoventry head coach Frank Lampard has his work cut out. But he simply has to find a way to stem the tide or else his team will soon fall into the bottom three.\nAre resurgent Palace facing Bournemouth at exactly the right moment?\nThe Thomas Frank era at Palace is up and running. Their 1-1 draw with Arsenal, characterised by defensive steel (crucially, up to and including added time), was arguably their best performance so far under the new manager.\nArsenal were restricted to zero shots on target in the first half and no shots at all from the 45th minute until the 71st, when Kai Havertz broke the deadlock.\nAxel Disasi\u2019s headed equaliser extended Palace's unbeaten run to six matches in all competitions and helped move them to within just one point of Premier League safety in 17th place.\nAnd with momentum building, Palace face Bournemouth at the perfect moment. Marco Rose\u2019s side have lost three of their last four Premier League games, as many as they had in their previous 31.\nWednesday could be the moment Palace get out of the bottom three.\nPL bottom five after seven matches since Frank took charge of Palace\n| Pos | Team | Pts | W | D | L | GD | \n|---|---|---|---|---|---|---|\n| 16 | Palace | 6 | 1 | 3 | 3 | -2 | \n| 17 | Man Utd | 6 | 2 | 0 | 5 | -7 | \n| 18 | Fulham | 3 | 0 | 3 | 4 | -10 | \n| 19 | Everton | 2 | 0 | 2 | 5 | -9 | \n| 20 | Ipswich | 2 | 0 | 2 | 5 | -12 | \nScroll across to see the full table\nAs the league table splits, which half will Forest fall into?\nAs the Festive Fixtures continue to come thick and fast, this is the time of year when the early-season chaos of a league table settles into a lasting pattern.\nThe Premier League is unusually congested this year but it does appear to be taking shape. Just seven points separate Liverpool in fourth place from Bournemouth in 12th; then there is a five-point drop to 13th-place Forest, who are separated from bottom side Ipswich by a mere five points.\nIn other words, the table is splitting in two, with Forest arguably the only team yet to really decide which half they are going to be in.\nBeat Newcastle and they might start to pull away from what appears to be seven relegation candidates. Lose, and it is conceivable that by the end of the Matchweek 18 fixtures, Forest will be as many as eight points adrift of that extended top half.",
+      "format_used": "source-matched structure",
+      "source_word_count": 1474,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: [\"repeated sentence openings: ['chelsea s']\"]"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-29T22:31:57.561243+00:00"
   }
 ]
