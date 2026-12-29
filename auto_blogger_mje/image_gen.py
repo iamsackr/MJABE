@@ -500,7 +500,7 @@ def _load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont | ImageF
 
 
 def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
-    """Ensure the image generator always receives a clean, English-only 16:9 editorial prompt."""
+    """Build a crisp, English-only, high-CTR 16:9 Discover editorial prompt strictly matching the title."""
     clean_prompt = re.sub(r"[\u0900-\u097F]+", " ", (prompt or ""))
     clean_prompt = re.sub(r"\s+", " ", clean_prompt).strip()
     clean_prompt = re.sub(r"(?i)\b(map of india|indian map|india map|world map|country map|map|atlas|borders)\b", "editorial Indian scene", clean_prompt)
@@ -511,35 +511,34 @@ def _build_rich_visual_prompt(prompt: str, title: str, platform: str) -> str:
     if brands:
         names = " and ".join(b["display"] for b in brands)
         brand_line = (
-            f" Visually theme the lighting, hardware, and environment around {names} "
-            f"using clean brand colors and studio product aesthetics, leaving the bottom-left "
-            f"area uncluttered for an official logo badge. Do NOT spell or draw any letters or wordmarks."
+            f" Visually theme the lighting, atmosphere, and color palette subtly around {names} "
+            f"with clean modern editorial aesthetics. Do NOT draw any logo, badge, sign, box, or letters — the real logo will be added separately."
         )
     title_keywords = ""
-    if clean_title_ascii and len(clean_title_ascii) >= 8:
-        title_keywords = clean_title_ascii
-    elif title and re.search(r"[\u0900-\u097F]", title):
+    if title and re.search(r"[\u0900-\u097F]", title):
         try:
             en_kws = _translate_title_to_english_keywords(title, "")
             title_keywords = " ".join(en_kws).strip()
         except Exception:
             title_keywords = ""
+    if not title_keywords and clean_title_ascii and len(clean_title_ascii) >= 8:
+        title_keywords = clean_title_ascii
     if title_keywords:
         base = (
-            f"Direct, literal editorial news photograph strictly depicting the exact subject of this headline: "
-            f"{title_keywords}. Clear foreground subject matching the headline, natural daylight, authentic setting"
+            f"Eye-catching, high-CTR Google Discover editorial photograph strictly depicting this exact news topic: "
+            f"{title_keywords}. Dramatic natural lighting, crisp foreground subject, vibrant balanced colors, clean uncluttered composition"
         )
     elif clean_prompt and len(clean_prompt) >= 25:
-        base = f"Direct editorial news photograph strictly depicting: {clean_prompt}"
+        base = f"Eye-catching, high-CTR Google Discover editorial photograph strictly depicting: {clean_prompt}"
     else:
-        base = "Clean modern editorial news photograph, crisp natural daylight, clear foreground subject"
+        base = "Clean modern high-CTR editorial news photograph, crisp natural daylight, clear foreground subject"
     return (
-        f"{base}{brand_line}. Shot on 50mm f/1.8 lens, shallow depth of field, crisp detail, "
-        "ultra-sharp 4K DSLR editorial news photography, crisp focus, high micro-contrast, "
-        "16:9 widescreen, strictly NO maps, NO map of India, NO country outlines or borders, "
-        "strictly NO text, NO letters, NO words, NO numbers, NO typography, NO watermarks anywhere in the image."
+        f"{base}{brand_line}. Shot on 50mm f/1.8 lens, shallow depth of field, ultra-sharp 4K DSLR photojournalism, "
+        "16:9 widescreen, full-bleed photograph edge to edge, "
+        "strictly NO text, NO letters, NO words, NO numbers, NO typography, NO headlines, NO captions, "
+        "strictly NO white banner, NO lower-third bar, NO news ticker, NO info card, NO box, NO watermark, NO corner logo, "
+        "strictly NO maps, NO map of India, NO country outlines or borders anywhere in the image."
     )
-
 
 def _has_face_near_top(src: Image.Image) -> bool:
     """Return True if skin-tone face/head pixels appear in the top 22% of the image."""
@@ -558,49 +557,100 @@ def _has_face_near_top(src: Image.Image) -> bool:
 
 
 def _has_text_or_banner_overlay(img: Image.Image) -> bool:
-    """Heuristic fallback to reject images with news ticker/header banners or heavy overlaid text."""
+    """Detect news-channel logos, corner watermarks, lower-third/ticker bars, and bold overlaid headline text."""
     try:
         from PIL import ImageStat
-        small = img.convert("RGB").resize((120, 68), Image.Resampling.BILINEAR)
+        small = img.convert("RGB").resize((160, 90), Image.Resampling.BILINEAR)
         gray = small.convert("L")
+        px = small.load()
         px_g = gray.load()
-        # Check bottom 18% and top 15% strips for classic breaking-news banner bars:
-        # very high horizontal edge transitions combined with low color diversity
-        for y0, y1 in ((0, 10), (56, 68)):
-            strip = small.crop((0, y0, 120, y1))
+
+        # 1. Classic top/bottom news ticker or white/colored caption banner bars
+        for y0, y1 in ((0, 14), (72, 90)):
+            strip = small.crop((0, y0, 160, y1))
             st = ImageStat.Stat(strip)
-            # Uniform saturated banner (e.g. solid red/yellow/blue/white bar)
-            if max(st.stddev) < 28.0:
+            if max(st.stddev) < 32.0:
                 edges = 0
                 for y in range(y0, y1):
-                    for x in range(1, 119):
-                        if abs(px_g[x, y] - px_g[x - 1, y]) > 45:
+                    for x in range(1, 159):
+                        if abs(px_g[x, y] - px_g[x - 1, y]) > 40:
                             edges += 1
-                if edges > (y1 - y0) * 14:
+                if edges > (y1 - y0) * 16:
                     return True
-        # Check extreme white/yellow/black headline text contrast across middle-left or lower-third
+            # Detect bright white rectangular lower-third strip (e.g., AI-hallucinated white banner)
+            if y0 >= 70:
+                white_rows = 0
+                for y in range(y0, y1):
+                    w_cnt = sum(1 for x in range(10, 150) if px[x, y][0] > 232 and px[x, y][1] > 232 and px[x, y][2] > 232)
+                    if w_cnt >= 95:
+                        white_rows += 1
+                if white_rows >= 6:
+                    return True
+
+        # 2. High-contrast overlaid text lines anywhere across middle-to-bottom (e.g., yellow/white headline text)
         high_contrast_rows = 0
-        for y in range(18, 64):
+        for y in range(18, 84):
             transitions = 0
-            for x in range(1, 119):
-                if abs(px_g[x, y] - px_g[x - 1, y]) > 70:
+            for x in range(1, 159):
+                if abs(px_g[x, y] - px_g[x - 1, y]) > 65:
                     transitions += 1
-            if transitions >= 22:
+            if transitions >= 24:
                 high_contrast_rows += 1
         if high_contrast_rows >= 14:
             return True
+
+        # 3. Bold yellow/orange/red text block or media-logo box on either side (typical YouTube/Aaj Tak thumbnails)
+        for (x0, y0, x1, y1) in ((92, 16, 158, 82), (2, 16, 68, 82)):
+            sat_text_px = 0
+            sharp_edges = 0
+            total = (x1 - x0) * (y1 - y0)
+            for y in range(y0, y1):
+                for x in range(x0, x1):
+                    r, g, b = px[x, y]
+                    # Bright yellow/gold headline text pixels
+                    if r > 210 and g > 170 and b < 95:
+                        sat_text_px += 1
+                    if x > x0 and abs(px_g[x, y] - px_g[x - 1, y]) > 75:
+                        sharp_edges += 1
+            if sat_text_px > total * 0.08 and sharp_edges > total * 0.09:
+                return True
+
+        # 4. Corner news-channel logo/watermark check (top-right, top-left, bottom-right, bottom-left)
+        corners = (
+            (126, 2, 158, 22),
+            (2, 2, 34, 22),
+            (126, 68, 158, 88),
+            (2, 68, 34, 88),
+        )
+        for (x0, y0, x1, y1) in corners:
+            red_magenta = 0
+            edges = 0
+            total = (x1 - x0) * (y1 - y0)
+            for y in range(y0, y1):
+                for x in range(x0, x1):
+                    r, g, b = px[x, y]
+                    if r > 170 and g < 85 and (r - g) > 105:
+                        red_magenta += 1
+                    if x > x0 and abs(px_g[x, y] - px_g[x - 1, y]) > 55:
+                        edges += 1
+            if red_magenta > total * 0.14 and edges > total * 0.10:
+                return True
     except Exception:
         pass
     return False
+
 
 def _verify_image_vision(
     img: Image.Image,
     title: str = "",
     person_name: str = "",
 ) -> dict:
-    """Use Gemini Vision (when quota available) to verify no overlaid text/logos, right person, and single-image sufficiency."""
+    """Verify NO news-media logo, NO watermark, and NO overlaid text (Vision + deterministic AND gate)."""
     det_clean = not _has_text_or_banner_overlay(img)
     fallback = {"no_text_or_logo": det_clean, "person_match": True, "single_image_enough": None}
+    if not det_clean:
+        # Never allow an image that deterministic checks already flagged as having a banner/logo/text overlay
+        return {"no_text_or_logo": False, "person_match": True, "single_image_enough": False}
     try:
         from .gemini_client import _discover_text_models, get_api_key, extract_json
         api_key = get_api_key()
@@ -608,16 +658,19 @@ def _verify_image_vision(
         if not models:
             return fallback
         thumb = img.convert("RGB").copy()
-        thumb.thumbnail((640, 360), Image.Resampling.LANCZOS)
+        thumb.thumbnail((768, 432), Image.Resampling.LANCZOS)
         buf = io.BytesIO()
-        thumb.save(buf, format="JPEG", quality=80)
+        thumb.save(buf, format="JPEG", quality=85)
         b64 = base64.b64encode(buf.getvalue()).decode("ascii")
         p_note = f'Must clearly show the real person "{person_name}" (correct identity, face uncropped).' if person_name else "No specific person check required."
         v_prompt = (
-            f'Inspect this news thumbnail candidate for headline: "{(title or "")[:140]}".\n'
-            f'1. "no_text_or_logo": true ONLY if there is NO overlaid text, NO headline banner, NO quote text, NO captions, and NO media/company logos pasted on the image (natural background street signs are okay).\n'
+            f'Strictly inspect this news thumbnail candidate for headline: "{(title or "")[:140]}".\n'
+            f'1. "no_text_or_logo": false if there is ANY news channel logo (Aaj Tak, Zee, ABP, NDTV, TV9, News18, etc.), '
+            f'ANY corner watermark/handle/text (e.g. "DELHI NCR", URLs), ANY overlaid headline text, ANY quote/caption text, '
+            f'ANY white banner/ticker bar, or ANY gibberish AI-generated text anywhere in the image. '
+            f'Return true ONLY if the photo is completely clean of overlaid text, banners, watermarks, and media logos.\n'
             f'2. "person_match": {p_note} Return true if satisfied or if no person check required, false if wrong person or face cut off.\n'
-            f'3. "single_image_enough": true if this single clean photo already represents the headline well on its own; false if it needs a 50/50 companion photo.\n'
+            f'3. "single_image_enough": true if this single clean photo represents the headline well on its own.\n'
             'Return ONLY valid JSON: {"no_text_or_logo": true, "person_match": true, "single_image_enough": true}'
         )
         for model in models:
@@ -634,7 +687,7 @@ def _verify_image_vision(
                 if txt:
                     parsed = extract_json(txt)
                     return {
-                        "no_text_or_logo": bool(parsed.get("no_text_or_logo", True)),
+                        "no_text_or_logo": bool(det_clean and parsed.get("no_text_or_logo", True)),
                         "person_match": bool(parsed.get("person_match", True)),
                         "single_image_enough": parsed.get("single_image_enough"),
                     }
@@ -1521,12 +1574,16 @@ def generate_discover_image(
     source_url: str = "",
     category: str = "",
 ) -> Path:
-    """Generate and save a clean single 1200x675 JPEG thumbnail (no 50/50 split).
+    """Generate and save a clean single 1200x675 JPEG thumbnail (no 50/50 split, zero news-media logos/text).
 
     Rules:
-    - Real person or real event in the article/title: prefer the source article image itself.
-      If it has no logo/text, use it directly with only a gentle touch-up (no content edits).
-    - No real person or real event in the title: use AI-generated imagery strictly matching the title.
+    1. Source article image: use ONLY if it has ZERO news-media logos, watermarks, or pre-added text overlays.
+       Never keep/inpaint a branded/texted source thumbnail — reject it outright.
+    2. If source image is missing or rejected for logo/text -> look for a DIFFERENT clean related real photo
+       (excluding source domain).
+    3. If no clean real photo is found (or no real person/event is in the title) -> generate a high-CTR
+       Discover AI image strictly matching the title, verified clean of gibberish text/banners, and overlay
+       only real mentioned brand logos (like SBI) via _overlay_brand_badges().
     """
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{slug}.jpg"
@@ -1539,16 +1596,19 @@ def generate_discover_image(
     # Detect real people strictly from the TITLE (never pull unrelated faces from prompt).
     person_candidates = _detect_real_person_candidates(title)
 
-    # Real-world events, sports, teams, or specific places use REAL photos (never AI).
+    # Real-world events, sports, teams, or specific places prefer REAL clean photos first.
     event_categories = {"india", "entertainment", "cricket", "festival"}
     cat_low = (category or "").strip().lower()
-    is_sports = cat_low == "cricket" or bool(re.search(r"(?i)\b(?:ipl|wpl|cricket|match|odi|t20|test|stadium|team india|bcci|psl|rcb|csk|mi)\b", title or ""))
+    is_sports = cat_low == "cricket" or bool(re.search(r"(?i)(क्रिकेट|आईपीएल|मैच|स्टेडियम|खिलाड़ी|बल्लेबाज|गेंदबाज|\b(?:ipl|wpl|cricket|match|odi|t20|test|stadium|team india|bcci|psl|rcb|csk|mi)\b)", title or ""))
     has_event_or_person = bool(person_candidates) or is_sports or bool(
         re.search(
-            r"(?i)\b(?:crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event|temple|airport|station|stadium|ipl|festival)\b",
+            r"(?i)(हादसा|दुर्घटना|मौत|गिरफ्तार|रैली|विरोध|प्रदर्शन|कोर्ट|फैसला|मुकाबला|मैच|ट्रेलर|अवॉर्ड|मंदिर|एयरपोर्ट|रेलवे|स्टेशन|"
+            r"\b(?:crash|accident|arrest|protest|rally|court|verdict|hearing|summit|conference|match|trailer|award|launch\s+event|temple|airport|station|stadium|ipl|festival)\b)",
             title or "",
         )
     )
+    needs_real_photo = (cat_low in event_categories) or has_event_or_person
+    title_brands = _detect_brands(title or "", limit=2)
 
     def _is_strictly_clean(pil_img: Image.Image, person_name: str = "") -> tuple[bool, dict]:
         if pil_img is None or not _is_meaningful_image(pil_img):
@@ -1564,6 +1624,7 @@ def generate_discover_image(
                 min_w=500,
                 min_h=300,
                 required_terms=[w.lower() for w in person_name.split() if len(w) >= 3][:2],
+                exclude_domains=exclude_domains,
                 require_all_terms=(len(person_name.split()) >= 2),
             )
             if action_pil is not None:
@@ -1571,25 +1632,15 @@ def generate_discover_image(
                 if ok_raw:
                     print(f"[image_gen] Using clean on-field action photo for {person_name}")
                     return action_pil
-                clean_action = _remove_source_logos(action_pil)
-                ok, _ = _is_strictly_clean(clean_action, person_name=person_name)
-                if ok:
-                    print(f"[image_gen] Using logo-cleaned on-field action photo for {person_name}")
-                    return clean_action
         p_pil = _fetch_real_person_photo(person_name)
         if p_pil is not None:
             ok_raw, _ = _is_strictly_clean(p_pil, person_name=person_name)
             if ok_raw:
                 return p_pil
-            clean_p = _remove_source_logos(p_pil)
-            ok, _ = _is_strictly_clean(clean_p, person_name=person_name)
-            if ok:
-                return clean_p
         return None
 
-    needs_real_photo = (cat_low in event_categories) or has_event_or_person
-
-    # 1. Source article image first: if clean (no logo, no text), use it directly with gentle touch-up ONLY.
+    # 1. Source article image first: ONLY if completely clean (NO news-media logo, NO watermark, NO text overlay).
+    #    If it has ANY logo/text overlay -> REJECT completely (do NOT try to clean/keep it).
     if source_url and needs_real_photo:
         src_pil = _fetch_source_article_image(source_url)
         if src_pil is not None:
@@ -1602,18 +1653,9 @@ def generate_discover_image(
                     print(f"[image_gen] Saved untouched clean source photo with gentle touch-up: {out_path.name}")
                     return out_path
             else:
-                print(f"[image_gen] Source image had text/logo overlay or mismatch, trying cleanup: {raw_v_res}")
-                cleaned_src = _remove_source_logos(src_pil)
-                clean_v_res = _verify_image_vision(cleaned_src, title=title, person_name=p_check)
-                if clean_v_res["no_text_or_logo"] and (not person_candidates or clean_v_res["person_match"]):
-                    img = _apply_gentle_touch_up(cleaned_src)
-                    if _is_meaningful_image(img):
-                        img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                        print(f"[image_gen] Saved cleaned source photo (no split): {out_path.name}")
-                        return out_path
-                print(f"[image_gen] Rejected source image even after cleanup: {clean_v_res}")
+                print(f"[image_gen] REJECTED source image (contains news-media logo/watermark/text overlay): {raw_v_res}")
 
-    # 2. If source image was missing/rejected for a real person post -> single clean verified person photo.
+    # 2. Look for a DIFFERENT clean related real photo (excluding source article domain).
     if person_candidates:
         for person_name in person_candidates[:2]:
             person_pil = _fetch_verified_person_photo(person_name)
@@ -1625,96 +1667,105 @@ def generate_discover_image(
                     print(f"[image_gen] Saved single clean real-person photo for {person_name}: {out_path.name}")
                     return out_path
 
-    # 3. For real-person or real-event posts, NEVER fall back to AI image generation.
-    #    Search for a clean single real web photo matching the event/title.
     if needs_real_photo:
+        search_terms = _translate_title_to_english_keywords(title, "") if re.search(r"[\u0900-\u097F]", title or "") else []
         web_query = (
-            f"{person_candidates[0]} {title}".strip()
+            f"{person_candidates[0]} {' '.join(search_terms[:4])}".strip()
             if person_candidates
-            else re.sub(r"[\u0900-\u097F]+", " ", title or prompt or "").strip() or title or prompt
+            else (" ".join(search_terms[:5]).strip() or re.sub(r"[\u0900-\u097F]+", " ", title or "").strip() or title)
         )
         req_terms = (
             [w.lower() for w in person_candidates[0].split() if len(w) >= 3][:2]
             if person_candidates
             else [w.lower() for w in re.findall(r"[A-Za-z0-9]{3,}", web_query)][:2]
         )
-        web_pil = _fetch_bing_photo(
-            web_query,
-            min_w=500,
-            min_h=300,
-            required_terms=req_terms or None,
-            exclude_domains=exclude_domains,
-            require_all_terms=bool(person_candidates),
-        )
-        if web_pil is not None:
-            ok_raw, _ = _is_strictly_clean(web_pil, person_name=(person_candidates[0] if person_candidates else ""))
-            chosen = web_pil if ok_raw else _remove_source_logos(web_pil)
-            ok_final, _ = _is_strictly_clean(chosen, person_name=(person_candidates[0] if person_candidates else ""))
-            if ok_final:
-                img = _apply_gentle_touch_up(chosen)
-                if _is_meaningful_image(img):
-                    img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-                    print(f"[image_gen] Saved single clean web photo for real person/event (no AI): {out_path.name}")
-                    return out_path
-        raise RuntimeError(
-            "Real person/event image lookup failed (source + web); refusing to generate AI person/event image."
-        )
+        if web_query:
+            web_pil = _fetch_bing_photo(
+                web_query,
+                min_w=550,
+                min_h=310,
+                required_terms=req_terms or None,
+                exclude_domains=exclude_domains,
+                require_all_terms=bool(person_candidates),
+            )
+            if web_pil is not None:
+                ok_raw, v_web = _is_strictly_clean(web_pil, person_name=(person_candidates[0] if person_candidates else ""))
+                if ok_raw:
+                    img = _apply_gentle_touch_up(web_pil)
+                    if _is_meaningful_image(img):
+                        img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                        print(f"[image_gen] Saved clean replacement web photo (no logo/text): {out_path.name}")
+                        return out_path
+                else:
+                    print(f"[image_gen] Rejected replacement web photo (logo/text/mismatch): {v_web}")
 
-    # 4. No real person and no real event in the title -> AI-generated image strictly following the title.
-    img_bytes = None
+    # 3. High-CTR AI-generated image strictly matching the title (verified zero gibberish text/banners).
+    #    If a real brand (e.g. SBI, RBI, Jio) is in the title, overlay the crisp real brand logo badge!
     full_prompt = _build_rich_visual_prompt(prompt, title, platform)
+
+    def _validate_and_save_ai(raw_bytes: bytes, source_label: str) -> bool:
+        try:
+            cand_img = Image.open(io.BytesIO(raw_bytes))
+            cand_img = _apply_gentle_touch_up(cand_img)
+            if not _is_meaningful_image(cand_img):
+                return False
+            ai_check = _verify_image_vision(cand_img, title=title, person_name="")
+            if not ai_check.get("no_text_or_logo", True):
+                print(f"[image_gen] Discarded AI image from {source_label} (contained gibberish text/banner/logo): {ai_check}")
+                return False
+            if title_brands:
+                cand_img = _overlay_brand_badges(cand_img, title_brands)
+            cand_img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+            print(f"[image_gen] Saved verified clean high-CTR AI image via {source_label}: {out_path.name}")
+            return True
+        except Exception as exc:
+            print(f"[image_gen] AI image validation failed ({source_label}): {exc}")
+            return False
 
     # Tier 1: Gemini Imagen / Image models on user's API key
     try:
         api_key = get_api_key()
         for model in _discover_gemini_image_models(api_key):
             if "imagen" in model.lower():
-                img_bytes = _try_imagen_predict(full_prompt, model, api_key)
+                b = _try_imagen_predict(full_prompt, model, api_key)
             else:
-                img_bytes = _try_gemini_flash_image(full_prompt, model, api_key)
-            if img_bytes:
-                print(f"[image_gen] Generated via Gemini model: {model}")
-                break
+                b = _try_gemini_flash_image(full_prompt, model, api_key)
+            if b and _validate_and_save_ai(b, f"Gemini:{model}"):
+                return out_path
     except Exception as exc:
         print(f"[image_gen] Gemini image generation skipped: {exc}")
 
     # Tier 2: Free FLUX.1-schnell AI editorial image (1280x720 -> 1200x675)
-    if not img_bytes:
-        img_bytes = _try_flux_schnell_space(full_prompt, slug)
-        if img_bytes:
-            print("[image_gen] Generated original AI image via FLUX.1-schnell Space.")
+    b = _try_flux_schnell_space(full_prompt, slug)
+    if b and _validate_and_save_ai(b, "FLUX.1-schnell"):
+        return out_path
 
     # Tier 3: Backup FLUX.1-merged Space
-    if not img_bytes:
-        img_bytes = _try_flux_merged_space(full_prompt, slug)
-        if img_bytes:
-            print("[image_gen] Generated original AI image via FLUX.1-merged Space.")
+    b = _try_flux_merged_space(full_prompt, slug)
+    if b and _validate_and_save_ai(b, "FLUX.1-merged"):
+        return out_path
 
     # Tier 4: Free topic-specific Pollinations Full HD AI image
-    if not img_bytes:
-        img_bytes = _try_pollinations_image(full_prompt, slug)
-        if img_bytes:
-            print("[image_gen] Generated original Full HD image via Pollinations.")
+    b = _try_pollinations_image(full_prompt, slug)
+    if b and _validate_and_save_ai(b, "Pollinations"):
+        return out_path
 
-    if img_bytes:
-        img = Image.open(io.BytesIO(img_bytes))
-        img = _apply_gentle_touch_up(img)
-        if _is_meaningful_image(img):
-            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-            return out_path
-
-    # Tier 5: Non-source related photo fallback (never from the source article's own domain)
+    # Tier 5: Non-source clean web photo fallback (strictly verified zero logo/text)
     fallback_query = re.sub(r"[\u0900-\u097F]+", " ", title or "").strip() or title or prompt
     fallback_pil = _fetch_bing_photo(fallback_query, min_w=600, min_h=340, exclude_domains=exclude_domains)
     if fallback_pil is not None:
-        img = _apply_gentle_touch_up(fallback_pil)
-        if _is_meaningful_image(img):
-            img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
-            print(f"[image_gen] Saved distinct related web photo: {out_path.name}")
-            return out_path
+        ok_fb, _ = _is_strictly_clean(fallback_pil, person_name="")
+        if ok_fb:
+            img = _apply_gentle_touch_up(fallback_pil)
+            if title_brands:
+                img = _overlay_brand_badges(img, title_brands)
+            if _is_meaningful_image(img):
+                img.save(out_path, format="JPEG", quality=95, subsampling=0, optimize=True)
+                print(f"[image_gen] Saved clean related web photo fallback: {out_path.name}")
+                return out_path
 
     raise RuntimeError(
-        "All distinct image generation and lookup tiers failed; refusing to publish without a valid image."
+        "All clean image generation and lookup tiers failed; refusing to publish with logo/text/banner thumbnail."
     )
 
 
