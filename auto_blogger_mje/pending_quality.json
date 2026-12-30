@@ -1,123 +1,188 @@
 [
   {
     "plan": {
-      "chosen_index": 3,
-      "topic": "Delhi Traffic Police's lesser-known challan rules: Fines for smoking on duty, jugaad vehicles, and blocking emergency services",
+      "chosen_index": 1,
+      "topic": "South Africa Women's Cricket Team Clinches T20I Series Against India Women",
+      "category": "Cricket",
+      "platform": "general",
+      "discover_angle": "Indian cricket fans are highly engaged with national team performances; the series loss provides a strong hook for analysis on where the team struggled and the impact of the South African bowling performance.",
+      "primary_keyword": "India women vs South Africa women T20I series",
+      "secondary_keywords": [
+        "IND-W vs SA-W match result",
+        "India women cricket team news",
+        "South Africa women cricket series",
+        "women's T20 international cricket"
+      ],
+      "labels": [
+        "Cricket",
+        "India Women Cricket",
+        "T20I Series"
+      ],
+      "key_facts": [
+        "South Africa secured the T20I series victory against India women",
+        "The series was decided by a strong bowling performance from the South African side",
+        "The match highlights the current form of the Indian women's national cricket team"
+      ],
+      "source_title": "Wolvaardt, Luus dismantle India as South Africa clinch series 2-1",
+      "source_url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31",
+      "fingerprint": "9783242d8cf661f4",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "South Africa Clinches T20I Series 2-1 After Seven-Wicket Win Over India",
+      "slug": "south-africa-wins-t20i-series-india-women",
+      "search_description": "South Africa secured a 2-1 T20I series victory against India after a dominant seven-wicket win, marking Smriti Mandhana's first series loss as captain.",
+      "image_prompt": "A professional sports photograph capturing a cricket match in progress at a stadium. In the foreground, a South African women's cricket player in a green and yellow kit is seen bowling, while an Indian batter in a blue uniform stands at the crease. The stadium is filled with spectators under bright daylight. High contrast, sharp focus on the players, professional sports photography style.",
+      "image_alt": "South African and Indian women's cricket players competing during the T20I series decider.",
+      "html_body": "<p>South Africa secured a 2-1 series victory against the India women's cricket team on Wednesday, sealing the result with a seven-wicket win in the third and final T20I. The defeat marks the first series loss for India under the captaincy of Smriti Mandhana, as the hosts successfully rebounded from an opening loss to claim the final two matches of the series.</p>\n<div class=\"skt-quick-takeaway\">\n    <ul>\n        <li>South Africa defeated India by seven wickets in the third T20I to win the series 2-1.</li>\n        <li>Tumi Sekhukhune led the South African bowling attack with career-best figures of 4/20.</li>\n        <li>Laura Wolvaardt and Sune Luus combined for a 96-run partnership to chase down India's 134-run target.</li>\n        <li>This result marks the first series defeat for India under the captaincy of Smriti Mandhana.</li>\n    </ul>\n</div>\n<h2>Tumi Sekhukhune\u2019s bowling performance</h2>\n\n<p>The match was defined by South Africa's ability to restrict India to 134 for 7 on a surface that offered variable bounce. Pacer Tumi Sekhukhune, drafted into the playing XI, proved instrumental by frequently changing her pace to disrupt the Indian batting lineup. She finished with figures of 4/20, a performance that left the visitors on the back foot for much of the first innings. India struggled to build momentum after a top-order collapse that saw the team slide from 33 without loss to 58 for 4.</p>\n\n<p>The Indian batting order faced significant pressure as the pitch conditions favored bowlers who took pace off the ball. South Africa claimed three wickets in the span of just seven deliveries, effectively derailing India's progress. Shafali Verma was the first to depart after top-edging a delivery from Marizanne Kapp to short fine leg. Shortly after, Jemimah Rodrigues was dismissed after failing to ground her foot while attempting a cut shot, with wicketkeeper Yasmeen Khan breaking the stumps. Harmanpreet Kaur followed, top-edging a delivery from Sekhukhune that skidded off the surface.</p>\n\n<h2>India\u2019s struggle for a competitive total</h2>\n\n<p>Smriti Mandhana provided a steady start for India, striking six fours in her 28-ball 37. Her innings ended when she missed a delivery from Chloe Tryon that straightened and struck her pads, resulting in an lbw decision. Following the top-order collapse, Deepti Sharma and Amanjot Kaur attempted to rebuild the innings with a 49-run partnership for the fifth wicket. Deepti contributed 29 runs, while Amanjot added 23 before being bowled by Caitlin Wyngaard. Richa Ghosh provided a late spark with two sixes in her six-ball 12, but her cameo ended after a spectacular catch by South African skipper Laura Wolvaardt.</p>\n\n<h2>South Africa\u2019s successful chase</h2>\n\n<p>In the chase, South Africa reached 136 for 3 with 16 balls to spare. Skipper Laura Wolvaardt, who had struggled for runs earlier in the series, rediscovered her form with a fluent 54 off 36 balls, including five fours and two sixes. Sune Luus anchored the innings with an unbeaten 66 off 51 deliveries, hitting nine fours. The pair combined for a 96-run partnership for the second wicket, which proved decisive despite a late double-wicket effort from Deepti Sharma in the 15th over. Deepti removed both Wolvaardt and Marizanne Kapp in consecutive deliveries, but the damage had already been done.</p>\n\n<p>South Africa\u2019s performance in the final two matches showcased an improved understanding of the surface and conditions. This series victory serves as a significant result for the hosts as they prepare for next year's Women's Champions Trophy.</p>\n<p><strong>Source:</strong> <a href=\"https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31\" rel=\"nofollow noopener\" target=\"_blank\">India Today</a></p>",
+      "style_problems_left": [
+        "repeated sentence openings: ['south africa']"
+      ],
+      "has_source": true,
+      "source_url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31",
+      "source_title": "Wolvaardt, Luus dismantle India as South Africa clinch series 2-1",
+      "official_source_url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31",
+      "official_source_label": "India Today",
+      "sources": [
+        {
+          "url": "https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-3rd-t20i-series-result-wolvaardt-luus-sekhukhune-report-3072293-2026-12-31",
+          "label": "India Today"
+        }
+      ],
+      "reference_text": "South Africa dismantle India to hand Smriti Mandhana first series defeat as captain\nSouth Africa defeated India by seven wickets in the third T20I to clinch the series 2-1. Tumi Sekhukhune took 4/20 before Laura Wolvaardt and Sune Luus struck half-centuries to power the hosts to victory.\nSouth Africa served a timely reminder of their credentials ahead of next year's Women's Champions Trophy, bouncing back from an opening defeat to win the final two matches and clinch the T20I series 2-1 with a seven-wicket victory in the decider here on Wednesday.\nHaving lost the opening game, South Africa responded with a 29-run win in the second T20I before producing their most convincing performance of the series, showing a better understanding of the pitch and conditions to deliver a commanding all-round display.\nSA-W vs IND-W: Highlights | Scorecard\nAfter restricting India to an under-par 134 for 7, with Tumi Sekhukhune claiming 4/20 on a surface offering variable bounce, the hosts showed far greater intent with the bat, making light of the target despite a couple of close calls along the way.\nSouth Africa cruised to 136 for 3 in 17.2 overs, sealing the win with 16 balls to spare.\nSkipper Laura Wolvaardt, who had managed only single-digit scores in the white-ball matches until then, rediscovered her touch with two successive boundaries off Renuka Singh Thakur. She went on to score a fluent 54 off 36 balls, with five fours and two sixes, while Sune Luus anchored the chase with an unbeaten 66 off 51 deliveries, hitting nine fours.\nThe pair put on 96 runs for the second wicket.\nWolvaardt had two slices of luck, with mishits falling just short of diving Indian fielders in successive overs. However, the right-hander made the most of those reprieves, using her footwork and placement effectively to counter the bowling attack.\nLuus, meanwhile, produced an assured innings despite losing opening partner Tazmin Brits early, keeping the chase on course with a steady stream of boundaries.\nDeepti Sharma struck twice in the 15th over, removing Wolvaardt and Marizanne Kapp (0) off successive deliveries, but the double blow did little to derail South Africa's charge.\nEarlier, Deepti (29) and Amanjot Kaur (23) tried to rescue India after a top-order collapse, but their efforts were not enough to prevent the visitors from being restricted to 134 for 7.\nIndia slipped from 33 without loss to 58 for 4 as comeback pacer Sekhukhune struck a telling blow with figures of 4/20 to put the hosts firmly in control.\nDrafted into the playing XI, Sekhukhune made an immediate impact, repeatedly varying her pace to trouble the Indian batters and leave them on the back foot.\nOn a surface where taking pace off the ball proved effective, South Africa struck three times in the space of seven deliveries to derail India's innings.\nOpeners Shafali Verma (11) and skipper Smriti Mandhana gave India a steady, if not particularly brisk, start. However, with dew expected to set in during the second half, India needed a substantial total to put pressure on the hosts. The cautious approach at the start, followed by a flurry of wickets, left them struggling to get there.\nMandhana was comfortably India's best batter, striking six fours in her 28-ball 37 before missing a delivery from Chloe Tryon that straightened and struck her pads. The Indian skipper was adjudged leg-before.\nBefore Mandhana's dismissal, Shafali had fallen after top-edging a Kapp delivery to short fine leg.\nJemimah Rodrigues (6) then paid the price for a risky approach, missing a cut shot and finding herself out of the crease against Sekhukhune. Wicketkeeper Yasmeen Khan reacted quickly to break the stumps despite Rodrigues desperately trying to drag her foot back in.\nAn in-form Harmanpreet Kaur lasted just two deliveries before top-edging a Sekhukhune delivery that appeared to skid off the surface. The ball went high in the air and Yasmeen initially seemed unsure whether it was her catch, but she had enough time to get into position and complete a regulation take behind the stumps.\nDeepti and Amanjot briefly revived India's innings with a 49-run partnership for the fifth wicket before South Africa struck again to break the stand. Amanjot was bowled by Caitlin Wyngaard, while Deepti was beaten by Sekhukhune's clever change of pace.\nRicha Ghosh provided a late spark with two sixes in her six-ball 12 but was dismissed after a spectacular catch by South African skipper Wolvaardt.",
+      "format_used": "comparison analysis",
+      "source_word_count": 736,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: [\"repeated sentence openings: ['south africa']\"]",
+      "copied sentence structure from source (4 sentences)"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-30T20:34:41.584812+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 13,
+      "topic": "The horror film 'Werwulf' is going viral for causing viewers to walk out of theaters, sparking massive online curiosity about its streaming release date.",
+      "category": "Entertainment",
+      "platform": "general",
+      "discover_angle": "The 'walk-out' phenomenon creates a strong curiosity gap. Indian audiences are highly engaged with viral international horror trends and streaming availability, making this a high-CTR topic for movie buffs.",
+      "primary_keyword": "Werwulf movie streaming release date",
+      "secondary_keywords": [
+        "Werwulf film review",
+        "is Werwulf scary",
+        "watch Werwulf online",
+        "viral horror movies 2026"
+      ],
+      "labels": [
+        "Entertainment",
+        "Movies",
+        "Streaming"
+      ],
+      "key_facts": [
+        "The film has gained notoriety for being 'disturbing' enough to cause audience walk-outs during screenings.",
+        "Social media buzz is driving high search volume for the film's plot and intensity.",
+        "Viewers are actively searching for official streaming platforms to watch the film from home."
+      ],
+      "source_title": "When will \u2018Werwulf\u2019 be streaming? How to watch the \u2018disturbing\u2019 film that has viewers walking out",
+      "source_url": "https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html",
+      "fingerprint": "c5c860f61990c466",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Werwulf Streaming Release: When to Watch the Film Causing Walkouts",
+      "slug": "werwulf-movie-streaming-release-date",
+      "search_description": "Robert Eggers' new horror film Werwulf is causing theater walkouts. Find out when you can watch the movie on VOD and Peacock after its theatrical run.",
+      "image_prompt": "A cinematic shot inside a dark, empty movie theater with a single spotlight shining on a large, glowing cinema screen displaying the title Werwulf in a sharp, gothic font. The atmosphere is moody and tense, with deep shadows and high contrast lighting. The theater seating is velvet and worn. Photorealistic, 8k resolution, dramatic film noir style, professional photography, no people, no text on the screen other than the movie title.",
+      "image_alt": "The title Werwulf displayed on a movie theater screen in a dark room.",
+      "html_body": "<p>The gothic horror film Werwulf, directed by Robert Eggers, has generated significant audience reaction following its wide release in U.S. theaters on December 25, 2026. Reports indicate that some viewers have walked out of screenings, while audience members on Rotten Tomatoes have described the experience as extremely dark, abhorrent, and painful to watch. One moviegoer noted that the film left them feeling as though they required a shower and a priest. Set in 14th-century England, the story follows a protagonist known as Man, played by Aaron Taylor-Johnson, who attempts to protect his family from a deranged beast. The cast also features Willem Dafoe, Lily-Rose Depp, and Ralph Ineson, with the screenplay co-written by Eggers and Icelandic writer Sj\u00f3n.</p>\n<p>Currently, Werwulf remains exclusive to theatrical exhibition. The film is expected to maintain its run in cinemas until approximately mid-January 2027, with showtimes currently accessible through Fandango. As of now, there are no options to watch the film on streaming platforms or through home media services.</p>\n<p>The transition to home viewing will follow the established distribution path for Focus Features, which is a subsidiary of Universal Studios. Industry expectations suggest that the film will first move to video-on-demand platforms for purchase or rental by mid-to-late January 2027. This timeline is based on the typical three-to-five-week theatrical window observed for other Focus Features releases. Following the digital rental and purchase phase, the film is expected to arrive on Peacock, the streaming service owned by Universal.</p>\n<p>While an official streaming date has not been confirmed, projections based on past releases indicate a potential arrival on Peacock between late February and late March 2027. This window remains speculative, as Universal has not maintained a consistent strategy for home media transitions. For instance, while some titles arrive on streaming platforms two months after their theatrical debut, others have taken as long as three months. Because Werwulf is currently performing with higher theatrical attendance than some previous titles, such as Sense and Sensibility, the wait for a streaming release could extend toward the latter end of that projection.</p>\n<p>Peacock currently operates two subscription tiers: a Premium plan with advertisements for $12.99 per month and a Premium Plus ad-free plan for $19.99 per month. Annual plans are also available at a reduced rate, offering 12 months for the price of 10, priced at $129.99 with ads or $199.99 without. Additionally, the Premium Plus tier can be accessed via Prime Video, which provides a seven-day free trial not available through direct subscriptions on the Peacock platform.</p>\n<p><strong>Source:</strong> <a href=\"https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html\" rel=\"nofollow noopener\" target=\"_blank\">yahoo.com</a></p>",
+      "style_problems_left": [
+        "stock phrase: additionally,"
+      ],
+      "has_source": true,
+      "source_url": "https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html",
+      "source_title": "When will \u2018Werwulf\u2019 be streaming? How to watch the \u2018disturbing\u2019 film that has viewers walking out",
+      "official_source_url": "https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html",
+      "official_source_label": "yahoo.com",
+      "sources": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html",
+          "label": "yahoo.com"
+        }
+      ],
+      "reference_text": "Are you brave enough to see Werwulf in theaters? This latest gothic horror film from director Robert Eggers (known for his disturbing takes on folk horror in Nosferatu, The Witch, and The Lighthouse) has gained a reputation as one of the darkest, most disturbing films of the year. Don't take your mom to this one!\nDirected by Eggers, who also co-wrote the script with Icelandic writer Sj\u00f3n (who also collaborated with Eggers on The Northman) Werwulf stars Aaron Taylor-Johnson as the protagonist, known simply as \"Man.\" This man, living in a bleak town in 14th-century England, must do everything he can to protect his family when a deranged beast starts haunting the neighborhood.\nAlso starring Willem Dafoe, Lily-Rose Depp, and Ralph Ineson, Werwulf is said to be Eggers' darkest film to date. Reviews from audience members on Rotten Tomatoes describe it as \"extremely dark and disturbing,\" \"abhorrent\" and \"vile,\" and \"painful to watch.\"\n\"After watching this movie, I felt like I needed a shower and a priest,\" wrote one movie goer.\nAccording to a report from Page Six, some particularly disturbed viewers are even walking out of screenings. If you'd rather wait to watch this one from the safety of your couch, we don't blame you. Read on to find out what we know about when and where Werwulf will be available on streaming.\nHow to watch Robert Eggers' Werwulf movie:\nThe Werwulf movie is only be available to watch in a movie theater right now. The film opened wide in U.S. theaters on Friday, December 25, and will likely be in theaters until around mid-January. You can find a showing near you via Fandango.\nWhere will the Werwulf movie be available to stream?\nWerwulf is not streaming online right now, and is currently only in theaters. The first place you'll be able to \"stream\" Werwulf will be buying or renting the film on digital, which will likely be around mid-to-late January 2027. Werwulf is being distributed by Focus Features in the U.S., and most Focus Features films hit VOD after about three to five weeks in theaters.\nAfter the film releases on video-on-demand to buy or rent, you will eventually see Werwulf streaming on Peacock, because Focus Features is a subsidiary of Universal Studios, and almost all Universal movies go to the Universal-owned streaming platform, Peacock.\nPeacock currently offers two subscription types: Premium with ads and Premium Plus ad-free. Peacock Premium costs $12.99/month, while Premium Plus costs $19.99/month.\nYou can save a bit by subscribing to one of Peacock's annual plans, which give you 12 months for the price of 10. These cost either $129.99 with ads or $199.99 without ads.\nPeacock Premium Plus is also available to subscribe to via Prime Video with a seven-day free trial that you can't get by subscribing directly on Peacock.\nWhen will Werwulf be on streaming on Peacock?\nYou might see Werwulf streaming on Peacock around late February 2027 or March 2027.\nWerwulf is not yet streaming on Peacock. Right now, the movie is only in theaters. That said, we do expect to see Werwulf streaming on Peacock eventually, but we're not sure when. Another Focus Features release, Sense and Sensibility, was released on digital after about two-and-a-half weeks in theaters, and began streaming on Peacock about two months after opening in theaters.\nIf Werwulf follows a similar release pattern, you might see the movie on digital by mid-January 2027, and streaming on Peacock around late February 2027. That said, other Focus Feature films have taken three months to stream on Peacock, and Werwulf is proving to be more popular in theaters than Sense and Sensibility, so you may have to wait until late March 2027.\nThis is all speculation. Universal has not had a consistent release strategy for home media. If you want to watch Werwulf movie right away, you can watch the movie in theaters.",
+      "format_used": "straight news brief",
+      "source_word_count": 645,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short",
+      "unresolved style problems: ['stock phrase: additionally,']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-30T20:34:51.577303+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 5,
+      "topic": "Jakarta New Year's Eve 2027 Traffic Management and Road Closures in Sudirman-Thamrin",
       "category": "India",
       "platform": "general",
-      "discover_angle": "Most drivers are unaware of these specific traffic violations that can lead to heavy fines. This list serves as a practical guide for commuters to avoid unexpected penalties while navigating Delhi roads.",
-      "primary_keyword": "Delhi traffic challan rules",
+      "discover_angle": "With New Year's Eve approaching, Indian travelers and expatriates in major metros look for travel advisories and crowd management updates. This story provides high-utility, actionable information for those planning celebrations in major urban hubs, mirroring the high interest in traffic and public safety updates.",
+      "primary_keyword": "New Year 2027 traffic updates",
       "secondary_keywords": [
-        "traffic fines in Delhi",
-        "lesser-known traffic offences India",
-        "Delhi traffic police challan list",
-        "emergency vehicle traffic rules"
+        "Sudirman-Thamrin road closure",
+        "Jakarta New Year celebration 2027",
+        "New Year eve traffic management",
+        "public transport New Year 2027"
       ],
       "labels": [
         "India",
-        "Traffic Rules",
-        "Public Awareness"
+        "Travel Advisory",
+        "Public Safety"
       ],
       "key_facts": [
-        "Smoking while driving or on duty is a punishable traffic offence in Delhi.",
-        "Using unauthorised sirens or modifying vehicles into 'jugaad' setups attracts strict penalties.",
-        "Refusing to provide a clear path for emergency vehicles like ambulances is a major violation under current traffic laws."
+        "Authorities have announced comprehensive traffic engineering plans for the Sudirman-Thamrin corridor.",
+        "Road closures and diversions are scheduled to manage the massive crowds expected for the 2027 New Year's Eve festivities.",
+        "The plan aims to ensure public safety and minimize congestion in the heart of the city during the countdown."
       ],
-      "source_title": "Jugaad vehicles, smoking on duty and refusing to make way for emergency vehicles: Delhi's lesser-known traffic challans",
-      "source_url": "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
-      "fingerprint": "a65f1f7ff3912274",
-      "category_fallback": false
+      "source_title": "Malam Tahun Baru Jakarta Meriah, Bundaran HI Gratis Drone dan Kembang Api",
+      "source_url": "https://journalarta.com/news/2026/12/31/malam-tahun-baru-jakarta-bundaran-hi/",
+      "fingerprint": "99c11da4c00a094c",
+      "category_fallback": true
     },
     "article": {
-      "title": "Smoking on Duty and Jugaad Vehicles: Delhi's Lesser-Known Traffic Fines",
-      "slug": "delhi-traffic-police-lesser-known-challans",
-      "search_description": "Delhi Traffic Police data reveals enforcement trends for lesser-known violations, including 732 fines for jugaad vehicles and 673 for smoking on duty.",
-      "image_prompt": "A busy Delhi street intersection during the day, showing a traffic police officer in a khaki uniform standing near a road sign. The background includes typical city traffic, auto-rickshaws, and cars in a realistic urban setting. Natural daylight, high-resolution, cinematic depth of field, professional photography style capturing the atmosphere of a metropolitan traffic enforcement scene in India.",
-      "image_alt": "A Delhi traffic police officer on duty at a busy city intersection.",
-      "html_body": "<p>Delhi Traffic Police enforcement extends beyond familiar violations like speeding and red-light jumping, covering specific offences such as operating modified carriers, driver misconduct, and failing to clear paths for emergency\n<p><strong>Source:</strong> <a href=\"https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html\" rel=\"nofollow noopener\" target=\"_blank\">Hindustan Times</a></p>",
+      "title": "Jakarta New Year's Eve: Sudirman-Thamrin Road Closures and Rp1 Transit",
+      "slug": "jakarta-new-year-2027-traffic-closures",
+      "search_description": "Jakarta will implement road closures on Sudirman-Thamrin for New Year's Eve 2027. Enjoy Rp1 public transport fares and free festivities at Bundaran HI.",
+      "image_prompt": "A wide-angle, cinematic evening shot of the iconic Bundaran HI roundabout in Jakarta during a festive night. The street is cordoned off with safety barriers, with visible festive light installations and a stage setup. In the background, modern skyscrapers are illuminated against a dark sky. The scene is captured with realistic street lighting, wet road reflections, and a sense of orderly crowd management preparations for a major public event.",
+      "image_alt": "The Bundaran HI roundabout in Jakarta prepared for New Year 2027 festivities with road closures.",
+      "html_body": "<p>The Jakarta provincial government will host its official New Year's Eve celebration, titled \"Malam Tahun Baru Jakarta: Satu Kota, Seribu Cerita,\" at the Bundaran HI area on Thursday, December 31, 2026. The festivities are scheduled to run from 18:30 WIB until approximately 00:30 WIB on January 1, 2027. Members of the public can enter the event area without a ticket to view scheduled performances, which include drone displays, light shows, video mapping, and live music, culminating in a fireworks show at the turn of the year.</p>\n<p>To accommodate the celebration, the Jakarta Transportation Agency (Dishub DKI Jakarta) has organized a two-phase traffic management plan. The first phase, involving the redirection of traffic flow, commences at 15:00 WIB on December 31. The second phase, which designates the Jalan Jenderal Sudirman to MH Thamrin corridor as a Car Free Night (CFN) zone, begins at 17:00 WIB. In addition to the CFN, 30 situational road closure points will be implemented throughout the city. These traffic restrictions are expected to remain in effect until 01:00 WIB on January 1, 2027, and officials have advised commuters to seek alternative routes before the afternoon closures begin.</p>\n<p>For attendees arriving by private vehicle, the city has designated several official parking areas. Available locations include the Monas complex, IRTI, Gambir Station, Lapangan Banteng, and the vicinity of the Istiqlal Mosque. Additional parking capacity is provided at the Kantor Pos Indonesia, Gedung Pertamina, Galeri Nasional, and Gedung Sapta Pesona. Local authorities suggest that visitors utilize these parking sites and complete their journey to the Bundaran HI ring via public transport or on foot to minimize traffic density.</p>\n<p>Public transportation systems, specifically MRT Jakarta, LRT Jakarta, Transjabodetabek, and Mikrotrans, will facilitate transit to the event with a special fare of Rp1. This promotional rate is valid for two days, covering both December 31, 2026, and January 1, 2027. Security for the holiday period is managed under the Operasi Lilin Jaya 2026, which involves the deployment of 3,267 joint personnel. This security operation remains active from December 23, 2026, until January 3, 2027.</p>\n<p>Weather conditions remain a point of focus for the holiday period, as Jakarta is currently under a \"waspada\" (alert) status regarding potential heavy rain and strong winds for December 31 and January 1. While three provinces, Aceh, East Java, and Maluku, are under the higher \"awas\" (warning) level for the same dates, the regional government is continuing weather modification operations. According to the Deputy Governor, government monitoring of BMKG forecasts indicates that conditions are expected to remain clear through January 4. For those attending the Bundaran HI event, authorities recommend carrying rain gear as a precaution.</p>\n<p><strong>Source:</strong> <a href=\"https://journalarta.com/news/2026/12/31/malam-tahun-baru-jakarta-bundaran-hi/\" rel=\"nofollow noopener\" target=\"_blank\">journalarta.com</a></p>",
       "style_problems_left": [],
       "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
-      "source_title": "Jugaad vehicles, smoking on duty and refusing to make way for emergency vehicles: Delhi's lesser-known traffic challans",
-      "official_source_url": "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
-      "official_source_label": "Hindustan Times",
+      "source_url": "https://journalarta.com/news/2026/12/31/malam-tahun-baru-jakarta-bundaran-hi/",
+      "source_title": "Malam Tahun Baru Jakarta Meriah, Bundaran HI Gratis Drone dan Kembang Api",
+      "official_source_url": "https://journalarta.com/news/2026/12/31/malam-tahun-baru-jakarta-bundaran-hi/",
+      "official_source_label": "journalarta.com",
       "sources": [
         {
-          "url": "https://www.hindustantimes.com/india-news/jugaad-vehicles-smoking-on-duty-and-refusing-to-make-way-for-emergency-vehicles-delhis-lesser-known-traffic-challans-101798595792887.html",
-          "label": "Hindustan Times"
+          "url": "https://journalarta.com/news/2026/12/31/malam-tahun-baru-jakarta-bundaran-hi/",
+          "label": "journalarta.com"
         }
       ],
-      "reference_text": "Hemani Bhandari is a Special Correspondent with Hindustan Times in New Delhi, where she reports on crime, policing, governance and social issues. With over a decade of experience in journalism, she specialises in combining on-ground reporting with evidence-based storytelling to examine the human impact of public policy, law enforcement and urban governance. Over the years, she has reported extensively on major developments in the capital, including crime investigations, civic challenges, protests, and issues affecting vulnerable communities. As a Special Correspondent, she focuses on producing exclusive investigations, enterprise stories and long-form features that go beyond daily news cycles. She has a keen interest in using public records, official data and field reporting to uncover systemic issues and present complex subjects in an accessible manner. A graduate of the Asian College of Journalism, Hemani believes in rigorous, ethical and evidence-based reporting. She is passionate about investigative journalism and continuously seeks to expand her skills in data journalism, open-source investigations and digital reporting techniques.\nJugaad vehicles, smoking on duty and refusing to make way for emergency vehicles: Delhi's lesser-known traffic challans\nThe list of lesser-known offences also includes overcharging by auto-rickshaw and taxi drivers, as well as unauthorised use of sirens.\nPlying an improvised 'jugaad' vehicle, smoking while on duty as a commercial driver or conductor, or failing to give way to an emergency vehicle may not feature among the most commonly reported traffic violations in Delhi, but they all figure in the traffic police's prosecution data.\nThe data, maintained by the Traffic Police and seen by HT, shows that 732 prosecutions were recorded for plying jugaad vehicles till November 30 this year, while 673 drivers and conductors were prosecuted for smoking.\nTo be sure, jugaad vehicles are improvised vehicles. For instance, turning a pedal rickshaw into a good carrier counts as jugaad.\nAccording to the data, the number of cases involving jugaad vehicles declined from 860 in 2025 to 732 in 2026. Central Range accounted for the highest number of prosecutions at 589, followed by Eastern Range with 126.\nProsecutions for smoking by drivers and conductors also fell, from 913 in 2025 to 673 this year. Northern Range recorded 172 cases, the highest among the six traffic ranges.\nThe list of lesser-known offences also includes overcharging by auto-rickshaw and taxi drivers, failing to give way to emergency vehicles, and unauthorised use of sirens.\nFor commuters travelling by auto-rickshaws and taxis, the data recorded eight prosecutions for overcharging, unchanged from the previous year. Meanwhile, 13 motorists were prosecuted for failing to give way to emergency vehicles, compared with 19 in 2025.\n\"The numbers are low because people barely ever report being overcharged by vehicles and staff on the ground is not sensitised enough to prioritise such violations\", a traffic police officer said.\nSome other entries in the list are equally specific. Nine prosecutions were recorded against vehicles causing undue or alarming noise while in motion, compared with five last year. Another 188 prosecutions were recorded for playing loud music, down from 214 in 2025.\nTouting, or illegally soliciting passengers, saw a considerable increase, with prosecutions rising from 182 last year to 759 this year. New Delhi Range alone accounted for 720 cases, compared with 146 in 2025.\nThe police also issued 68 challans for unauthorised use of sirens, down from 92 last year. The use of coloured lights on motor vehicles, however, resulted in 425 prosecutions, compared with 370 in 2025.\nTrucks carrying sand or dust without covering their loads accounted for 1,478 prosecutions, against 1,354 last year. Seven cases were recorded for carrying animals in goods vehicles.\nThe figures also show 4,986 prosecutions for misbehaviour with police personnel, up from 3,401 in 2025.\nWhile these categories account for relatively smaller numbers compared with more significant traffic violations, the figures give insight into the variety of offences recorded by the Delhi Traffic Police.",
-      "format_used": "straight news brief",
-      "source_word_count": 640,
+      "reference_text": "JAKARTA, JOURNALARTA.COM \u2013 Perayaan malam tahun baru di Bundaran HI Jakarta menutup akses kendaraan di Jalan Jenderal Sudirman sampai MH Thamrin mulai pukul 17.00 WIB. Warga bisa masuk tanpa tiket.\nPemprov DKI Jakarta mengusung tajuk Malam Tahun Baru Jakarta: Satu Kota, Seribu Cerita pada Kamis, 31 Desember 2026. Acara pusat di Jakarta Pusat ini berlangsung dari pukul 18.30 WIB sampai sekitar 00.30 WIB.\nPertunjukan drone, light show, video mapping, dan musik live mengisi panggung utama sepanjang malam. Kembang api ikut menyala tepat saat tahun berganti ke 2027.\nRekayasa lalu lintas dan penutupan 30 titik malam tahun baru\nJalan Jenderal Sudirman sampai MH Thamrin menjadi area Car Free Night atau CFN, yakni kawasan bebas kendaraan bermotor selama perayaan. Penutupan berlaku sampai acara selesai.\nKawasan lain ikut diatur ketat. Sebanyak 30 titik penutupan situasional disiapkan sejak Kamis pukul 17.00 WIB sampai Jumat, 1 Januari 2027 pukul 01.00 WIB.\nKepala Dishub DKI Jakarta Budi Awaludin menjelaskan rekayasa lalu lintas berjalan dalam dua tahap. Tahap pertama pengalihan arus dimulai pukul 15.00 WIB, lalu tahap kedua penutupan situasional berlaku pukul 17.00 WIB.\nWarga yang masih melintas di sekitar Sudirman-Thamrin perlu berangkat lebih awal. Jalur alternatif sebaiknya dicari sebelum sore tiba.\n| Jadwal | Kegiatan atau Aturan | Keterangan | \n|---|---|---|\n| 15.00 WIB, 31 Des 2026 | Pengalihan arus tahap pertama | Dishub DKI Jakarta | \n| 17.00 WIB, 31 Des 2026 | CFN Sudirman-Thamrin dan 30 titik situasional | Hingga acara selesai / 01.00 WIB | \n| 18.30-00.30 WIB | Malam Tahun Baru Jakarta di Bundaran HI | Gratis tanpa tiket | \n| 31 Des 2026-1 Jan 2027 | Tarif khusus angkutan umum Rp1 | MRT, LRT, Transjabodetabek, Mikrotrans | \n| 23 Des 2026-3 Jan 2027 | Operasi Lilin Jaya 2026 | 3.267 personel gabungan | \nKantong parkir Monas, tarif Rp1, dan pengamanan\nPengendara kendaraan pribadi tetap punya pilihan parkir resmi. Kawasan Monas menampung kendaraan di IRTI, Stasiun Gambir, Lapangan Banteng, serta Masjid Istiqlal.\nEmpat titik lain berada di Kantor Pos Indonesia, Gedung Pertamina, Galeri Nasional, dan Gedung Sapta Pesona. Dari sana, jalan kaki atau naik angkutan umum jauh lebih praktis ketimbang memaksa masuk ke ring Bundaran HI.\nAngkutan umum menjadi pilihan utama warga malam ini. Tarifnya cuma Rp1. Promo khusus ini berlaku dua hari, yaitu pada 31 Desember 2026 dan 1 Januari 2027.\nTarif Rp1 mencakup MRT Jakarta, LRT Jakarta, Transjabodetabek, dan Mikrotrans. Kebijakan dua hari ini memudahkan mobilitas warga menuju pusat perayaan tanpa membawa mobil pribadi.\nPolda Metro Jaya turut mengerahkan 3.267 personel gabungan untuk menjaga ketertiban Natal 2026 dan Tahun Baru 2027. Pengamanan berjalan melalui Operasi Lilin Jaya 2026 dari 23 Desember 2026 sampai 3 Januari 2027.\nPeringatan cuaca waspada Jakarta dan awas tiga provinsi\nRisiko hujan lebat disertai angin kencang dan gelombang tinggi muncul di sejumlah wilayah Indonesia menjelang Tahun Baru 2027. Pada 31 Desember 2026 dan 1 Januari 2027, Jakarta masuk level waspada.\nTiga provinsi mencatat peringatan lebih tinggi. Aceh, Jawa Timur, dan Maluku berada di level tertinggi awas untuk dua tanggal yang sama.\nOperasi Modifikasi Cuaca dilanjutkan demi mendukung kelancaran aktivitas warga saat pergantian tahun. Wakil Gubernur menyampaikan prakiraan BMKG yang dipantau pemerintah daerah menunjukkan cuaca diharapkan cerah sampai 4 Januari.\nBMKG Denpasar ikut mengeluarkan prakiraan bagi Pulau Bali. Sebagian besar wilayah Bali berawan dengan hujan ringan dan potensi hujan sedang sampai lebat pada 31 Desember 2026.\nHujan ringan sampai sedang diperkirakan tersebar di Bali bagian barat, tengah, selatan, dan timur pada malam pergantian tahun. Di Jakarta, warga yang menuju Bundaran HI disarankan membawa payung lipat atau jas hujan tipis serta naik angkutan umum bertarif Rp1 lebih awal.",
+      "format_used": "source-matched structure",
+      "source_word_count": 590,
       "summary_label": "",
       "editorial_review_required": true
     },
     "reasons": [
       "article too short"
     ],
-    "attempts": 1,
-    "saved_at": "2026-12-30T02:32:42.247697+00:00",
-    "next_retry_at": "2026-12-30T20:32:07.564870+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 3,
-      "topic": "Maldivian President's aide denied entry into India at Chennai airport: MEA examines incident",
-      "category": "India",
-      "platform": "general",
-      "discover_angle": "The diplomatic tension between India and the Maldives remains a high-interest topic for Indian readers. This incident involving a high-level official being intercepted at a major Indian airport creates significant curiosity regarding bilateral relations and immigration protocols.",
-      "primary_keyword": "Maldivian president aide denied entry India",
-      "secondary_keywords": [
-        "India Maldives relations",
-        "Chennai airport immigration news",
-        "MEA statement Maldives",
-        "Latheef Chennai airport incident"
-      ],
-      "labels": [
-        "India",
-        "Diplomacy",
-        "Current Affairs"
-      ],
-      "key_facts": [
-        "A top aide to the Maldivian President was denied entry into India upon arrival in Chennai.",
-        "The official had arrived in Chennai from Sri Lanka for a private family trip.",
-        "The Ministry of External Affairs (MEA) has confirmed they are currently examining the matter."
-      ],
-      "source_title": "Maldivian president's aide claims denial of entry into India during private family trip; MEA says examining matter",
-      "source_url": "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-      "fingerprint": "7887ec339b8186a8",
-      "category_fallback": false
-    },
-    "article": {
-      "title": "Maldivian President's aide denied entry at Chennai airport by India",
-      "slug": "maldivian-president-aide-denied-entry-india",
-      "search_description": "Indian immigration authorities denied entry to a senior aide of Maldivian President Mohamed Muizzu at Chennai airport. The MEA is examining the incident.",
-      "image_prompt": "A professional, cinematic shot of the arrival terminal at Chennai International Airport, focusing on the glass facade and signage at dusk. The lighting is cool, with soft blue tones reflecting off the glass, capturing a busy international transit atmosphere. A sense of official oversight is conveyed through the architectural lines and modern airport infrastructure. The composition is wide, emphasizing the scale of the facility, with a clean, high-end editorial aesthetic suitable for a global news report.",
-      "image_alt": "The exterior of Chennai International Airport terminal building at dusk.",
-      "html_body": "<p>Mohamed\u202fIkram\u202fAbdul\u202fLatheef, the Under\u2011Secretary for Strategic Communications in the office of Maldivian President Mohamed\u202fMuizzu, was turned away at Chennai airport on Sunday after arriving from Sri\u202fLanka on a private family trip. The incident, which saw him held for six hours before being sent back to the Maldives, has drawn comments from India\u2019s Ministry of External Affairs (MEA) and revived speculation about the state of India\u2011Maldives diplomatic ties.</p>\n\n<h2>Immigration Interception and Detention at Chennai Airport</h2>\n<p>According to a report by PTI that cited local media, Indian immigration officials stopped Latheef upon his arrival and refused him entry. The officials questioned him about his role in the Maldivian administration, his prior employment and his view on a separate child\u2011abuse case involving another Maldivian diplomat. Latheef said he was escorted to a separate room, asked to hand over his mobile phone and held for six hours before being allowed to depart for the Maldives.</p>\n<p>Latheef\u2019s own statement described the trip as his first visit to India and emphasized that \u201cthroughout my career in media and politics, I have never acted against India or any other country.\u201d He did not disclose the exact visa category he held, but an Indian government source quoted by PTI suggested that an \u201cincorrect visa\u201d may have been the reason for the denial.</p>\n\n<h2>MEA\u2019s Official Position</h2>\n<p>MEA spokesperson Randhir\u202fJaiswal told reporters on Tuesday that the Indian government is \u201cexamining the matter.\u201d He did not elaborate on the specific immigration provisions that might have been breached, nor did he confirm whether the visa issue was the sole factor. The ministry\u2019s brief comment leaves open the possibility of further diplomatic engagement to resolve the episode.</p>\n\n<h2>Context of Recent India\u2011Maldives Diplomatic Strains</h2>\n<p>The episode occurs against a backdrop of renewed tension between New Delhi and Mal\u00e9. In early 2024, President Muizzu publicly called for the withdrawal of Indian troops stationed in the Maldives to operate aviation platforms, a demand that strained bilateral relations. After weeks of diplomatic dialogue, the two sides reached an agreement that allowed the Indian contingent to remain under revised terms.</p>\n<p>Later that year, President Muizzu visited New Delhi twice \u2013 first in June to attend Prime Minister Narendra\u202fModi\u2019s swearing\u2011in ceremony, and again in October for a state visit aimed at stabilising ties. Those trips were portrayed as confidence\u2011building measures, yet reports in Maldivian media have surfaced alleging that the president instructed all ministries, except foreign affairs and defence, to cease direct communication with the Indian High Commission in Male. The President\u2019s Office denied those claims when they first appeared, but the story resurfaced after Latheef\u2019s detention.</p>\n\n<h2>Practical Implications for Diplomatic and Official Travel</h2>\n<p>While immigration rules apply uniformly to all foreign nationals, the handling of a senior Maldivian official can have diplomatic reverberations. Officials travelling on official business typically secure diplomatic or official visas that grant broader entry privileges. If Latheef entered on a tourist visa, as the source\u2019s suggestion of an \u201cincorrect visa\u201d implies, the denial would be consistent with standard immigration practice, though the six\u2011hour questioning indicates heightened scrutiny.</p>\n<p>For governments, the incident underscores the importance of clear coordination between foreign ministries and immigration authorities when senior officials travel. Misaligned visa categories can lead to delays, public embarrassment and, as in this case, media speculation that may affect broader bilateral relations.</p>\n\n<h2>Reactions Within the Maldives</h2>\n<p>Latheef\u2019s account, released through a statement on Tuesday, has been covered by local Maldivian outlets and amplified by PTI. The narrative of being \u201cquestioned about my position and a child\u2011abuse case\u201d adds a personal dimension to the diplomatic discourse, suggesting that immigration officials were not only verifying documentation but also probing political sensitivities.</p>\n<p>Meanwhile, the alleged directive from President Muizzu to limit contact with the Indian High Commission, though previously rejected, has re\u2011entered public discussion. If true, such a move could complicate routine diplomatic channels, making incidents like Latheef\u2019s detention more likely to be interpreted through a political lens rather than a purely administrative one.</p>\n\n<h2>Outlook for India\u2011Maldives Relations</h2>\n<p>Both governments have signalled a willingness to address the matter. The MEA\u2019s statement that the issue is under examination suggests that Indian authorities may review the visa documentation and the procedural handling of the case. For the Maldives, ensuring that senior officials travel on appropriate visas could prevent similar occurrences.</p>\n<p>Given the recent high\u2011level visits and the negotiated settlement over Indian troops, both sides have an incentive to keep the broader relationship stable. However, the episode illustrates how routine immigration processes can become flashpoints when they intersect with sensitive diplomatic contexts.</p>\n<p><strong>Source:</strong> <a href=\"https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html\" rel=\"nofollow noopener\" target=\"_blank\">Hindustan Times</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-      "source_title": "Maldivian president's aide claims denial of entry into India during private family trip; MEA says examining matter",
-      "official_source_url": "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-      "official_source_label": "Hindustan Times",
-      "sources": [
-        {
-          "url": "https://www.hindustantimes.com/india-news/maldivian-presidents-aide-claims-denial-of-entry-into-india-during-private-family-trip-mea-says-examining-matter-101798592124145.html",
-          "label": "Hindustan Times"
-        }
-      ],
-      "reference_text": "Follow the latest breaking news, major developments and agenda-setting stories from India and around the world with the newsdesk at Hindustan Times. Operating round the clock, the desk brings together experienced editors, reporters and correspondents to deliver fast, accurate and contextual reporting across subjects that influence public policy, governance, business, society and international affairs. The HT News Desk covers politics, elections, government policies, the economy, business and markets, science and technology, the environment, law and order, infrastructure, education, climate issues and geopolitics, while closely tracking developments across states, institutions and global capitals. The team also leads coverage of major breaking news events, policy announcements, court proceedings, natural disasters, public emergencies and significant international developments. Reports published by the newsdesk are based on information gathered from reporters on the ground, official statements, government agencies, court records, regulatory filings, recognised institutions and other authoritative sources. Stories undergo editorial scrutiny and verification processes to ensure accuracy, fairness and relevance, and are updated as events evolve and additional information becomes available. Whether covering a key political decision in New Delhi, an economic policy shift affecting millions, a landmark court ruling or a major global event, the HT News Desk aims to provide readers with reliable, fact-based journalism that delivers not only the latest developments but also the context and analysis needed to understand their wider implications.\nMaldivian president's aide claims denial of entry into India during private family trip; MEA says examining matter\nLatheef arrived in Chennai from Sri Lanka on Sunday. However, Indian immigration authorities reportedly intercepted him and refused him entry.\nMinistry of External Affairs spokesperson Randhir Jaiswal said on Tuesday that the Indian government was examining the matter after a senior official in Maldivian President Mohamed Muizzu\u2019s office reportedly claimed to have been stopped from entering India during a private family trip and sent back to the Maldives following questioning by immigration officials at Chennai.\nMohamed Ikram Abdul Latheef, Under Secretary for Strategic Communications at the President's Office, arrived in Chennai from Sri Lanka on Sunday. However, Indian immigration authorities allegedly intercepted him and refused him entry, news agency PTI reported, citing local media reports.\nThe reason behind the decision remains unclear. However, an Indian government source as quoted by news agency PTI suggested that Latheef may have attempted to enter India using an incorrect visa.\nMaldivian official recounts questioning at Chennai airport\nIn a statement issued on Tuesday, Latheef said he had travelled to Chennai with his family for a holiday on Sunday. He described it as his first visit to India and said immigration officials questioned him upon arrival.\nOfficials reportedly asked him three questions concerning his position in the Maldivian administration, his previous employment and his opinion on another Maldivian diplomat arrested in a child abuse case.\nLatheef said he was subsequently taken to a separate room for further questioning, during which he was asked to hand over his phone to the immigration authorities.\nAfter being detained for six hours, he was eventually permitted to leave India and return to the Maldives.\n\"Throughout my career in media and politics, I have never acted against India or any other country through my media or political activities, nor have I participated in any such activities undertaken by others,\" he said.\nReports of Muizzu restricting contact with Indian High Commission\nThe incident comes amid reports in Maldivian media that President Muizzu has instructed government ministries to stop communicating directly with the Indian High Commission in Male.\nAccording to a Maldivian news website, as quoted by news agency PTI, Muizzu conveyed the directive to the cabinet communication group on Saturday. The reported instruction applies to all ministries except the foreign affairs and defence ministries.\nThe President's Office had rejected similar reports last week. However, the claims have resurfaced.\nIndia-Maldives ties improved after 2024 tensions\nRelations between India and the Maldives deteriorated in the early months of 2024 after Muizzu called for the withdrawal of Indian military personnel stationed in the country to operate aviation platforms.\nThe two sides subsequently reached an agreement on the issue. Muizzu later visited New Delhi in June 2024 to attend the swearing-in ceremony of Prime Minister Narendra Modi.\nHe also undertook a state visit to the Indian capital in October 2024, as both countries worked towards stabilising bilateral relations.",
-      "format_used": "narrative paragraphs",
-      "source_word_count": 712,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "generic heading: ['Practical Implications for Diplomatic and Official Travel']"
-    ],
     "attempts": 0,
-    "saved_at": "2026-12-30T02:32:50.851518+00:00"
+    "saved_at": "2026-12-30T20:35:00.814719+00:00"
   }
 ]
