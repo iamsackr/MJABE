@@ -2,67 +2,6 @@
   {
     "plan": {
       "chosen_index": 3,
-      "topic": "Xiaomi 18 Pro may be the first non-Pixel Android phone to get Google\u2019s AI notification summary feature ahead of its India launch",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "AI\u2011powered notification summaries on a non\u2011Pixel phone is a first for Indian users \u2013 the buzz around Google\u2019s new AI feature combined with a high\u2011profile Xiaomi launch makes it a must\u2011click for anyone wanting the latest AI\u2011driven smartphone experience",
-      "primary_keyword": "Xiaomi 18 Pro AI notification summary",
-      "secondary_keywords": [
-        "Xiaomi 18 Pro launch date",
-        "Google AI notification summaries",
-        "non-Pixel AI feature",
-        "Android AI updates 2026"
-      ],
-      "labels": [
-        "Tech",
-        "AI",
-        "Smartphone Launch"
-      ],
-      "key_facts": [
-        "Xiaomi 18 Pro may be the first non\u2011Pixel phone with Google\u2019s AI notification summary feature",
-        "The AI summary feature is unconfirmed and could miss the scheduled India launch on Jan\u202f7,\u202f2027",
-        "Google\u2019s AI summaries turn lengthy notifications into concise, AI\u2011generated digests, boosting user productivity"
-      ],
-      "source_title": "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
-      "source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
-      "fingerprint": "ab81ecd0be95d225",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Xiaomi 18 Pro may be first non-Pixel phone with Google AI summaries",
-      "slug": "xiaomi-18-pro-ai-summary",
-      "search_description": "Early HyperOS 4 builds suggest the Xiaomi 18 Pro will use Google\u2019s Gemini Nano for AI notification summaries, a first for non-Pixel phones in India.",
-      "image_prompt": "A modern Indian electronics showroom with a sleek Xiaomi 18 Pro box on a polished counter. Behind it, a large digital display shows the Google logo and a mockup of an AI\u2011generated notification summary UI, with short bullet points replacing a long chat thread. Soft ambient lighting highlights the phone packaging, while a subtle reflection on the floor adds depth. The scene feels premium and tech\u2011focused, without any readable text on the screen.",
-      "image_alt": "Xiaomi 18 Pro with Google AI notification summary UI on screen",
-      "html_body": "<p>Early software builds for the Xiaomi 18 Pro suggest that the handset could become the first non-Pixel smartphone to offer Google's artificial intelligence notification summaries. The tool was\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
-      "source_title": "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
-      "official_source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
-      "official_source_label": "Mint",
-      "sources": [
-        {
-          "url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
-          "label": "Mint"
-        }
-      ],
-      "reference_text": "The Xiaomi 18 Pro could become the first non-Pixel smartphone to offer Google's AI-powered notification summaries, with the feature reportedly spotted in early HyperOS 4 builds. It is expected to use Google's on-device Gemini Nano model to condense lengthy notifications, including chat conversations.\nThe finding comes days before the phone's India launch on January 7, 2027, and suggests Google may be preparing to take the feature beyond its own devices. Neither Google nor Xiaomi has confirmed this. References in the software also indicate that the feature is still in development and may not be available at launch.\nAccording to Android Authority, a new \"Notification summary\" setting has appeared in early HyperOS 4 builds for the Xiaomi 18 Pro. It references Google's Android System Intelligence app, suggesting a possible use of Gemini Nano.\nThe feature is expected to be optional and disabled by default. Users may need to give Gemini Nano access to their notifications, which could include private messages and other sensitive information. Since the model runs locally, summaries should be generated on the phone without sending content to cloud servers.\nHowever, the feature does not appear to be ready. AICore, the software that powers Gemini Nano, seems to be a placeholder in these builds. Google has also not added the Xiaomi 18 Pro to its list of supported Gemini Nano devices.\nGoogle first launched AI-powered notification summaries on the Pixel 9 series and later on Pixel phones that support it, in November 2025. The feature is designed to let users quickly glance at long notifications before opening the corresponding apps.\nSamsung has also launched a similar feature in its Galaxy S26 series, with its built-in Gauss AI model. The reported implementation by Xiaomi may be another step towards in-device AI notification management being available on more Android phones.\nSeparately, Xiaomi is preparing to launch the Xiaomi 18 Pro in India on January 7, 2027. The Indian variant is expected to have a 6,000 mAh battery, which may support 90 W wired charging and 50 W wireless charging.\nOther features and specs include a 6.4-inch 120 Hz display, a secondary rear screen and a triple rear-camera setup, all tuned by Leica, with two 200 MP sensors. The Qualcomm Snapdragon 8 Elite Gen 6 may also be used in the smartphone.\nPragya is a Technology reporter with over four years of experience in digital media and content writing. She holds a Master\u2019s degree in Journalism and has covered a wide range of stories spanning space, smartphones, gadgets, artificial intelligence, emerging technologies and the ways technology is transforming everyday life. She focuses on breaking down complex technology and science developments into clear, engaging, and reader-friendly stories, with a keen interest in emerging trends and their real-world impact. Before joining her current newsroom, Pragya worked with News9Live, where she covered the technology beat extensively, reporting on smartphones, consumer technology, AI, space and science, while also contributing to video and visual content. Her experience includes breaking news, explainers, SEO-driven stories, product coverage, interviews, unboxing videos and live event reporting. She has also covered major technology and AI events, giving her experience in both newsroom and on-ground reporting. Beyond journalism, Pragya is an avid gamer and a passionate reader of fiction. She enjoys exploring immersive worlds through games and books, with a particular interest in stories that offer new perspectives, ideas, and experiences.",
-      "format_used": "straight news brief",
-      "source_word_count": 558,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "article too short"
-    ],
-    "attempts": 2,
-    "saved_at": "2026-12-31T06:42:04.958548+00:00",
-    "next_retry_at": "2026-12-31T16:32:24.995644+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 3,
       "topic": "8th Pay Commission: Employee Unions Seek 3.833 Fitment Factor as Analysis Assesses Centre's Fiscal Room",
       "category": "Finance",
       "platform": "general",
@@ -180,5 +119,66 @@
     ],
     "attempts": 0,
     "saved_at": "2026-12-31T10:37:05.471899+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 4,
+      "topic": "Taxpayers Win Big as ITAT Allows \u20b925,000 Section 87A Rebate on Short-Term Capital Gains",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "Direct financial relief for stock market investors: The Income Tax Appellate Tribunal rules that taxpayers under the new tax regime are eligible for up to \u20b925,000 Section 87A rebate against short-term capital gains, resolving months of confusion caused by tax portal notices.",
+      "primary_keyword": "Section 87A rebate on short-term capital gains",
+      "secondary_keywords": [
+        "ITAT ruling Section 87A STCG",
+        "Section 111A capital gains tax rebate",
+        "Section 87A new tax regime equity rebate",
+        "Income tax rebate on mutual funds STCG"
+      ],
+      "labels": [
+        "Finance",
+        "Income Tax",
+        "Personal Finance"
+      ],
+      "key_facts": [
+        "The Income Tax Appellate Tribunal (ITAT) has ruled in favor of taxpayers, allowing the \u20b925,000 rebate under Section 87A against short-term capital gains (STCG) on listed shares under Section 111A.",
+        "The controversy arose when the Income Tax Department's CPC portal started rejecting Section 87A rebate claims on special rate incomes for AY 2024-25, slapping surprise tax demands on retail investors earning up to \u20b97 lakh.",
+        "The ITAT bench held that the statutory bar on Section 87A rebate applies specifically to long-term capital gains under Section 112A, not short-term capital gains under Section 111A."
+      ],
+      "source_title": "Short-term capital gains tax: Can you claim a  \u20b925,000 Section 87A rebate? What the latest ITAT ruling says",
+      "source_url": "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html",
+      "fingerprint": "ba5e64f45e5d8211",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "ITAT Allows \u20b925,000 Section 87A Tax Rebate on Short-Term Capital Gains",
+      "slug": "itat-section-87a-rebate-short-term-capital-gains",
+      "search_description": "ITAT Jodhpur confirms taxpayers with income under \u20b97 lakh can claim the \u20b925,000 Section 87A rebate against short-term capital gains for AY 2024-25.",
+      "image_prompt": "An Indian retail stock investor sitting at a wooden desk with income tax calculation sheets, a calculator, and a desktop monitor displaying a clean financial portfolio overview, realistic office lighting, professional editorial framing, no readable text.",
+      "image_alt": "An Indian investor checking income tax computation sheets and capital gains details.",
+      "html_body": "<p>The Income Tax Appellate Tribunal (ITAT) Jodhpur Bench has held that eligible taxpayers could claim the Section 87A tax rebate against tax payable on short-term capital gains under Section 111A for Assessment Year (AY) 2024-25, provided their total income did not exceed \u20b97 lakh.</p><p>The ruling\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html",
+      "source_title": "Short-term capital gains tax: Can you claim a  \u20b925,000 Section 87A rebate? What the latest ITAT ruling says",
+      "official_source_url": "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html",
+      "official_source_label": "Mint",
+      "sources": [
+        {
+          "url": "https://www.livemint.com/money/personal-finance/shortterm-capital-gains-tax-can-you-claim-a-25-000-section-87a-rebate-what-the-latest-itat-ruling-says-11798737953808.html",
+          "label": "Mint"
+        }
+      ],
+      "reference_text": "Equity investors who were denied the Section 87A tax rebate on short-term capital gains may have another reason to revisit their tax calculations for Assessment Year (AY) 2024-25. The Income Tax Appellate Tribunal (ITAT), Jodhpur Bench, has ruled that eligible taxpayers could claim the rebate against tax payable on short-term capital gains (STCG) under Section 111A, provided their total income did not exceed \u20b97 lakh.\nIn a ruling involving taxpayer Shanti Jain, the tribunal directed the tax authorities to allow a rebate of \u20b925,000 and recompute her tax liability. The decision reinforces the interpretation that the rebate could not be denied merely because part of the taxpayer's income came from equity-related short-term capital gains.\nJain filed a revised income tax return for AY 2024-25, declaring a total income of \u20b96.56 lakh. This included \u20b95.85 lakh in short-term capital gains taxable under Section 111A.\nShe claimed a rebate of \u20b925,000 under Section 87A, which was available to eligible resident individuals opting for the new tax regime, provided their total income did not exceed \u20b97 lakh.\nHowever, the Centralised Processing Centre (CPC) denied the rebate while processing her return. Her subsequent rectification application under Section 154 was also rejected. The Commissioner of Income Tax (Appeals) upheld the disallowance, following which she approached the ITAT.\nThe tribunal ruled in her favour, holding that the provisions applicable to AY 2024-25 did not expressly prohibit claiming the rebate against tax payable on short-term capital gains under Section 111A.\nThe tribunal noted that Section 111A prescribed a special tax rate for short-term capital gains but did not specifically exclude such gains from the benefit of Section 87A.\nIt also distinguished the treatment of short-term and long-term capital gains. While Section 112A contains an express restriction on claiming the rebate against certain long-term capital gains, there was no corresponding exclusion for STCG under Section 111A under the law applicable to AY 2024-25.\nThe tribunal also considered the Finance Act, 2025 amendment, which expressly restricted the rebate against income taxable at special rates. It held that this amendment could not be applied retrospectively to AY 2024-25.\nThe tax authorities were consequently directed to allow the taxpayer's rebate claim and recompute her tax liability.\nThe distinction between assessment years is important. For AY 2024-25, eligible resident individuals under the new tax regime could claim a rebate of up to \u20b925,000 under Section 87A if their total income did not exceed \u20b97 lakh.\nHowever, the Finance Act, 2025 amended Section 87A to restrict the rebate against income taxable at special rates, including short-term capital gains under Section 111A. This restriction applies from AY 2026-27.\nTherefore, investors should not interpret the latest ITAT decision as a general exemption from tax on short-term equity gains. It concerns the specific provisions applicable to AY 2024-25.\nTaxpayers whose Section 87A claims were denied for that assessment year may examine whether their circumstances are covered by the ruling. However, the tribunal's decision is not automatically binding on every assessing authority or a guarantee of a refund.\nThe ruling is another development in the continuing dispute over how the Section 87A rebate should be applied when taxpayers earn income taxed at special rates.\nKirti Jha is a Senior Content Producer at Mint, where she writes on mutual funds, taxation, personal finance and macroeconomic developments. Her reporting focuses on helping readers understand complex financial developments through data-driven, research-backed stories that explain how policy changes, market trends and regulatory decisions affect investors and households. <br><br> Before joining Mint, Kirti worked at ET Money, where she specialised in mutual fund research and investment analysis. She tracked portfolio disclosures, fund manager strategies, sectoral allocation shifts and investment trends, distilling large datasets into investor-focused insights. Her work combined quantitative analysis with consumer-centric storytelling, enabling readers to better understand fund positioning, portfolio changes and long-term investment opportunities.<br><br> Kirti holds a Bachelor's degree in Economics from Indraprastha College for Women, University of Delhi, and a Master's in Finance from the Jindal School of Banking & Finance at O.P. Jindal Global University. Her academic training emphasised analytical thinking, quantitative research and financial decision-making, providing a strong foundation in understanding capital markets, financial systems and economic policy. With a combined experience in investment research and financial journalism, she is committed to producing accurate, accessible and insightful journalism that empowers readers to make well-informed financial decisions.",
+      "format_used": "news report",
+      "source_word_count": 720,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short",
+      "too much copied wording from source (12%)"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-31T18:33:12.706082+00:00"
   }
 ]
