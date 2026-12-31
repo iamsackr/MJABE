@@ -1,189 +1,190 @@
 [
   {
     "plan": {
-      "chosen_index": 10,
-      "topic": "Zoho confirms data breach following the compromise of two employee accounts",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "Zoho is a massive software provider used by millions of Indian businesses; news of a security breach involving customer data creates immediate urgency and high curiosity for professionals and business owners.",
-      "primary_keyword": "Zoho data breach",
-      "secondary_keywords": [
-        "Zoho security incident",
-        "Zoho customer data exposed",
-        "is Zoho safe",
-        "cybersecurity news India"
-      ],
-      "labels": [
-        "Tech",
-        "Cybersecurity",
-        "Data Privacy"
-      ],
-      "key_facts": [
-        "Zoho officially confirmed a security incident involving customer information",
-        "The breach occurred after hackers compromised two employee accounts",
-        "The company is currently assessing the extent of the exposed data and what remains secure"
-      ],
-      "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "fingerprint": "1ea23f7afeb6d8cc",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Zoho Warns of Potential Payment Fraud After Employee Account Breach",
-      "slug": "zoho-confirms-data-breach-employee-accounts",
-      "search_description": "Zoho has confirmed that hackers accessed customer contact and billing information after compromising two employee accounts. Learn how to spot scams.",
-      "image_prompt": "A professional, high-angle close-up shot of a modern office workstation in an Indian corporate building. A large computer monitor displays the Zoho company logo on a dark, secure-looking interface with abstract data nodes. The lighting is moody with cool blue and white tones, creating a serious cybersecurity atmosphere. No human faces, no readable body text, no watermarks, professional photography, clean composition.",
-      "image_alt": "The Zoho company logo displayed on a computer screen during a security investigation.",
-      "html_body": "<p>Zoho has confirmed that unauthorized actors successfully compromised the work accounts of two employees through social engineering tactics. Following the breach, the attackers utilized one of these accounts to extract information from an internal system that houses customer records. The business software provider stated that it has since secured both accounts and terminated the unauthorized access.</p>\n<h2>Scope of Exposed Customer Data</h2>\n<p>While the breach involved internal systems, the company clarified that no login credentials, such as passwords or security tokens, were compromised. Furthermore, the incident did not result in the exposure of payment card numbers, bank account details, or the primary business data that customers store within Zoho applications. However, the information that was accessed includes names, job titles, email addresses, phone numbers, and company contact details. The attackers may have also obtained records concerning subscriptions, renewals, invoices, payments, and contract terms, alongside logs of interactions between customers and the company's sales and support teams.</p>\n<h2>Fraud Risks and Payment Security</h2>\n<p>The company cautioned that the exposure of billing details creates a specific risk for payment fraud. Because the stolen information includes genuine invoice data and renewal dates, attackers could potentially craft fraudulent requests that appear highly credible to finance departments. To mitigate this, Zoho urged customers to remain vigilant against any communication requesting payments to new bank accounts or via alternative payment methods. Customers are advised to independently verify any such requests before processing funds and to ensure that finance teams and account managers are aware of these potential risks.</p>\n<h2>Official Security Protocols</h2>\n<p>Zoho outlined specific practices it will never follow to help customers identify potential impersonation attempts. The company stated it will never request passwords, one-time codes, or backup codes via email or telephone. It will not ask users to approve sign-in attempts that they did not initiate, nor will it ever solicit payments through personal bank accounts, gift cards, or cryptocurrency. Additionally, the company noted that its US toll-free number is configured only to receive incoming calls. Consequently, any phone call that appears to originate from that number is fraudulent.</p>\n<h2>Ongoing Investigation and Support</h2>\n<p>Zoho is currently conducting an audit to identify any other unusual activity and is coordinating with relevant authorities. While the company has not disclosed the total number of affected customers, it confirmed that it is contacting those impacted directly. The firm has not specified the exact timeline of the intrusion, the specific internal system that was accessed, or the nature of the activity conducted through the second compromised account. Customers with specific questions regarding the incident may contact the company at breach-notification@zohocorp.com.</p>\n<p><strong>Source:</strong> <a href=\"https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html\" rel=\"nofollow noopener\" target=\"_blank\">thehackernews.com</a></p>",
-      "style_problems_left": [
-        "stock phrase: furthermore,",
-        "stock phrase: additionally,"
-      ],
-      "has_source": true,
-      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "official_source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "official_source_label": "thehackernews.com",
-      "sources": [
-        {
-          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-          "label": "thehackernews.com"
-        }
-      ],
-      "reference_text": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said. It has shut off the access and secured both employee accounts.\nThe information that may have been exposed includes names, job titles, email addresses, phone numbers, and company names and addresses, as well as details of subscriptions, renewals, invoices, payments, and contracts. Records of customers' interactions with its sales and support teams may also be included.\nThe company's security notice does not say how many customers are affected. Affected customers are being contacted directly, it says.\nBilling details make payment fraud easier to disguise. A request that cites a real invoice or a genuine renewal date looks more credible, and the copied information may include both.\nThe company urged customers to ignore any message or call asking them to pay into a different bank account or use a different payment method, to verify payment requests before paying, and to share the warning with finance teams and account managers.\nThe notice also spells out what the company says it will never do:\n- Ask for passwords, one-time codes, or backup codes over a call or by email\n- Ask customers to approve a sign-in they did not start\n- Ask for payment to a personal account, by gift card, or in cryptocurrency\nThe US toll-free number in the notice only accepts incoming calls, so any call that appears to originate from it is not from the company. Questions about the incident can go to breach-notification@zohocorp.com.\nZoho says it is checking for other unusual activity and informing authorities where required, without naming which ones. Updates are promised as the investigation continues.\nIt has not said when the attackers got in, which internal system holds the customer records, or what the second compromised account was used for.\nThe FBI offers similar advice in its fraud guidance on business email compromise scams: verify any change to a bank account or payment procedure with the person requesting it, using a phone number you look up yourself rather than one provided in the message.\nIf the money has already been sent, contact your financial institution immediately and ask it to contact the institution that received the transfer.",
-      "format_used": "straight news brief",
-      "source_word_count": 419,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unresolved style problems: ['stock phrase: furthermore,', 'stock phrase: additionally,']"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-31T04:31:58.446507+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 9,
-      "topic": "Trump administration announces 15% tariff on refined copper imports starting January 1, 2027",
+      "chosen_index": 19,
+      "topic": "Centre extends application deadline for textile PLI scheme till February 28",
       "category": "Finance",
       "platform": "general",
-      "discover_angle": "The global impact of US trade policies on commodity prices is a high-interest topic for Indian investors and business professionals tracking inflation and market volatility at the start of the new year.",
-      "primary_keyword": "Trump copper tariff impact",
+      "discover_angle": "This is a high-impact policy update for investors and business owners in the textile sector. The extension provides a crucial window for companies to secure government incentives, making it a high-utility story for readers tracking industrial growth and government schemes.",
+      "primary_keyword": "Textile PLI scheme deadline extension",
       "secondary_keywords": [
-        "refined copper price trends",
-        "global trade policy 2027",
-        "US import tariffs",
-        "commodity market outlook"
+        "PLI scheme 2027",
+        "government textile incentives",
+        "textile industry news India",
+        "PLI scheme application deadline"
       ],
       "labels": [
         "Finance",
-        "Global Economy",
-        "Market Trends"
+        "Government Schemes",
+        "Textile Industry"
       ],
       "key_facts": [
-        "The US government has imposed a 15% tariff on all refined copper imports.",
-        "The new trade policy is scheduled to take effect on January 1, 2027.",
-        "Copper prices are expected to fluctuate globally as markets react to the new import duties."
+        "The Ministry of Textiles has extended the application window for the Production Linked Incentive (PLI) scheme.",
+        "The new deadline for submitting applications is now February 28, 2027.",
+        "The PLI scheme is designed to boost domestic manufacturing and exports in the textile sector."
       ],
-      "source_title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump\u2019s tariff move explained",
-      "source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
-      "fingerprint": "455daaa3ce4dda42",
+      "source_title": "Centre extends application deadline for textile PLI scheme till February 28",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/centre-extends-application-deadline-for-textile-pli-scheme-till-february-28/137168395",
+      "fingerprint": "2536817241361c0d",
       "category_fallback": true
     },
     "article": {
-      "title": "Hindustan Copper, Polycab Shares Rally After 15% US Tariff Announcement",
-      "slug": "us-imposes-15-percent-copper-tariff",
-      "search_description": "Shares of Hindustan Copper, Polycab, and KEI rise following the US government's decision to impose a 15% tariff on refined copper imports from Jan 2027.",
-      "image_prompt": "A high-quality close-up shot of industrial refined copper rods stacked neatly in a warehouse, with soft natural light highlighting the metallic orange-red texture. In the background, a blurred shipping container terminal suggests global trade. The composition is professional and clean, emphasizing the raw material. No text, no logos, no people, photorealistic style, 16:9 aspect ratio, depth of field focused on the copper surface.",
-      "image_alt": "Industrial refined copper rods stacked in a warehouse setting.",
-      "html_body": "<p>Investors using Upstox Securities or RKSV Commodities can now lodge grievances directly through SEBI\u2019s SCORES portal, a digital channel designed to streamline dispute resolution in India\u2019s securities market.</p>\n\n<h2>SEBI\u2011registered entities behind Upstox</h2>\n\n<p>Upstox Securities Pvt. Ltd. holds SEBI Registration No. INZ000315837 and is listed on the NSE (TM Code\u202f13942) and BSE (TM Code\u202f6155). Its depository participant registration is CDSL Reg\u202fNo. IN\u2011DP\u2011761\u20112024. The firm operates as a wholly\u2011owned subsidiary of RKSV Securities India Pvt. Ltd., while RKSV Commodities India Pvt. Ltd. \u2013 an associate of the same parent \u2013 is registered with SEBI under INZ000015837 and trades on MCX (TM Code\u202f46510). Both entities share the same compliance office at 809 New\u202fDelhi\u202fHouse, Barakhamba Road, Connaught\u202fPlace, New\u202fDelhi\u202f110001, with Mr. Kapil\u202fJaikalyani (Upstox) and Mr. Amit\u202fLalan (RKSV Commodities) serving as compliance officers.</p>\n\n<h2>Step\u2011by\u2011step complaint filing on SCORES</h2>\n\n<p>To register a grievance, investors must first create an account on the SEBI SCORES portal (https://smartodr.in/login). The mandatory fields include the complainant\u2019s full name, PAN, residential address, mobile number, and e\u2011mail ID. Once logged in, the user selects \u201cFile a Complaint,\u201d uploads any supporting documents, and submits the form. SEBI\u2019s portal then acknowledges receipt and assigns a reference number for tracking.</p>\n\n<p>Upstox provides two dedicated e\u2011mail addresses for complaints: complaints@upstox.com for securities\u2011related issues and complaints.mcx@upstox.com for commodities matters. The firm advises that all communications reference the SCORES ticket number to ensure swift coordination between the broker\u2019s compliance team and SEBI\u2019s online dispute\u2011resolution (ODR) system.</p>\n\n<h2>Why the SCORES channel matters for investors</h2>\n\n<p>The SCORES portal promises \u201ceffective communication and speedy redressal of grievances,\u201d according to Upstox\u2019s compliance notice. By centralising complaints, SEBI can monitor patterns of dispute, enforce regulatory standards, and reduce the time taken to resolve issues that previously required manual correspondence with brokers or exchanges.</p>\n\n<p>Investors are also reminded to keep their KYC details up to date. SEBI circulars dated 27\u202fAugust\u202f2021 and 14\u202fJanuary\u202f2022 require brokers to maintain current mobile numbers and e\u2011mail IDs for all clients. Upstox urges users to update these details through the broker\u2019s portal, which enables real\u2011time alerts from CDSL and the exchanges on any debit or trade activity in the demat account.</p>\n\n<h2>Risk disclosures that accompany trading on Upstox</h2>\n\n<p>Upstox\u2019s risk\u2011disclosure document highlights the high loss incidence in derivatives trading. Nine out of ten individual traders in the equity Futures and Options segment incur net losses, with an average loss of approximately \u20b9\u202f50,000 per trader. In addition to the principal loss, traders typically spend an extra 28\u202f% of that amount on transaction costs. Conversely, those who generate net profits pay transaction costs ranging from 15\u202f% to 50\u202f% of their earnings.</p>\n\n<p>For mutual\u2011fund investments, Upstox clarifies that the research data displayed is powered by Morningstar and does not constitute investment advice. The broker also notes that it acts solely as a distributor for non\u2011exchange\u2011traded products, meaning disputes arising from such distribution are not covered by exchange\u2011level investor redressal forums or arbitration mechanisms.</p>\n\n<h2>Investor safeguards and best practices</h2>\n\n<p>Recent exchange circulars (NSE and BSE dated 6\u202fJuly\u202f2022; MCX dated 11\u202fJuly\u202f2022) caution investors against several risky practices. These include sharing login credentials or OTPs, following unsolicited trading tips on social media platforms, and executing options strategies without a solid understanding of the product\u2019s risk profile. Upstox reiterates that it does not provide stock tips nor authorise any third party to trade on behalf of its clients. Any claim of such representation should be reported to the broker\u2019s complaint e\u2011mail addresses.</p>\n\n<p>Investors are also advised that, for IPO subscriptions, writing a cheque is unnecessary. Providing the bank account number and signing the application authorises the bank to debit the amount only if shares are allotted, ensuring that funds remain in the investor\u2019s account until that point. Similarly, securities can be pledged as margin in the depository system without physical cheques, a process effective from 1\u202fSeptember\u202f2020.</p>\n\n<h2>Accessing the ODR portal for dispute resolution</h2>\n\n<p>SEBI\u2019s online dispute\u2011resolution (ODR) portal, launched in July\u202f2023, offers both conciliation and arbitration services for investors and listed companies. The platform integrates with the SCORES system, allowing complainants to track the status of their cases, upload additional evidence, and receive final orders electronically. Upstox\u2019s compliance team monitors ODR outcomes to ensure that any broker\u2011level corrective actions are implemented promptly.</p>\n\n<p>For further details on filing a complaint, reviewing the risk\u2011disclosure document, or updating KYC information, investors can visit Upstox\u2019s official compliance page or contact the compliance officers directly at (022)\u202f24229920.</p>\n<p><strong>Source:</strong> <a href=\"https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/\" rel=\"nofollow noopener\" target=\"_blank\">upstox.com</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
-      "source_title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump\u2019s tariff move explained",
-      "official_source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
-      "official_source_label": "upstox.com",
-      "sources": [
-        {
-          "url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
-          "label": "upstox.com"
-        }
-      ],
-      "reference_text": "Upstox Securities Pvt. Ltd.: SEBI Registration No. INZ000315837 | NSE TM Code: 13942 | BSE TM Code: 6155 | CDSL Reg No.: IN-DP-761-2024 | CIN: U65100DL2021PTC376860 | Compliance Officer: Mr. Kapil Jaikalyani. Tel No.: (022) 24229920. Email ID: compliance@upstox.com | Registered Address: 809, New Delhi House, Barakhamba Road, Connaught Place, New Delhi - 110001 | RKSV Commodities India Pvt. Ltd.: SEBI Registration No.: INZ000015837 | MCX TM Code: 46510 | CIN: U74900DL2009PTC189166 | Compliance Officer: Mr. Amit Lalan. Tel No.: (022) 24229920. Email ID: compliance@rksv.in | Registered Address: 807, New Delhi House, Barakhamba Road, Connaught Place, New Delhi - 110001. Correspondence Address: 30th Floor, Sunshine Tower, Senapati Bapat Marg, Dadar (West), Mumbai - 400013. | For any complaints, email at complaints@upstox.com and complaints.mcx@upstox.com.\nProcedure to file a complaint on SEBI SCORES: Register on the SCORES portal. Mandatory details for filing complaints on SCORES include: Name, PAN, Address, Mobile Number, and E-mail ID. Benefits include effective communication and speedy redressal of grievances. Please ensure you carefully read the Risk Disclosure Document as prescribed by SEBI, along with our Terms of Use and Privacy Policy.\nUpstox Securities Private Limited is a wholly owned subsidiary of RKSV Securities India Private Limited and RKSV Commodities India Private Limited is an associate of RKSV Securities India Private Limited.\nDisclaimer: Investment in securities market are subject to market risks, read all the related documents carefully before investing.\n*Brokerage will not exceed the SEBI prescribed limit.\nRisk disclosures on derivatives -\n- 9 out of 10 individual traders in equity Futures and Options Segment, incurred net losses.\n- On an average, loss makers registered net trading loss close to \u20b9 50,000\n- Over and above the net trading losses incurred, loss makers expended an additional 28% of net trading losses as transaction costs.\n- Those making net trading profits, incurred between 15% to 50% of such profits as transaction cost.\nMutual Funds: Top rated funds do not constitute any advice. Research data is powered by Morningstar. Please read the offer documents carefully before investing. Upstox shall not accept any liability arising out of your investments.\nThese are not Exchange traded products, and the Member is just acting as distributor. All disputes with respect to the distribution activity, would not have access to Exchange investor redressal forum or Arbitration mechanism.\nAttention Investors: As per NSE circular dated July 6, 2022, BSE circular dated July 6, 2022, MCX circular dated July 11, 2022 investors are cautioned to abstain them from dealing in any schemes of unauthorised collective investments/portfolio management, indicative/ guaranteed/fixed returns / payments etc. Investors are further cautioned to avoid practices like:\na) Sharing i) trading credentials \u2013 login id & passwords including OTP\u2019s., ii) trading strategies, iii) position details.\nb) Trading in leveraged products /derivatives like Options without proper understanding, which could lead to losses.\nc) Writing/ selling options or trading in option strategies based on tips, without basic knowledge & understanding of the product and its risks.\nd) Dealing in unsolicited tips through platforms like Whatsapp, Telegram, Instagram, YouTube, Facebook, SMS, calls, etc.\ne) Trading / Trading in \u201cOptions\u201d based on recommendations from unauthorised / unregistered investment advisors and influencers.\nKindly, read the Advisory Guidelines For Investors as prescribed by the Exchange with reference to their circular dated 27th August, 2021 regarding investor awareness and safeguarding client\u2019s assets: Advisory Guidelines For Investors\nKindly, read the advisory as prescribed by the Exchange with reference to their circular dated January 14, 2022 regarding Updation of mandatory KYC fields by March 31, 2022: KYC Updation\nAttention Investors: Prevent unauthorised transactions in your Demat account by updating your mobile number with your depository participant. Receive alerts on your registered mobile number for debit and other important transactions in your Demat account directly from CDSL on the same day. Prevent unauthorised transactions in your Trading account by updating your mobile numbers/email addresses with your stock brokers. Receive information on your transactions directly from the Exchange on your mobile/email at the end of the day. Issued in the interest of investors. KYC is a one-time exercise while dealing in securities markets - once KYC is done through a SEBI-registered intermediary (broker, DP, Mutual Fund, etc.), you need not undergo the same process again when you approach another intermediary. As a business, we don\u2019t give stock tips and have not authorised anyone to trade on behalf of others. If you find anyone claiming to be part of Upstox or RKSV and offering such services, please send us an email at complaints@upstox.com and complaints.mcx@upstox.com.\nNo need to issue cheques by investors while subscribing to IPO. Just write the bank account number and sign in the application form to authorise your bank to make payment in case of allotment. No worries for refund as the money remains in investor\u2019s account. Stockbrokers can accept securities as margin from their clients only by way of a pledge in the depository system w.e.f. 1st September 2020.\nUpdate your email ID and mobile number with your stockbroker/depository participant and receive an OTP directly from the depository on your registered email ID and/or mobile number to create a pledge.\nCheck your securities/mutual funds/bonds in the Consolidated Account Statement (CAS) issued by NSDL/CDSL every month.\nAttention Investors: SEBI has established an Online Dispute Resolution Portal (ODR Portal) for resolving disputes in the Indian Securities Market. This circular streamlines the existing dispute resolution mechanism, offering online conciliation and arbitration, benefiting investors and listed companies. https://www.sebi.gov.in/legal/circulars/jul-2023/online-resolution-of-disputes-in-the-indian-securities-market_74794.html ODR portal for Investors - https://smartodr.in/login",
-      "format_used": "detailed explainer",
-      "source_word_count": 909,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "unsupported claims: ['Hindustan Copper shares rallied after a 15% US tariff announcement', 'Polycab shares rallied after a 15% US tariff announcement']",
-      "headline promise not fulfilled by article"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-31T04:32:10.483917+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 9,
-      "topic": "Zoho reports data breach exposing customer information \u2013 what was exposed and what remains safe",
-      "category": "Tech",
-      "platform": "general",
-      "discover_angle": "Millions of Indian businesses rely on Zoho\u2019s cloud tools; a breach raises immediate concerns about personal and corporate data safety, prompting readers to click to see if their info is at risk and how to protect themselves now",
-      "primary_keyword": "Zoho data breach",
-      "secondary_keywords": [
-        "Zoho security breach",
-        "customer data exposure",
-        "Zoho cloud services",
-        "Indian SaaS data leak"
-      ],
-      "labels": [
-        "Tech",
-        "Data Security",
-        "SaaS Breach"
-      ],
-      "key_facts": [
-        "Zoho confirmed a security incident that exposed certain customer information",
-        "Exposed data reportedly includes names, email addresses and usage details",
-        "Passwords, financial details and other sensitive data were reported as not compromised"
-      ],
-      "source_title": "Zoho Data Breach: Hackers access customer records through two compromised employee accounts",
-      "source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
-      "fingerprint": "48741640452e9a81",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Zoho Data Breach: Customer Names and Invoices Exposed via Employee Accounts",
-      "slug": "zoho-data-breach-employee-accounts-compromised",
-      "search_description": "Zoho reports a data breach exposing customer names, emails, and invoices after a social engineering attack. Passwords and payment data remain secure.",
-      "image_prompt": "A professional office setting in India with a large, glowing Zoho logo on a glass wall in the background. In the foreground, a computer monitor displays a digital security alert with a shield icon and warning symbols. The lighting is cool-toned and cinematic, focusing on the tension of a cybersecurity investigation. High-quality, realistic photography style with sharp details and no garbled text.",
-      "image_alt": "The Zoho logo on an office wall with a digital security alert visible on a computer screen.",
-      "html_body": "<h1>Zoho reports customer record breach after social engineering attack on employee accounts</h1>\n\n<p>Zoho, a Chennai-based software company, has disclosed a security breach where attackers accessed customer records. The incident, reported on December 30, 2026, occurred after hackers compromised the work accounts of\n<p><strong>Source:</strong> <a href=\"https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914\" rel=\"nofollow noopener\" target=\"_blank\">zeebiz.com</a></p>",
+      "title": "Textile PLI Scheme Deadline Extended to February 28, 2027",
+      "slug": "textile-pli-scheme-deadline-extended",
+      "search_description": "The Ministry of Textiles has extended the deadline for fresh applications and migrations to Round 4 of the PLI scheme until February 28, 2027.",
+      "image_prompt": "A professional, high-resolution close-up shot of a modern textile manufacturing facility floor. In the foreground, a blurred industrial sewing machine is visible, while in the background, a clean, well-lit factory environment shows rolls of man-made fabric. The scene is lit with cool, bright studio lighting to emphasize the industrial scale. A screen in the background displays the Ministry of Textiles official website portal clearly.",
+      "image_alt": "Industrial textile manufacturing facility with fabric rolls and machinery in a modern factory setting.",
+      "html_body": "<p>The Ministry of Textiles has officially extended the deadline for the Production Linked Incentive (PLI) scheme for the textile sector. Manufacturers now have until February 28, 2027, to submit fresh applications for Round 4 or to migrate their existing applications from previous rounds of the program.</p>\n<h2>Objectives of the PLI Scheme for Textiles</h2>\n<p>The government originally notified the PLI scheme on September 24, 2021. Its primary focus is to boost the domestic production of man-made fibre (MMF) apparel, MMF fabrics, and various technical textile products. By targeting these specific segments, the initiative aims to enhance India's overall manufacturing capabilities and improve the competitiveness of the domestic industry within the global textile value chain.</p>\n<p>Beyond increasing production capacity, the scheme is structured to attract fresh capital investments into the country and generate new employment opportunities. The Ministry of Textiles noted that supporting these manufacturing segments is essential for strengthening the broader textile ecosystem and facilitating the industry's integration into international markets.</p>\n<h2>Application Process and Extended Timeline</h2>\n<p>The decision to push the deadline to February 28, 2027, was made to allow for broader participation from eligible companies. The Ministry of Textiles stated that this additional time is intended to encourage maximum enrollment by providing manufacturers with more flexibility to prepare and submit their documentation. The government expects this extension to result in a higher number of participants, thereby driving more investment into the sector.</p>\n<p>For those looking to participate in Round 4, the application portal will remain fully operational throughout the extended period. The ministry has advised eligible manufacturers to utilize the official PLI portal at https://pli.texmin.gov.in/ to complete their submissions. Applicants who were involved in earlier rounds of the scheme are also permitted to migrate to Round 4, provided they adhere to the applicable scheme guidelines. The ministry emphasized that the portal will continue to facilitate these submissions until the new February 2027 deadline, ensuring that companies have a consistent channel to engage with the government\u2019s incentive framework.</p>\n<p><strong>Source:</strong> <a href=\"https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/centre-extends-application-deadline-for-textile-pli-scheme-till-february-28/137168395\" rel=\"nofollow noopener\" target=\"_blank\">The Economic Times</a></p>",
       "style_problems_left": [
-        "article body must not contain an h1 heading"
+        "repeated sentence openings: ['the ministry']"
       ],
       "has_source": true,
-      "source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
-      "source_title": "Zoho Data Breach: Hackers access customer records through two compromised employee accounts",
-      "official_source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
-      "official_source_label": "zeebiz.com",
+      "source_url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/centre-extends-application-deadline-for-textile-pli-scheme-till-february-28/137168395",
+      "source_title": "Centre extends application deadline for textile PLI scheme till February 28",
+      "official_source_url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/centre-extends-application-deadline-for-textile-pli-scheme-till-february-28/137168395",
+      "official_source_label": "The Economic Times",
       "sources": [
         {
-          "url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
-          "label": "zeebiz.com"
+          "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/centre-extends-application-deadline-for-textile-pli-scheme-till-february-28/137168395",
+          "label": "The Economic Times"
         }
       ],
-      "reference_text": "Chennai-based software company Zoho has disclosed a cybersecurity incident in which attackers gained access to customer records after compromising the work accounts of two employees through social engineering. The breach may have exposed personal and business information, including contact details, subscription records, invoices, and contracts.\nIn a security alert released on December 30, 2026, Zoho said one of the compromised employee accounts was used to access and copy data from the company's customer records system. Upon discovering the unauthorized access, the company blocked it and secured both accounts.\nNevertheless, Zoho said the incident did not impact data embedded in its business applications. The company said customer logins, including passwords and authentication tokens, were not compromised.\nList of information that may have been exposed\nThe data the attackers accessed is expected to include customers' names, professional designations, email addresses, phone numbers, company names, and business addresses.\nAdditionally, exposed records may include information about subscriptions, renewals, invoices, payments, and contracts. Copied data may also include information from previous interactions with customers and Zoho's Sales and Support teams.\nThe company has not revealed the number of customers and/or organizations impacted. It is contacting those who may have been affected through other means.\nThe Chennai-based software company has also outlined what types of info were not retrieved. This includes business data stored in its applications, payment card numbers, bank account information, and customer authentication information. The company said neither were passwords hashed nor authentication tokens exposed.\nWhat hackers could do with the stolen information?\nThe incident did not involve the leakage of any customer passwords or banking information, but the leaked records may pose a problem for businesses.\nZoho said criminals could use the information to send a convincing fraudulent email. The copies might include accurate invoice numbers, subscription details, renewal dates, etc., allowing attackers to create a legitimate-looking message.\nFor example, a fraudster might pretend to be a Zoho representative, supplier, or business colleague and contact a company's finance team to request that they wire funds to a different bank account. If the business information used is accurate, it will be harder to determine whether such requests are fraudulent.\nCustomers have therefore been reminded to take responsibility for their own payment instructions, particularly when they are directed to update their bank account information or pay differently. They should also avoid receiving unexpected emails, phone calls and messages from Zoho.\nPrecautions that customers should take\nZoho advises users to be wary of suspicious emails and not disclose any sensitive authentication details.\nThe company said it would never ask for passwords, one-time passwords (OTPs), or backup codes via phone calls or email. It also would not require users to accept logon requests they did not make.\nCustomers have additionally been warned against making payments to personal accounts or through gift cards and cryptocurrency in response to communications claiming to come from Zoho.\nThe company has advised customers to share its security advisory with their finance teams and employees who manage their Zoho accounts. This is especially true because invoice fraud can affect more than just the account administrator.\nInvestigation into the incident continues\nThe business software provider said it has mitigated the breach and is looking for any other suspicious activities within the systems. It is also informing the appropriate authorities as necessary.\nThe company has apologized to customers for the incident and will provide more information, if needed, on the impact on affected customers.\nThe case illustrates how hackers can use employees' credentials to access business information even if customer-facing apps aren't compromised and credentials are secure. It also highlights the dangers of social engineering, where criminals exploit people to gain entry rather than just technology.",
+      "reference_text": "The Central government has extended the deadline for submitting fresh applications and migrating applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles until \nFebruary 28\n, 2027, the Ministry of Textiles said on Wednesday.\nThe extension is aimed at encouraging wider participation from eligible companies and providing additional time to manufacturers seeking benefits under the scheme.\n\"The deadline for submission of fresh applications and migration of applicants from previous rounds to Round 4 under the Production Linked Incentive (PLI) Scheme for Textiles has been extended up to 28th February, 2027,\" the ministry stated.\nAccording to the ministry, the decision will allow more companies to participate in the initiative, which seeks to strengthen domestic textile manufacturing and attract fresh investments into the sector.\n\"The extension aims to facilitate wider participation and encourage maximum enrolment by providing additional time to eligible applicants under the Scheme,\" the ministry said in a statement.\nThe \nPLI Scheme for Textiles\n was notified on September 24, 2021, with the objective of promoting domestic production of Man-Made Fibre (MMF) apparel, MMF fabrics and technical textile products.\nThe scheme is designed to enhance India's manufacturing capabilities in these segments while encouraging investment and creating employment opportunities.\nThe government said the initiative also seeks to strengthen India's position in the global textile value chain by supporting domestic manufacturing and improving the sector's competitiveness.\nUnder the latest extension, companies seeking to participate in Round 4 of the scheme will have until February 28, 2027, to complete their applications.\nApplicants from earlier rounds will also be able to migrate to Round 4 within the extended deadline, subject to the applicable scheme guidelines.\nThe ministry said the application portal will remain operational throughout the extended period to facilitate the submission of applications by eligible companies.\nEligible manufacturers have been encouraged to submit their applications through the official PLI portal at https://pli.texmin.gov.in/ before the revised deadline.\nThe scheme focuses on man-made fibre-based textiles and technical textiles, which are among the segments identified by the government for expanding domestic manufacturing capabilities.\nBy encouraging investment in these products, the government aims to strengthen the country's textile manufacturing ecosystem and support the industry's participation in international markets.",
       "format_used": "straight news brief",
-      "source_word_count": 612,
+      "source_word_count": 367,
       "summary_label": "",
       "editorial_review_required": true
     },
     "reasons": [
       "article too short",
-      "unresolved style problems: ['article body must not contain an h1 heading']"
+      "unresolved style problems: [\"repeated sentence openings: ['the ministry']\"]"
     ],
     "attempts": 0,
-    "saved_at": "2026-12-31T04:40:48.928527+00:00"
+    "saved_at": "2026-12-31T06:33:03.187710+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 3,
+      "topic": "Nifty Bank Correction: Is it the right time to buy HDFC Bank, ICICI Bank, and Kotak Bank?",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "Indian retail investors are currently worried about the 3.5% dip in Nifty Bank. This article provides a timely 'buy or wait' analysis for blue-chip banking stocks that are household names, tapping into the high-intent search behavior of investors looking to capitalize on market dips.",
+      "primary_keyword": "Nifty Bank share price analysis",
+      "secondary_keywords": [
+        "HDFC Bank share price target",
+        "ICICI Bank buy or sell",
+        "Kotak Bank stock analysis",
+        "Nifty Bank correction 2026"
+      ],
+      "labels": [
+        "Finance",
+        "Stock Market",
+        "Banking Stocks"
+      ],
+      "key_facts": [
+        "Nifty Bank index has corrected by 3.5% over the last month",
+        "Investors are closely watching HDFC Bank, ICICI Bank, and Kotak Bank for potential entry points",
+        "Market volatility is driving retail interest in blue-chip banking stocks"
+      ],
+      "source_title": "Nifty Bank corrects 3.5% in a month; Are HDFC Bank, ICICI Bank and Kotak Bank worth buying?",
+      "source_url": "https://www.zeebiz.com/market-news/news-nifty-bank-corrects-35-in-a-month-are-hdfc-bank-icici-bank-and-kotak-bank-worth-buying-407927",
+      "fingerprint": "0cbd504294e40927",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Nifty Bank Dips 3.5%: Should You Buy HDFC, ICICI, and Kotak Now?",
+      "slug": "nifty-bank-correction-analysis-december-2026",
+      "search_description": "As the Nifty Bank index corrects 3.5% in a month, global brokerages analyze the outlook for HDFC Bank, ICICI Bank, and Kotak Mahindra Bank amid sector risks.",
+      "image_prompt": "A professional financial analyst looking at a large digital screen displaying the Nifty Bank index graph showing a downward trend in a modern office. The screen clearly displays the logos of HDFC Bank, ICICI Bank, and Kotak Mahindra Bank alongside market data. Soft, high-tech ambient lighting, shallow depth of field, photorealistic, cinematic composition, business news aesthetic, no text on charts.",
+      "image_alt": "A financial analyst reviewing bank stock performance on a market dashboard.",
+      "html_body": "<p>Global financial institutions including Morgan Stanley, Citi, and Macquarie maintain a generally positive outlook on India's banking and financial services sector, pointing to robust credit growth, strong capital buffers, and asset quality that has reached a multi-decade low. Macquarie reports that the banking system\u2019s gross non-performing asset ratio currently sits at 1.8 per cent with a provision coverage of 76 per cent. Despite these indicators of stability, analysts are cautioning investors about emerging vulnerabilities, specifically regarding net interest margin pressure, the rising risk profile of gold and unsecured lending, and the growing threat of cyberattacks.</p>\n<p>Market performance for banking stocks has been mixed as these reports circulate. On Thursday, the Nifty Bank index traded at 62,461.85, marking a decline of 191.60 points or 0.31 per cent. While the index has gained 14.37 per cent over the last three months and 8.59 per cent over the past six months, it has faced a downturn of 3.55 per cent over the past month. Individual stock movements reflected this volatility, with Kotak Mahindra Bank rising 1.23 per cent, ICICI Bank gaining 0.99 per cent, HDFC Bank advancing 0.95 per cent, and the State Bank of India growing 0.23 per cent. Conversely, Yes Bank fell 4.81 per cent, AU Small Finance Bank declined 2.53 per cent, Bank of Baroda dropped 2.38 per cent, and IndusInd Bank retreated 2.01 per cent.</p>\n<p>Morgan Stanley continues to view the financials sector as attractive, though it anticipates divergent margin trends heading into the third quarter of fiscal year 2027. The firm expects public sector banks to see slight margin expansion, while private banks may face compression. Specifically, Morgan Stanley projects sequential net interest margin compression of 10 basis points for ICICI Bank and 16 basis points for RBL Bank. Regarding income, the firm forecasts year-on-year net interest income growth of 21 per cent for ICICI Bank, 18 per cent for Kotak Mahindra Bank, and 9 per cent for HDFC Bank.</p>\n<p>Citi\u2019s analysis focuses on long-term stability and specific segment risks. The firm projects the banking sector\u2019s gross non-performing asset ratio to remain at 1.6 per cent by March 2028, with non-banking financial companies reaching 2.8 per cent by September 2027. However, Citi flagged that gross non-performing assets in gold loans for non-banking financial companies have nearly doubled to 2.1 per cent, accompanied by loan-to-value ratios rising to 85.4 per cent. Furthermore, the firm noted that multiple borrowing in the unsecured lending segment remains elevated.</p>\n<p>The Reserve Bank of India\u2019s stress tests suggest that while banks remain resilient, severe stress scenarios could expose potential capital weaknesses. Under such conditions, the Common Equity Tier 1 capital ratio for banks could drop to 11.5 per cent, and 18 non-banking financial companies could fall below the 15 per cent capital-to-risk-weighted assets ratio threshold. Additionally, the increasing use of artificial intelligence in finance has elevated cyber risks, yet Citi reports that only 33 per cent of financial institutions possess explicit insurance coverage for these threats.</p>\n<p><strong>Source:</strong> <a href=\"https://www.zeebiz.com/market-news/news-nifty-bank-corrects-35-in-a-month-are-hdfc-bank-icici-bank-and-kotak-bank-worth-buying-407927\" rel=\"nofollow noopener\" target=\"_blank\">zeebiz.com</a></p>",
+      "style_problems_left": [
+        "stock phrase: furthermore,",
+        "stock phrase: additionally,"
+      ],
+      "has_source": true,
+      "source_url": "https://www.zeebiz.com/market-news/news-nifty-bank-corrects-35-in-a-month-are-hdfc-bank-icici-bank-and-kotak-bank-worth-buying-407927",
+      "source_title": "Nifty Bank corrects 3.5% in a month; Are HDFC Bank, ICICI Bank and Kotak Bank worth buying?",
+      "official_source_url": "https://www.zeebiz.com/market-news/news-nifty-bank-corrects-35-in-a-month-are-hdfc-bank-icici-bank-and-kotak-bank-worth-buying-407927",
+      "official_source_label": "zeebiz.com",
+      "sources": [
+        {
+          "url": "https://www.zeebiz.com/market-news/news-nifty-bank-corrects-35-in-a-month-are-hdfc-bank-icici-bank-and-kotak-bank-worth-buying-407927",
+          "label": "zeebiz.com"
+        }
+      ],
+      "reference_text": "Global brokerages Morgan Stanley, Citi, and Macquarie have had a positive view of India\u2019s banking and financial services sector. The brokerages cite improving asset quality and strong capital buffers and robust credit growth. They have cited, however, concerns about pressure on the net interest margin (NIM), risks in gold and unsecured lending, and increasing cyber risks.\nThe brokerage views come at a time when banking stocks are witnessing mixed performance. The Nifty Bank index was trading at 62,461.85, down 191.60 points, or 0.31 per cent, on Thursday.\nThe index has declined 0.78 per cent over the past week and 3.55 per cent over the past month. However, it has gained 14.37 per cent over three months and 8.59 per cent over six months. Its year-to-date return stands at 4.65 per cent, while it has gained 4.87 per cent over the past year.\nBanking stocks: Kotak Mahindra Bank, ICICI Bank, HDFC Bank gain\nAmong individual banking stocks, Kotak Mahindra Bank was trading 1.23 per cent higher, while ICICI Bank gained 0.99 per cent. HDFC Bank advanced 0.95 per cent and State Bank of India (SBI) rose 0.23 per cent.\nOn the losing side, Yes Bank declined 4.81 per cent, followed by AU Small Finance Bank, which fell 2.53 per cent. Bank of Baroda lost 2.38 per cent, while IndusInd Bank declined 2.01 per cent.\nFederal Bank, Union Bank of India, Canara Bank and Punjab National Bank also traded lower.\nMorgan Stanley on India financials: Maintains attractive sector view\nMorgan Stanley has maintained an attractive view on the financials sector. The brokerage expects private banks to report mixed margin trends in the third quarter of FY27, while public sector banks (PSBs) could see a slight improvement.\nIt expects ICICI Bank and RBL Bank to report sequential NIM compression of 10 basis points and 16 basis points, respectively, in Q3FY27. In contrast, PSU banks could see margin expansion of 3-4 basis points quarter-on-quarter.\nOn earnings, Morgan Stanley expects net interest income (NII) growth of 21 per cent year-on-year for ICICI Bank, 18 per cent for Kotak Mahindra Bank and 9 per cent for HDFC Bank.\nCiti on banks and NBFCs: Asset quality remains stable, but risks persist\nCiti expects the banking sector's gross non-performing asset (GNPA) ratio to remain at 1.6 per cent by March 2028. For non-banking financial companies (NBFCs), it sees the GNPA ratio at 2.8 per cent by September 2027.\nThe brokerage said the Reserve Bank of India's (RBI) stress tests indicate that banks remain resilient. However, the assessment also highlights potential vulnerabilities under severe stress scenarios.\nUnder a severe stress scenario, banks' Common Equity Tier 1 (CET1) capital ratio could fall to 11.5 per cent. One bank could breach the minimum capital-to-risk-weighted assets ratio (CRAR) requirement.\nThe stress scenario also suggests that 18 NBFCs could fall below the 15 per cent CRAR threshold.\nCiti flagged gold loans as an area of growing concern. Gross NPAs in NBFC gold loans nearly doubled to 2.1 per cent, while loan-to-value (LTV) ratios increased to 85.4 per cent.\nMultiple borrowing also remains elevated in the unsecured lending segment, adding to the risks for lenders.\nArtificial intelligence (AI) also poses an increasing threat of cyber risks, the brokerage said. Only 33 per cent of financial institutions have explicit insurance cover for such risks, pointing to a potential gap in risk management.\nMacquarie favors private banks over the PSUs lenders\nMacquarie highlighted the improving health of India's banking system, with the gross NPA ratio at 1.8 per cent and provision coverage at 76 per cent.\nThe brokerage noted that the banking system's GNPA ratio is at a multi-decade low, reflecting an improvement in asset quality.\nPrivate banks are also gaining market share in current account and savings account (CASA) deposits. This strengthens their funding advantage and supports their ability to grow credit.\nMacquarie said strong capital and liquidity buffers across the banking system provide support for further credit growth.\nHowever, the brokerage prefers private sector banks over public sector lenders. It also flagged cybersecurity as a key concern for the banking sector.",
+      "format_used": "narrative paragraphs",
+      "source_word_count": 677,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unresolved style problems: ['stock phrase: furthermore,', 'stock phrase: additionally,']",
+      "copied sentence structure from source (2 sentences)",
+      "repetition: key phrases repeated across sections: banking financial, financial companies, gross non, morgan stanley, net interest"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-31T06:33:16.617095+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 3,
+      "topic": "Xiaomi 18 Pro may be the first non-Pixel Android phone to get Google\u2019s AI notification summary feature ahead of its India launch",
+      "category": "Tech",
+      "platform": "general",
+      "discover_angle": "AI\u2011powered notification summaries on a non\u2011Pixel phone is a first for Indian users \u2013 the buzz around Google\u2019s new AI feature combined with a high\u2011profile Xiaomi launch makes it a must\u2011click for anyone wanting the latest AI\u2011driven smartphone experience",
+      "primary_keyword": "Xiaomi 18 Pro AI notification summary",
+      "secondary_keywords": [
+        "Xiaomi 18 Pro launch date",
+        "Google AI notification summaries",
+        "non-Pixel AI feature",
+        "Android AI updates 2026"
+      ],
+      "labels": [
+        "Tech",
+        "AI",
+        "Smartphone Launch"
+      ],
+      "key_facts": [
+        "Xiaomi 18 Pro may be the first non\u2011Pixel phone with Google\u2019s AI notification summary feature",
+        "The AI summary feature is unconfirmed and could miss the scheduled India launch on Jan\u202f7,\u202f2027",
+        "Google\u2019s AI summaries turn lengthy notifications into concise, AI\u2011generated digests, boosting user productivity"
+      ],
+      "source_title": "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
+      "source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
+      "fingerprint": "ab81ecd0be95d225",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Xiaomi 18 Pro may be first non-Pixel phone with Google AI summaries",
+      "slug": "xiaomi-18-pro-ai-summary",
+      "search_description": "Early HyperOS 4 builds suggest the Xiaomi 18 Pro will use Google\u2019s Gemini Nano for AI notification summaries, a first for non-Pixel phones in India.",
+      "image_prompt": "A modern Indian electronics showroom with a sleek Xiaomi 18 Pro box on a polished counter. Behind it, a large digital display shows the Google logo and a mockup of an AI\u2011generated notification summary UI, with short bullet points replacing a long chat thread. Soft ambient lighting highlights the phone packaging, while a subtle reflection on the floor adds depth. The scene feels premium and tech\u2011focused, without any readable text on the screen.",
+      "image_alt": "Xiaomi 18 Pro with Google AI notification summary UI on screen",
+      "html_body": "<p>Early software builds for the upcoming Xiaomi 18 Pro suggest that the device could be\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
+      "source_title": "Xiaomi 18 Pro may be the first non-Pixel phone with Google AI summaries",
+      "official_source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
+      "official_source_label": "Mint",
+      "sources": [
+        {
+          "url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
+          "label": "Mint"
+        }
+      ],
+      "reference_text": "The Xiaomi 18 Pro could become the first non-Pixel smartphone to offer Google's AI-powered notification summaries, with the feature reportedly spotted in early HyperOS 4 builds. It is expected to use Google's on-device Gemini Nano model to condense lengthy notifications, including chat conversations.\nThe finding comes days before the phone's India launch on January 7, 2027, and suggests Google may be preparing to take the feature beyond its own devices. Neither Google nor Xiaomi has confirmed this. References in the software also indicate that the feature is still in development and may not be available at launch.\nAccording to Android Authority, a new \"Notification summary\" setting has appeared in early HyperOS 4 builds for the Xiaomi 18 Pro. It references Google's Android System Intelligence app, suggesting a possible use of Gemini Nano.\nThe feature is expected to be optional and disabled by default. Users may need to give Gemini Nano access to their notifications, which could include private messages and other sensitive information. Since the model runs locally, summaries should be generated on the phone without sending content to cloud servers.\nHowever, the feature does not appear to be ready. AICore, the software that powers Gemini Nano, seems to be a placeholder in these builds. Google has also not added the Xiaomi 18 Pro to its list of supported Gemini Nano devices.\nGoogle first launched AI-powered notification summaries on the Pixel 9 series and later on Pixel phones that support it, in November 2025. The feature is designed to let users quickly glance at long notifications before opening the corresponding apps.\nSamsung has also launched a similar feature in its Galaxy S26 series, with its built-in Gauss AI model. The reported implementation by Xiaomi may be another step towards in-device AI notification management being available on more Android phones.\nSeparately, Xiaomi is preparing to launch the Xiaomi 18 Pro in India on January 7, 2027. The Indian variant is expected to have a 6,000 mAh battery, which may support 90 W wired charging and 50 W wireless charging.\nOther features and specs include a 6.4-inch 120 Hz display, a secondary rear screen and a triple rear-camera setup, all tuned by Leica, with two 200 MP sensors. The Qualcomm Snapdragon 8 Elite Gen 6 may also be used in the smartphone.\nPragya is a Technology reporter with over four years of experience in digital media and content writing. She holds a Master\u2019s degree in Journalism and has covered a wide range of stories spanning space, smartphones, gadgets, artificial intelligence, emerging technologies and the ways technology is transforming everyday life. She focuses on breaking down complex technology and science developments into clear, engaging, and reader-friendly stories, with a keen interest in emerging trends and their real-world impact. Before joining her current newsroom, Pragya worked with News9Live, where she covered the technology beat extensively, reporting on smartphones, consumer technology, AI, space and science, while also contributing to video and visual content. Her experience includes breaking news, explainers, SEO-driven stories, product coverage, interviews, unboxing videos and live event reporting. She has also covered major technology and AI events, giving her experience in both newsroom and on-ground reporting. Beyond journalism, Pragya is an avid gamer and a passionate reader of fiction. She enjoys exploring immersive worlds through games and books, with a particular interest in stories that offer new perspectives, ideas, and experiences.",
+      "format_used": "straight news brief",
+      "source_word_count": 558,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-31T06:42:04.958548+00:00"
   }
 ]
