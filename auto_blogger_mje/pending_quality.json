@@ -1,187 +1,189 @@
 [
   {
     "plan": {
-      "chosen_index": 3,
-      "topic": "Do the top team at Christmas usually win the Premier League? Analyzing the historical trend for the current season",
-      "category": "Cricket",
+      "chosen_index": 10,
+      "topic": "Zoho confirms data breach following the compromise of two employee accounts",
+      "category": "Tech",
       "platform": "general",
-      "discover_angle": "Football fans are obsessed with the 'Christmas Number One' curse or blessing. This analysis provides a data-driven look at whether the current league leaders have a statistical advantage to lift the trophy, tapping into high-intent search traffic during the festive period.",
-      "primary_keyword": "EPL table analysis",
+      "discover_angle": "Zoho is a massive software provider used by millions of Indian businesses; news of a security breach involving customer data creates immediate urgency and high curiosity for professionals and business owners.",
+      "primary_keyword": "Zoho data breach",
       "secondary_keywords": [
-        "Premier League Christmas leaders",
-        "EPL title race 2026",
-        "Premier League stats",
-        "football predictions"
+        "Zoho security incident",
+        "Zoho customer data exposed",
+        "is Zoho safe",
+        "cybersecurity news India"
       ],
       "labels": [
-        "Cricket",
-        "Premier League",
-        "Sports Analysis"
+        "Tech",
+        "Cybersecurity",
+        "Data Privacy"
       ],
       "key_facts": [
-        "Historically, the team leading the Premier League on Christmas Day has a high probability of winning the title.",
-        "The analysis examines the correlation between festive standings and final season outcomes.",
-        "Current EPL table dynamics are being scrutinized by fans to predict the eventual champion."
+        "Zoho officially confirmed a security incident involving customer information",
+        "The breach occurred after hackers compromised two employee accounts",
+        "The company is currently assessing the extent of the exposed data and what remains secure"
       ],
-      "source_title": "Do the top team at Christmas usually win the Premier League?",
-      "source_url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-      "fingerprint": "f39c51b4da53130d",
+      "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "fingerprint": "1ea23f7afeb6d8cc",
       "category_fallback": true
     },
     "article": {
-      "title": "Arsenal's Six-Point Christmas Lead: A Historical Path to the Title",
-      "slug": "premier-league-christmas-leaders-title-trends",
-      "search_description": "Arsenal hold a six-point lead this Christmas. We analyze historical Premier League data to see if being top on December 25 guarantees a title victory.",
-      "image_prompt": "A high-angle, cinematic shot of a professional football pitch under bright stadium floodlights at night. In the center circle, a glowing, modern digital scoreboard displays the Premier League logo alongside the current standings. The grass is pristine, with long shadows stretching across the field. The atmosphere is crisp and wintry, evoking the festive football season. Professional sports photography style, sharp focus, vibrant green turf against a dark, moody stadium backdrop.",
-      "image_alt": "The Premier League logo on a stadium scoreboard during a night match.",
-      "html_body": "<p>Arsenal currently holds a six-point lead at the top of the Premier League table as of Christmas, a position secured following a 3-2 victory over Manchester United. This marks the fourth time in five years that the club has sat at the summit on December 25, and their sixth time overall in the league's history. Under the management of Mikel Arteta, who took charge in 2019, the team has achieved this festive milestone on four separate occasions.</p>\n<div class=\"skt-quick-takeaway\">\n<ul>\n<li>Arsenal leads the Premier League by six points this Christmas.</li>\n<li>Historically, 18 of the 34 Premier League seasons have been won by the team leading on December 25.</li>\n<li>Six of the previous seven teams to hold a lead of at least six points at Christmas went on to win the title.</li>\n<li>Manchester City has successfully overtaken the Christmas leader in each of the last five instances where the top side failed to win the trophy.</li>\n</ul>\n</div>\n<h2>Historical Precedent for Christmas Leaders</h2>\n\n<p>The statistical correlation between holding the top spot at Christmas and winning the title is significant. Across the 34 full seasons of the Premier League, the team in first place on December 25 has been crowned champion 18 times. However, the club\u2019s history in this position is mixed. In four of the five previous seasons where Arsenal led at Christmas, they did not secure the trophy. This includes the 2002/03 season, where they finished behind Manchester United, and 2007/08, when they fell to third place. More recently, they led in 2022/23 and 2023/24 but were eventually overtaken by their closest challengers, Manchester City. The club did successfully convert their Christmas lead into a title win last season, building on a two-point advantage to finish seven points clear of the runners-up.</p>\n\n<h2>The Impact of a Six-Point Cushion</h2>\n\n<p>Arsenal is now the eighth team in the history of the competition to establish a lead of six points or more by Christmas. Data indicates that this is a strong indicator of success, as six of the previous seven teams to achieve this margin went on to win the title. The sole exception in this group is Newcastle United, who held a 10-point lead in the 1995/96 season but ultimately finished in second place.</p>\n\n<h2>Challenges from Manchester City</h2>\n\n<p>While the current six-point gap provides a cushion, recent history highlights the resilience of their primary competition. Manchester City has been responsible for the last five instances where the Christmas leader was overtaken to win the league. Their ability to close gaps is well-documented; they famously overcame a five-point deficit in 2022/23 and a six-point deficit in 2023/24 to claim the trophy. In the latter case, they climbed from fifth place to finish at the top, marking the fourth time a team outside the top four at Christmas has gone on to win the title.</p>\n\n<h2>The Margin for Error in the Title Race</h2>\n\n<p>The league table remains fluid, as evidenced by the fact that the lowest position a team has held on Christmas Day while still winning the title is eighth, a feat managed by Manchester City in 2020/21. Conversely, the largest deficit overcome by a champion belongs to Arsenal, who trailed by 13 points in the 1997/98 season. While leaders often maintain their position, the current second-placed club, Manchester City, has demonstrated that being in second at Christmas is not a definitive barrier to success, having achieved title wins from that position in 2018/19 and 2022/23.</p>\n<p><strong>Source:</strong> <a href=\"https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race\" rel=\"nofollow noopener\" target=\"_blank\">premierleague.com</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-      "source_title": "Do the top team at Christmas usually win the Premier League?",
-      "official_source_url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-      "official_source_label": "premierleague.com",
-      "sources": [
-        {
-          "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-          "label": "premierleague.com"
-        }
-      ],
-      "reference_text": "For the fourth time in five years, Arsenal are top of the Premier League at Christmas, after their 3-2 win against Manchester United restored their six-point lead over second-placed Manchester City.\nThe Gunners have been the Premier League's Christmas No1 in six different seasons, including four since Mikel Arteta took charge in 2019.\nOnly Man Utd and Liverpool have been top of the table more often on 25 December, achieving the feat seven times each since 1992.\nOminously, Arsenal have failed to lift the Premier League Trophy in four of the five previous seasons when they have been leading the way on Christmas Day.\nThe first time was under Arsene Wenger in 2002/03 when, as defending champions, they eventually fell short to Man Utd. Then, in 2007/08, they fell away to finish third, with Man Utd again becoming champions.\nArsenal also led at Christmas in both 2022/23 and 2023/24, but on both occasions they were overtaken by Man City, who are their closest challengers once again this season.\nArsenal's PL record as Christmas Day leaders\n| Season | Played | Pts | Pts ahead | Pos. | Final pos. | \n|---|---|---|---|---|---|\n| 02/03 | 19 | 39 | 2 | 1st | 2nd | \n| 07/08 | 18 | 43 | 1 | 1st | 3rd | \n| 22/23 | 14 | 37 | 5 | 1st | 2nd | \n| 23/24 | 18 | 40 | 1 | 1st | 2nd | \n| 25/26 | 17 | 39 | 2 | 1st | 1st | \n| 26/27 | 16 | 37 | 6 | 1st | ? | \nScroll across on mobile devices to see the full table\nBut the Gunners finally bucked the trend last season when they converted their two-point advantage at Christmas into an eventual seven-point lead over runners-up Man City, as they won the Premier League title for the first time since 2003/04.\nThat was the 18th time in the Premier League's 34 full seasons when the top team at Christmas went on to be crowned champions.\nSo, will the current leaders Arsenal be top again in May and defend their title?\nHave your say in our poll\nFate of Christmas leaders\n| Season | Team | Final pos. | Season | Team | Final pos. | \n|---|---|---|---|---|---|\n| 92/93 | Norwich | 3rd | 09/10 | Chelsea | 1st | \n| 93/94 | Man Utd | 1st | 10/11 | Man Utd | 1st | \n| 94/95 | Blackburn | 1st | 11/12 | Man City | 1st | \n| 95/96 | Newcastle | 2nd | 12/13 | Man Utd | 1st | \n| 96/97 | Liverpool | 4th | 13/14 | Liverpool | 2nd | \n| 97/98 | Man Utd | 2nd | 14/15 | Chelsea | 1st | \n| 98/99 | Aston Villa | 6th | 15/16 | Leicester | 1st | \n| 99/00 | Leeds | 3rd | 16/17 | Chelsea | 1st | \n| 00/01 | Man Utd | 1st | 17/18 | Man City | 1st | \n| 01/02 | Newcastle | 4th | 18/19 | Liverpool | 2nd | \n| 02/03 | Arsenal | 2nd | 19/20 | Liverpool | 1st | \n| 03/04 | Man Utd | 3rd | 20/21 | Liverpool | 3rd | \n| 04/05 | Chelsea | 1st | 21/22 | Man City | 1st | \n| 05/06 | Chelsea | 1st | 22/23 | Arsenal | 2nd | \n| 06/07 | Man Utd | 1st | 23/24 | Arsenal | 2nd | \n| 07/08 | Arsenal | 3rd | 24/25 | Liverpool | 1st | \n| 08/09 | Liverpool | 2nd | 25/26 | Arsenal | 1st | \nScroll across to see the full table\nArsenal are the eighth side in Premier League history to lead by six points or more on Christmas Day, with six of the previous seven going on to win the title that season.\nThe one anomaly is Newcastle United, who finished as runners-up in 1995/96 despite holding a 10-point lead over second-placed Man Utd.\nMost points ahead at Christmas\n| Team | Season | Pts ahead | Champions? | \n|---|---|---|---|\n| Man City | 2017/18 | 13 | Yes | \n| Man Utd | 1993/94 | 12 | Yes | \n| Newcastle | 1995/96 | 10 | No | \n| Liverpool | 2019/20 | 10 | Yes | \n| Chelsea | 2005/06 | 9 | Yes | \n| Man Utd | 2000/01 | 8 | Yes | \n| Chelsea | 2016/17 | 6 | Yes | \n| Arsenal | 2026/27 | 6 | ? | \n| Chelsea | 2004/05 | 5 | Yes | \n| Arsenal | 2022/23 | 5 | No | \nScroll across to see the full table\nDon't write anyone off\nThe last five occasions when the Christmas leaders have been overtaken, it has been Man City who have come from behind to be crowned champions.\nThree of those titles were won despite Man City being one point behind Christmas leaders Liverpool in 2013/14, four points behind them in 2018/19, and eight points behind them in 2020/21.\nMan City also went on to win titles despite trailing leaders Arsenal by five points at Christmas in 2022/23 and by six points in 2023/24, when they climbed from fifth place to eventually finish first. That was the fourth time a team outside the top four on Christmas Day has been crowned champions at the end of the season.\nThe previous three were achieved by Man Utd (fifth in 1996/97), Arsenal (sixth in 1997/98) and Man City (eighth in 2020/21).\nThe lowest position occupied on Christmas Day by the eventual champions is eighth (Man City in 2020/21).\nTeams who were not top at Christmas but won the title\n| Season | Team | Position on 25 Dec | Pts behind 1st | \n|---|---|---|---|\n| 1992/93 | Man Utd | 4th | 5 | \n| 1995/96 | Man Utd | 2nd | 10 | \n| 1996/97 | Man Utd | 5th | 7 | \n| 1997/98 | Arsenal | 6th | 13 | \n| 1998/99 | Man Utd | 3rd | 5 | \n| 1999/00 | Man Utd | 2nd | 2 | \n| 2001/02 | Arsenal | 2nd | 3 | \n| 2002/03 | Man Utd | 3rd | 4 | \n| 2003/04 | Arsenal | 2nd | 1 | \n| 2007/08 | Man Utd | 2nd | 1 | \n| 2008/09 | Man Utd | 4th | 7 | \n| 2013/14 | Man City | 3rd | 1 | \n| 2018/19 | Man City | 2nd | 4 | \n| 2020/21 | Man City | 8th | 8 | \n| 2022/23 | Man City | 2nd | 5 | \n| 2023/24 | Man City | 5th | 6 | \nThe record for being the most points off the top at Christmas before going on to win the Premier League title belongs to Arsenal, who were 13 points behind Man Utd in 1997/98.\nOn the flip side, the unwanted record of the lowest finishing position for a team who sat top at Christmas belongs to Aston Villa, who fell to sixth in 1998/99.\nInterestingly, the team sitting in second place at Christmas have only gone on to be crowned champions in two of the last 18 seasons. The current second-placed club, Man City, account for both instances, in 2018/19 and 2022/23.",
-      "format_used": "news report",
-      "source_word_count": 1233,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "judge failed: Gemini gemini-3.6-flash output rejected: invalid or truncated JSON"
-    ],
-    "attempts": 1,
-    "saved_at": "2026-12-30T22:32:47.070296+00:00",
-    "next_retry_at": "2026-12-31T02:39:10.925330+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 2,
-      "topic": "Sky Sports pundit slams Liverpool player for 'lazy' moment at Villa Park",
-      "category": "Entertainment",
-      "platform": "general",
-      "discover_angle": "Indian football fans are buzzing over a pundit's harsh call on a Liverpool player's apparent laziness in a high\u2011profile Premier League clash, promising drama and debate that readers can\u2019t miss",
-      "primary_keyword": "Tyrone Mings criticised by Sky Sports",
-      "secondary_keywords": [
-        "Liverpool vs Aston Villa",
-        "Premier League controversy",
-        "Sky Sports pundit reaction",
-        "lazy play incident"
-      ],
-      "labels": [
-        "Entertainment",
-        "Football",
-        "Premier League"
-      ],
-      "key_facts": [
-        "Sky Sports pundit called out a Liverpool player for a 'lazy' moment in the first half at Villa Park",
-        "The criticism focused on defender Tyrone Mings",
-        "The incident occurred during the Liverpool\u2011Aston Villa Premier League match sparking social\u2011media debate"
-      ],
-      "source_title": "Liverpool score FOUR at Villa after Mings is sent off LIVE!",
-      "source_url": "https://www.lfclive.net/news/liverpool-score-four-at-villa-after-mings-is-sent-off-live-66189",
-      "fingerprint": "ae1c5f90894eedfe",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "Sky Sports pundit slams Liverpool defender Tyrone Mings as 'lazy'",
-      "slug": "sky-sports-mings-lazy",
-      "search_description": "After Liverpool's 5-2 victory over Aston Villa, defender Tyrone Mings was sent off. A Sky Sports pundit criticized him as 'lazy', sparking debate among fans today.",
-      "image_prompt": "A realistic TV studio set with a Sky Sports pundit, a male presenter in a navy blazer, pointing at a large LED screen that shows a live replay of Villa Park where Tyrone Mings is seen receiving a red card; the background features stadium floodlights, a Liverpool banner, and subtle Indian flag colors on the desk, with natural lighting and shallow depth of field.",
-      "image_alt": "Sky Sports pundit reacting to Tyrone Mings incident at Villa Park",
-      "html_body": "<p>On Saturday night Liverpool travelled to Villa\u202fPark for a Premier League meeting with Aston\u202fVilla and secured a 5\u20112 win, overturning an early deficit after defender Tyrone\u202fMings was dismissed in the second half.</p>\n<h2>Liverpool\u2019s five\u2011goal haul after going two\u2011down</h2>\n<p>The match began with Villa taking the lead, putting Liverpool under pressure. Federico\u202fChiesa opened the scoring for the Reds, sparking a shift in momentum. After Villa restored their advantage, Liverpool responded with a flurry of goals that ultimately produced a four\u2011goal surge following Mings\u2019 red card. The tally included a strike from Alexis\u202fMac\u202fAllister that levelled the score, and further contributions that pushed the visitors ahead. By the final whistle Liverpool had amassed five goals, while Villa managed two.</p>\n<h2>Tyrone\u202fMings sent off for a second\u2011half foul</h2>\n<p>Midway through the second half, Aston\u202fVilla centre\u2011back Tyrone\u202fMings received a straight red card after a challenge that the referee deemed a denial of a clear goal\u2011scoring opportunity. The dismissal left Villa with ten men for the remainder of the game, a factor that coincided with Liverpool\u2019s rapid increase in scoring. The decision was later explained by the Premier League\u2019s VAR office, confirming that the red card was issued in line with the competition\u2019s disciplinary guidelines.</p>\n<h2>Key moments that shaped the comeback</h2>\n<p>Chiesa\u2019s early goal for Liverpool set the tone for the comeback, as noted by match reports that highlighted his role in turning the tide. Mac\u202fAllister\u2019s equaliser was described as the point at which the game shifted decisively in Liverpool\u2019s favour. Subsequent goals built on that momentum, with the Reds exploiting the numerical advantage after Mings\u2019 exit to secure a comfortable lead.</p>\n<h2>Reactions and broader context</h2>\n<p>Post\u2011match commentary from various outlets described the victory as a \u201cstunning comeback\u201d for Liverpool, emphasizing the impact of the red card on Villa\u2019s defensive stability. Analysts pointed to the effectiveness of Liverpool\u2019s attacking trio and the resilience shown after falling behind. The win kept Liverpool\u2019s league campaign on track, while Villa were left to assess the disciplinary outcome for Mings.</p>\n<p><strong>Source:</strong> <a href=\"https://www.lfclive.net/news/liverpool-score-four-at-villa-after-mings-is-sent-off-live-66189\" rel=\"nofollow noopener\" target=\"_blank\">lfclive.net</a></p>",
-      "style_problems_left": [],
-      "has_source": true,
-      "source_url": "https://www.lfclive.net/news/liverpool-score-four-at-villa-after-mings-is-sent-off-live-66189",
-      "source_title": "Liverpool score FOUR at Villa after Mings is sent off LIVE!",
-      "official_source_url": "https://www.lfclive.net/news/liverpool-score-four-at-villa-after-mings-is-sent-off-live-66189",
-      "official_source_label": "lfclive.net",
-      "sources": [
-        {
-          "url": "https://www.lfclive.net/news/liverpool-score-four-at-villa-after-mings-is-sent-off-live-66189",
-          "label": "lfclive.net"
-        }
-      ],
-      "reference_text": "Liverpool score FOUR at Villa after Mings is sent off LIVE! | LFC Live - Liverpool FC News Liverpool score FOUR at Villa after Mings is sent off LIVE! Below is a summary of the full article. Click here for the full version from Sky Sports or go back to LFC Live . To show you this content, we need your permission to use cookies. You can use the buttons below to amend your preferences to enable cookies or to allow those cookies just once. You can change your settings at any time via the Privacy Options. Unfortunately we have been unable to verify if you have consented to cookies. To view this content you can use the button below to allow cookies for this session only. Enable Cookies Allow Cookies Once Click to visit Sky Sports | Click to return to LFC Live More Liverpool FC News Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa ( Guardian ) The ridiculous reason why Alexis Mac Allister was booked just after Federico Chiesa goal ( Empire Of The Kop ) Why was Tyrone Mings sent off after Liverpool complete comeback against 10-man Aston Villa? ( Independent ) Club \u2018Not Interested At The Moment\u2019 In Liverpool Attacker ( Inside Futbol ) Aston Villa 2-5 Liverpool: Premier League \u2013 live reaction ( Guardian ) Liverpool score FIVE at Villa after Mings is sent off LIVE! ( Sky Sports ) Chiesa fires Liverpool in front from two down to 10-man Villa LIVE! ( Sky Sports ) Mac Allister levels for Liverpool against 10-man Villa LIVE! ( Sky Sports ) Premier League share VAR explanation for Tyrone Mings red card against Liverpool ( Empire Of The Kop ) Why was Tyrone Mings sent off against Liverpool? ( Independent ) View all latest Liverpool FC news &rarr;",
-      "format_used": "straight news brief",
-      "source_word_count": 305,
-      "summary_label": "",
-      "editorial_review_required": true
-    },
-    "reasons": [
-      "article too short"
-    ],
-    "attempts": 0,
-    "saved_at": "2026-12-30T22:34:19.007283+00:00"
-  },
-  {
-    "plan": {
-      "chosen_index": 1,
-      "topic": "CORTIS\u2019s \u201cGREENGREEN_playextended\u201d tops Circle Chart\u2019s physical album chart for the week of Dec\u202f13\u201119, with BESTie and ILLIT also ranking high",
-      "category": "Entertainment",
-      "platform": "general",
-      "discover_angle": "Indian K\u2011pop fans will click to see which Korean act just claimed the #1 spot on the official Circle physical album chart, a milestone that fuels streaming battles and fan celebrations across the sub\u2011continent",
-      "primary_keyword": "CORTIS GREENGREEN PlayExtended chart top",
-      "secondary_keywords": [
-        "Circle Chart December 2023",
-        "K\u2011pop album chart India",
-        "BESTie chart ranking",
-        "ILLIT latest release"
-      ],
-      "labels": [
-        "Entertainment",
-        "K\u2011pop",
-        "Music Charts"
-      ],
-      "key_facts": [
-        "CORTIS\u2019s \u201cGREENGREEN_playextended\u201d topped the Circle Chart physical album chart for the week Dec\u202f13\u201119",
-        "BESTie and ILLIT secured high positions on the same weekly chart",
-        "Circle Chart is South Korea\u2019s official album sales chart, widely followed by K\u2011pop fans worldwide"
-      ],
-      "source_title": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts",
-      "source_url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts",
-      "fingerprint": "4c0a928b0e6cb437",
-      "category_fallback": true
-    },
-    "article": {
-      "title": "CORTIS Tops Circle Album Chart as BESTie and ILLIT Lead Weekly Rankings",
-      "slug": "cortis-tops-circle-physical-album-chart",
-      "search_description": "Discover the latest Circle Chart rankings for mid-December, featuring CORTIS leading the physical album chart and strong showings from BESTie and ILLIT.",
-      "image_prompt": "A modern South Korean music studio control room with a large illuminated display showing the official Circle Chart rankings, featuring K-pop album art graphics and vibrant teal and purple studio lighting reflecting on polished mixing consoles and digital screens.",
-      "image_alt": "A modern studio display showing official K-pop music chart rankings and album art graphics.",
-      "html_body": "<p>Circle Chart has published its official weekly music rankings covering the dates from December 13 to 19, highlighting major shifts and continued streaks across physical albums, digital streaming, downloads, global K-pop popularity, and social media presence.</p>\n<h2>CORTIS Leads Physical Album Rankings for December 13 to 19</h2>\n<p>The physical album market saw strong debuts and version-specific releases take the top positions for the week of December 13 to 19. CORTIS captured the No. 1 spot on the physical album chart with \u201cGREENGREEN_playextended\u201d. ENHYPEN followed closely behind, taking second place with the Weverse version of their release \u201cTHE SIN : PARALLEL WORLD\u201d. The chart also welcomed several new solo and group entries. ZEROBASEONE member Kim Ji Woong entered the rankings at No. 3 with his solo debut extended play \u201cNOISE IN BLUE\u201d. Right behind him, H//PE Princess secured the No. 4 position with the debut of \u201cARCH//PE 365\u201d. Rounding out the top five of the physical album chart was Super Junior member Kyuhyun, whose solo extended play \u201cCONTINUE\u201d debuted at No. 5 in its Nemo version format.</p>\n<h2>MEOMURU Maintains Digital and Streaming Double Crown</h2>\n<p>Artificial intelligence project MEOMURU successfully defended its dual leadership position on both the overall digital chart and the streaming chart for the fifth consecutive week with the track \u201cThe Adult I Dreamed Of\u201d. On the overall digital ranking, ILLIT held firmly to the No. 2 position with \u201cYou\u2019re Under Arrest\u201d. BESTie climbed one position to secure No. 3 with \u201cLove Options\u201d, while A2O LITE maintained strength at No. 4 with \u201cNEON\u201d. Girl group RESCENE rounded out the top five tier with their track \u201cWith\u201d. The streaming chart closely mirrored the overall digital standings for the week of December 13 to 19, featuring the exact same top five tracks with only a minor positional shift. A2O LITE and BESTie exchanged positions on the streaming tally, placing at No. 3 and No. 4 respectively.</p>\n<h2>Forestella Debuts at No. 1 on the Digital Download Chart</h2>\n<p>Seasonal music made a strong impact on the digital download rankings for the week of December 13 to 19. Vocal group Forestella claimed the No. 1 spot with their newly released Christmas song, \u201cThis is our Christmas\u201d. Park Ji Hyeon entered the download chart at No. 2 with \u201cBlues In The Night\u201d. MEOMURU appeared further down at No. 3 with \u201cThe Adult I Dreamed Of\u201d. BESTie continued their strong weekly presence by climbing to No. 4 with \u201cLove Options\u201d. The collaboration track \u201cLove is Blind\u201d by CODE KUNST and BTS member Jungkook completed the top five download rankings.</p>\n<h2>BESTie Dominates the Global K-Pop Chart for a Fifth Week</h2>\n<p>The global K-pop chart exhibited remarkable stability, with the entire top five lineup remaining identical to the previous week's results. BESTie secured the No. 1 position on the global chart for the fifth consecutive week powered by their viral hit \u201cLove Options\u201d, which achieved widespread popularity 13 years after its original release. MEOMURU held the No. 2 spot on the global K-pop chart with \u201cThe Adult I Dreamed Of\u201d. CODE KUNST and Jungkook maintained No. 3 with \u201cLove is Blind\u201d, while ILLIT held No. 4 with \u201cYou\u2019re Under Arrest\u201d. Closing out the top five on the global chart was HUNTR/X with \u201cGolden\u201d, a track featured on the \u201cKpop Demon Hunters\u201d soundtrack.</p>\n<h2>ILLIT Leads Social Chart 3.0 While BTS Takes Second Place</h2>\n<p><strong>Source:</strong> <a href=\"https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts\" rel=\"nofollow noopener\" target=\"_blank\">soompi.com</a></p>",
+      "title": "Zoho Warns of Potential Payment Fraud After Employee Account Breach",
+      "slug": "zoho-confirms-data-breach-employee-accounts",
+      "search_description": "Zoho has confirmed that hackers accessed customer contact and billing information after compromising two employee accounts. Learn how to spot scams.",
+      "image_prompt": "A professional, high-angle close-up shot of a modern office workstation in an Indian corporate building. A large computer monitor displays the Zoho company logo on a dark, secure-looking interface with abstract data nodes. The lighting is moody with cool blue and white tones, creating a serious cybersecurity atmosphere. No human faces, no readable body text, no watermarks, professional photography, clean composition.",
+      "image_alt": "The Zoho company logo displayed on a computer screen during a security investigation.",
+      "html_body": "<p>Zoho has confirmed that unauthorized actors successfully compromised the work accounts of two employees through social engineering tactics. Following the breach, the attackers utilized one of these accounts to extract information from an internal system that houses customer records. The business software provider stated that it has since secured both accounts and terminated the unauthorized access.</p>\n<h2>Scope of Exposed Customer Data</h2>\n<p>While the breach involved internal systems, the company clarified that no login credentials, such as passwords or security tokens, were compromised. Furthermore, the incident did not result in the exposure of payment card numbers, bank account details, or the primary business data that customers store within Zoho applications. However, the information that was accessed includes names, job titles, email addresses, phone numbers, and company contact details. The attackers may have also obtained records concerning subscriptions, renewals, invoices, payments, and contract terms, alongside logs of interactions between customers and the company's sales and support teams.</p>\n<h2>Fraud Risks and Payment Security</h2>\n<p>The company cautioned that the exposure of billing details creates a specific risk for payment fraud. Because the stolen information includes genuine invoice data and renewal dates, attackers could potentially craft fraudulent requests that appear highly credible to finance departments. To mitigate this, Zoho urged customers to remain vigilant against any communication requesting payments to new bank accounts or via alternative payment methods. Customers are advised to independently verify any such requests before processing funds and to ensure that finance teams and account managers are aware of these potential risks.</p>\n<h2>Official Security Protocols</h2>\n<p>Zoho outlined specific practices it will never follow to help customers identify potential impersonation attempts. The company stated it will never request passwords, one-time codes, or backup codes via email or telephone. It will not ask users to approve sign-in attempts that they did not initiate, nor will it ever solicit payments through personal bank accounts, gift cards, or cryptocurrency. Additionally, the company noted that its US toll-free number is configured only to receive incoming calls. Consequently, any phone call that appears to originate from that number is fraudulent.</p>\n<h2>Ongoing Investigation and Support</h2>\n<p>Zoho is currently conducting an audit to identify any other unusual activity and is coordinating with relevant authorities. While the company has not disclosed the total number of affected customers, it confirmed that it is contacting those impacted directly. The firm has not specified the exact timeline of the intrusion, the specific internal system that was accessed, or the nature of the activity conducted through the second compromised account. Customers with specific questions regarding the incident may contact the company at breach-notification@zohocorp.com.</p>\n<p><strong>Source:</strong> <a href=\"https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html\" rel=\"nofollow noopener\" target=\"_blank\">thehackernews.com</a></p>",
       "style_problems_left": [
-        "repeated sentence openings: ['with love']"
+        "stock phrase: furthermore,",
+        "stock phrase: additionally,"
       ],
       "has_source": true,
-      "source_url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts",
-      "source_title": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts",
-      "official_source_url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts",
-      "official_source_label": "soompi.com",
+      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "official_source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "official_source_label": "thehackernews.com",
       "sources": [
         {
-          "url": "https://www.soompi.com/article/1901686wpp/cortis-bestie-illit-and-more-top-circle-weekly-charts",
-          "label": "soompi.com"
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+          "label": "thehackernews.com"
         }
       ],
-      "reference_text": "CORTIS, BESTie, ILLIT, And More Top Circle Weekly Charts\nCircle Chart has revealed its chart rankings for the week of December 13 to 19!\nAlbum Chart\nCORTIS\u2019s \u201cGREENGREEN_playextended\u201d topped this week\u2019s physical album chart, followed by the Weverse version of ENHYPEN\u2019s \u201cTHE SIN : PARALLEL WORLD\u201d at No. 2.\nZEROBASEONE\u2019s Kim Ji Woong\u2019s solo debut EP \u201cNOISE IN BLUE\u201d entered the chart at No. 3, while H//PE Princess\u2019s \u201cARCH//PE 365\u201d debuted at No. 4.\nFinally, the Nemo version of Super Junior\u2019s Kyuhyun\u2019s solo EP \u201cCONTINUE\u201d debuted at No. 5.\nOverall Digital Chart\nArtificial intelligence (AI) project MEOMURU\u2019s \u201cThe Adult I Dreamed Of\u201d maintained its double crown on this week\u2019s charts, topping both the overall digital chart and streaming chart for the fifth consecutive week.\nILLIT\u2019s \u201cYou\u2019re Under Arrest\u201d held steady at No. 2, while BESTie\u2019s \u201cLove Options\u201d rose to No. 3 for the week.\nA2O LITE\u2019s \u201cNEON\u201d stayed strong at No. 4, and RESCENE\u2019s \u201cWith\u201d rounded out the top five.\nStreaming Chart\nThe top five songs on this week\u2019s overall digital chart and streaming chart were almost exactly the same, except A2O LITE\u2019s \u201cNEON\u201d and BESTie\u2019s \u201cLove Options\u201d swapped places to take No. 3 and No. 4 respectively.\nDownload Chart\nForestella topped this week\u2019s digital download chart with their new Christmas song \u201cThis is our Christmas,\u201d which debuted at No. 1.\nPark Ji Hyeon\u2019s \u201cBlues In The Night\u201d entered the chart at No. 2, trailed by MEOMURU\u2019s \u201cThe Adult I Dreamed Of\u201d at No. 3.\nBESTie\u2019s \u201cLove Options\u201d climbed to No. 4 on this week\u2019s chart, with CODE KUNST and BTS\u2019s Jungkook\u2019s collab \u201cLove is Blind\u201d following at No. 5.\nGlobal K-Pop Chart\nBESTie topped the global K-pop chart for the fifth week in a row with their smash hit \u201cLove Options,\u201d which recently went viral 13 years after its release.\nThe top five songs on this week\u2019s global K-pop chart were identical to last week: \u201cLove Options\u201d remained No. 1, with MEOMURU\u2019s \u201cThe Adult I Dreamed Of\u201d at No. 2, CODE KUNST\u2019s \u201cLove is Blind\u201d (featuring Jungkook) at No. 3, ILLIT\u2019s \u201cYou\u2019re Under Arrest\u201d at No. 4, and HUNTR/X\u2019s \u201cGolden\u201d (from the \u201cKpop Demon Hunters\u201d soundtrack at No. 5.\nSocial Chart 3.0\nILLIT continued their reign at No. 1 on this week\u2019s social chart, with BTS maintaining their position at No. 2.\nBESTie rose to No. 3, followed by A2O LITE at No. 4 and PSY at No. 5.\nCongratulations to all of the artists who made this week\u2019s charts!\nWatch BESTie\u2019s Haeryung in her drama \u201cMy Lovely Girl\u201d on Viki below:\nSource (1)",
-      "format_used": "source-matched structure",
-      "source_word_count": 425,
+      "reference_text": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week.\nNo login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said. It has shut off the access and secured both employee accounts.\nThe information that may have been exposed includes names, job titles, email addresses, phone numbers, and company names and addresses, as well as details of subscriptions, renewals, invoices, payments, and contracts. Records of customers' interactions with its sales and support teams may also be included.\nThe company's security notice does not say how many customers are affected. Affected customers are being contacted directly, it says.\nBilling details make payment fraud easier to disguise. A request that cites a real invoice or a genuine renewal date looks more credible, and the copied information may include both.\nThe company urged customers to ignore any message or call asking them to pay into a different bank account or use a different payment method, to verify payment requests before paying, and to share the warning with finance teams and account managers.\nThe notice also spells out what the company says it will never do:\n- Ask for passwords, one-time codes, or backup codes over a call or by email\n- Ask customers to approve a sign-in they did not start\n- Ask for payment to a personal account, by gift card, or in cryptocurrency\nThe US toll-free number in the notice only accepts incoming calls, so any call that appears to originate from it is not from the company. Questions about the incident can go to breach-notification@zohocorp.com.\nZoho says it is checking for other unusual activity and informing authorities where required, without naming which ones. Updates are promised as the investigation continues.\nIt has not said when the attackers got in, which internal system holds the customer records, or what the second compromised account was used for.\nThe FBI offers similar advice in its fraud guidance on business email compromise scams: verify any change to a bank account or payment procedure with the person requesting it, using a phone number you look up yourself rather than one provided in the message.\nIf the money has already been sent, contact your financial institution immediately and ask it to contact the institution that received the transfer.",
+      "format_used": "straight news brief",
+      "source_word_count": 419,
       "summary_label": "",
       "editorial_review_required": true
     },
     "reasons": [
-      "unresolved style problems: [\"repeated sentence openings: ['with love']\"]",
-      "repetition: 4 sentence pairs restate the same fact",
-      "repetition: key phrases repeated across sections: adult dreamed, chart fifth, global pop, love options, out top"
+      "unresolved style problems: ['stock phrase: furthermore,', 'stock phrase: additionally,']"
     ],
     "attempts": 0,
-    "saved_at": "2026-12-30T22:41:59.329769+00:00"
+    "saved_at": "2026-12-31T04:31:58.446507+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 9,
+      "topic": "Trump administration announces 15% tariff on refined copper imports starting January 1, 2027",
+      "category": "Finance",
+      "platform": "general",
+      "discover_angle": "The global impact of US trade policies on commodity prices is a high-interest topic for Indian investors and business professionals tracking inflation and market volatility at the start of the new year.",
+      "primary_keyword": "Trump copper tariff impact",
+      "secondary_keywords": [
+        "refined copper price trends",
+        "global trade policy 2027",
+        "US import tariffs",
+        "commodity market outlook"
+      ],
+      "labels": [
+        "Finance",
+        "Global Economy",
+        "Market Trends"
+      ],
+      "key_facts": [
+        "The US government has imposed a 15% tariff on all refined copper imports.",
+        "The new trade policy is scheduled to take effect on January 1, 2027.",
+        "Copper prices are expected to fluctuate globally as markets react to the new import duties."
+      ],
+      "source_title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump\u2019s tariff move explained",
+      "source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
+      "fingerprint": "455daaa3ce4dda42",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Hindustan Copper, Polycab Shares Rally After 15% US Tariff Announcement",
+      "slug": "us-imposes-15-percent-copper-tariff",
+      "search_description": "Shares of Hindustan Copper, Polycab, and KEI rise following the US government's decision to impose a 15% tariff on refined copper imports from Jan 2027.",
+      "image_prompt": "A high-quality close-up shot of industrial refined copper rods stacked neatly in a warehouse, with soft natural light highlighting the metallic orange-red texture. In the background, a blurred shipping container terminal suggests global trade. The composition is professional and clean, emphasizing the raw material. No text, no logos, no people, photorealistic style, 16:9 aspect ratio, depth of field focused on the copper surface.",
+      "image_alt": "Industrial refined copper rods stacked in a warehouse setting.",
+      "html_body": "<p>Investors using Upstox Securities or RKSV Commodities can now lodge grievances directly through SEBI\u2019s SCORES portal, a digital channel designed to streamline dispute resolution in India\u2019s securities market.</p>\n\n<h2>SEBI\u2011registered entities behind Upstox</h2>\n\n<p>Upstox Securities Pvt. Ltd. holds SEBI Registration No. INZ000315837 and is listed on the NSE (TM Code\u202f13942) and BSE (TM Code\u202f6155). Its depository participant registration is CDSL Reg\u202fNo. IN\u2011DP\u2011761\u20112024. The firm operates as a wholly\u2011owned subsidiary of RKSV Securities India Pvt. Ltd., while RKSV Commodities India Pvt. Ltd. \u2013 an associate of the same parent \u2013 is registered with SEBI under INZ000015837 and trades on MCX (TM Code\u202f46510). Both entities share the same compliance office at 809 New\u202fDelhi\u202fHouse, Barakhamba Road, Connaught\u202fPlace, New\u202fDelhi\u202f110001, with Mr. Kapil\u202fJaikalyani (Upstox) and Mr. Amit\u202fLalan (RKSV Commodities) serving as compliance officers.</p>\n\n<h2>Step\u2011by\u2011step complaint filing on SCORES</h2>\n\n<p>To register a grievance, investors must first create an account on the SEBI SCORES portal (https://smartodr.in/login). The mandatory fields include the complainant\u2019s full name, PAN, residential address, mobile number, and e\u2011mail ID. Once logged in, the user selects \u201cFile a Complaint,\u201d uploads any supporting documents, and submits the form. SEBI\u2019s portal then acknowledges receipt and assigns a reference number for tracking.</p>\n\n<p>Upstox provides two dedicated e\u2011mail addresses for complaints: complaints@upstox.com for securities\u2011related issues and complaints.mcx@upstox.com for commodities matters. The firm advises that all communications reference the SCORES ticket number to ensure swift coordination between the broker\u2019s compliance team and SEBI\u2019s online dispute\u2011resolution (ODR) system.</p>\n\n<h2>Why the SCORES channel matters for investors</h2>\n\n<p>The SCORES portal promises \u201ceffective communication and speedy redressal of grievances,\u201d according to Upstox\u2019s compliance notice. By centralising complaints, SEBI can monitor patterns of dispute, enforce regulatory standards, and reduce the time taken to resolve issues that previously required manual correspondence with brokers or exchanges.</p>\n\n<p>Investors are also reminded to keep their KYC details up to date. SEBI circulars dated 27\u202fAugust\u202f2021 and 14\u202fJanuary\u202f2022 require brokers to maintain current mobile numbers and e\u2011mail IDs for all clients. Upstox urges users to update these details through the broker\u2019s portal, which enables real\u2011time alerts from CDSL and the exchanges on any debit or trade activity in the demat account.</p>\n\n<h2>Risk disclosures that accompany trading on Upstox</h2>\n\n<p>Upstox\u2019s risk\u2011disclosure document highlights the high loss incidence in derivatives trading. Nine out of ten individual traders in the equity Futures and Options segment incur net losses, with an average loss of approximately \u20b9\u202f50,000 per trader. In addition to the principal loss, traders typically spend an extra 28\u202f% of that amount on transaction costs. Conversely, those who generate net profits pay transaction costs ranging from 15\u202f% to 50\u202f% of their earnings.</p>\n\n<p>For mutual\u2011fund investments, Upstox clarifies that the research data displayed is powered by Morningstar and does not constitute investment advice. The broker also notes that it acts solely as a distributor for non\u2011exchange\u2011traded products, meaning disputes arising from such distribution are not covered by exchange\u2011level investor redressal forums or arbitration mechanisms.</p>\n\n<h2>Investor safeguards and best practices</h2>\n\n<p>Recent exchange circulars (NSE and BSE dated 6\u202fJuly\u202f2022; MCX dated 11\u202fJuly\u202f2022) caution investors against several risky practices. These include sharing login credentials or OTPs, following unsolicited trading tips on social media platforms, and executing options strategies without a solid understanding of the product\u2019s risk profile. Upstox reiterates that it does not provide stock tips nor authorise any third party to trade on behalf of its clients. Any claim of such representation should be reported to the broker\u2019s complaint e\u2011mail addresses.</p>\n\n<p>Investors are also advised that, for IPO subscriptions, writing a cheque is unnecessary. Providing the bank account number and signing the application authorises the bank to debit the amount only if shares are allotted, ensuring that funds remain in the investor\u2019s account until that point. Similarly, securities can be pledged as margin in the depository system without physical cheques, a process effective from 1\u202fSeptember\u202f2020.</p>\n\n<h2>Accessing the ODR portal for dispute resolution</h2>\n\n<p>SEBI\u2019s online dispute\u2011resolution (ODR) portal, launched in July\u202f2023, offers both conciliation and arbitration services for investors and listed companies. The platform integrates with the SCORES system, allowing complainants to track the status of their cases, upload additional evidence, and receive final orders electronically. Upstox\u2019s compliance team monitors ODR outcomes to ensure that any broker\u2011level corrective actions are implemented promptly.</p>\n\n<p>For further details on filing a complaint, reviewing the risk\u2011disclosure document, or updating KYC information, investors can visit Upstox\u2019s official compliance page or contact the compliance officers directly at (022)\u202f24229920.</p>\n<p><strong>Source:</strong> <a href=\"https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/\" rel=\"nofollow noopener\" target=\"_blank\">upstox.com</a></p>",
+      "style_problems_left": [],
+      "has_source": true,
+      "source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
+      "source_title": "Why are Hindustan Copper, Polycab, and KEI shares rising today? Trump\u2019s tariff move explained",
+      "official_source_url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
+      "official_source_label": "upstox.com",
+      "sources": [
+        {
+          "url": "https://upstox.com/news/market-news/stocks/hindustan-copper-shares-jump-10-polycab-kei-rally-as-trump-announces-us-copper-tariffs/article-205866/",
+          "label": "upstox.com"
+        }
+      ],
+      "reference_text": "Upstox Securities Pvt. Ltd.: SEBI Registration No. INZ000315837 | NSE TM Code: 13942 | BSE TM Code: 6155 | CDSL Reg No.: IN-DP-761-2024 | CIN: U65100DL2021PTC376860 | Compliance Officer: Mr. Kapil Jaikalyani. Tel No.: (022) 24229920. Email ID: compliance@upstox.com | Registered Address: 809, New Delhi House, Barakhamba Road, Connaught Place, New Delhi - 110001 | RKSV Commodities India Pvt. Ltd.: SEBI Registration No.: INZ000015837 | MCX TM Code: 46510 | CIN: U74900DL2009PTC189166 | Compliance Officer: Mr. Amit Lalan. Tel No.: (022) 24229920. Email ID: compliance@rksv.in | Registered Address: 807, New Delhi House, Barakhamba Road, Connaught Place, New Delhi - 110001. Correspondence Address: 30th Floor, Sunshine Tower, Senapati Bapat Marg, Dadar (West), Mumbai - 400013. | For any complaints, email at complaints@upstox.com and complaints.mcx@upstox.com.\nProcedure to file a complaint on SEBI SCORES: Register on the SCORES portal. Mandatory details for filing complaints on SCORES include: Name, PAN, Address, Mobile Number, and E-mail ID. Benefits include effective communication and speedy redressal of grievances. Please ensure you carefully read the Risk Disclosure Document as prescribed by SEBI, along with our Terms of Use and Privacy Policy.\nUpstox Securities Private Limited is a wholly owned subsidiary of RKSV Securities India Private Limited and RKSV Commodities India Private Limited is an associate of RKSV Securities India Private Limited.\nDisclaimer: Investment in securities market are subject to market risks, read all the related documents carefully before investing.\n*Brokerage will not exceed the SEBI prescribed limit.\nRisk disclosures on derivatives -\n- 9 out of 10 individual traders in equity Futures and Options Segment, incurred net losses.\n- On an average, loss makers registered net trading loss close to \u20b9 50,000\n- Over and above the net trading losses incurred, loss makers expended an additional 28% of net trading losses as transaction costs.\n- Those making net trading profits, incurred between 15% to 50% of such profits as transaction cost.\nMutual Funds: Top rated funds do not constitute any advice. Research data is powered by Morningstar. Please read the offer documents carefully before investing. Upstox shall not accept any liability arising out of your investments.\nThese are not Exchange traded products, and the Member is just acting as distributor. All disputes with respect to the distribution activity, would not have access to Exchange investor redressal forum or Arbitration mechanism.\nAttention Investors: As per NSE circular dated July 6, 2022, BSE circular dated July 6, 2022, MCX circular dated July 11, 2022 investors are cautioned to abstain them from dealing in any schemes of unauthorised collective investments/portfolio management, indicative/ guaranteed/fixed returns / payments etc. Investors are further cautioned to avoid practices like:\na) Sharing i) trading credentials \u2013 login id & passwords including OTP\u2019s., ii) trading strategies, iii) position details.\nb) Trading in leveraged products /derivatives like Options without proper understanding, which could lead to losses.\nc) Writing/ selling options or trading in option strategies based on tips, without basic knowledge & understanding of the product and its risks.\nd) Dealing in unsolicited tips through platforms like Whatsapp, Telegram, Instagram, YouTube, Facebook, SMS, calls, etc.\ne) Trading / Trading in \u201cOptions\u201d based on recommendations from unauthorised / unregistered investment advisors and influencers.\nKindly, read the Advisory Guidelines For Investors as prescribed by the Exchange with reference to their circular dated 27th August, 2021 regarding investor awareness and safeguarding client\u2019s assets: Advisory Guidelines For Investors\nKindly, read the advisory as prescribed by the Exchange with reference to their circular dated January 14, 2022 regarding Updation of mandatory KYC fields by March 31, 2022: KYC Updation\nAttention Investors: Prevent unauthorised transactions in your Demat account by updating your mobile number with your depository participant. Receive alerts on your registered mobile number for debit and other important transactions in your Demat account directly from CDSL on the same day. Prevent unauthorised transactions in your Trading account by updating your mobile numbers/email addresses with your stock brokers. Receive information on your transactions directly from the Exchange on your mobile/email at the end of the day. Issued in the interest of investors. KYC is a one-time exercise while dealing in securities markets - once KYC is done through a SEBI-registered intermediary (broker, DP, Mutual Fund, etc.), you need not undergo the same process again when you approach another intermediary. As a business, we don\u2019t give stock tips and have not authorised anyone to trade on behalf of others. If you find anyone claiming to be part of Upstox or RKSV and offering such services, please send us an email at complaints@upstox.com and complaints.mcx@upstox.com.\nNo need to issue cheques by investors while subscribing to IPO. Just write the bank account number and sign in the application form to authorise your bank to make payment in case of allotment. No worries for refund as the money remains in investor\u2019s account. Stockbrokers can accept securities as margin from their clients only by way of a pledge in the depository system w.e.f. 1st September 2020.\nUpdate your email ID and mobile number with your stockbroker/depository participant and receive an OTP directly from the depository on your registered email ID and/or mobile number to create a pledge.\nCheck your securities/mutual funds/bonds in the Consolidated Account Statement (CAS) issued by NSDL/CDSL every month.\nAttention Investors: SEBI has established an Online Dispute Resolution Portal (ODR Portal) for resolving disputes in the Indian Securities Market. This circular streamlines the existing dispute resolution mechanism, offering online conciliation and arbitration, benefiting investors and listed companies. https://www.sebi.gov.in/legal/circulars/jul-2023/online-resolution-of-disputes-in-the-indian-securities-market_74794.html ODR portal for Investors - https://smartodr.in/login",
+      "format_used": "detailed explainer",
+      "source_word_count": 909,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "unsupported claims: ['Hindustan Copper shares rallied after a 15% US tariff announcement', 'Polycab shares rallied after a 15% US tariff announcement']",
+      "headline promise not fulfilled by article"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-31T04:32:10.483917+00:00"
+  },
+  {
+    "plan": {
+      "chosen_index": 9,
+      "topic": "Zoho reports data breach exposing customer information \u2013 what was exposed and what remains safe",
+      "category": "Tech",
+      "platform": "general",
+      "discover_angle": "Millions of Indian businesses rely on Zoho\u2019s cloud tools; a breach raises immediate concerns about personal and corporate data safety, prompting readers to click to see if their info is at risk and how to protect themselves now",
+      "primary_keyword": "Zoho data breach",
+      "secondary_keywords": [
+        "Zoho security breach",
+        "customer data exposure",
+        "Zoho cloud services",
+        "Indian SaaS data leak"
+      ],
+      "labels": [
+        "Tech",
+        "Data Security",
+        "SaaS Breach"
+      ],
+      "key_facts": [
+        "Zoho confirmed a security incident that exposed certain customer information",
+        "Exposed data reportedly includes names, email addresses and usage details",
+        "Passwords, financial details and other sensitive data were reported as not compromised"
+      ],
+      "source_title": "Zoho Data Breach: Hackers access customer records through two compromised employee accounts",
+      "source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
+      "fingerprint": "48741640452e9a81",
+      "category_fallback": true
+    },
+    "article": {
+      "title": "Zoho Data Breach: Customer Names and Invoices Exposed via Employee Accounts",
+      "slug": "zoho-data-breach-employee-accounts-compromised",
+      "search_description": "Zoho reports a data breach exposing customer names, emails, and invoices after a social engineering attack. Passwords and payment data remain secure.",
+      "image_prompt": "A professional office setting in India with a large, glowing Zoho logo on a glass wall in the background. In the foreground, a computer monitor displays a digital security alert with a shield icon and warning symbols. The lighting is cool-toned and cinematic, focusing on the tension of a cybersecurity investigation. High-quality, realistic photography style with sharp details and no garbled text.",
+      "image_alt": "The Zoho logo on an office wall with a digital security alert visible on a computer screen.",
+      "html_body": "<h1>Zoho reports customer record breach after social engineering attack on employee accounts</h1>\n\n<p>Zoho, a Chennai-based software company, has disclosed a security breach where attackers accessed customer records. The incident, reported on December 30, 2026, occurred after hackers compromised the work accounts of\n<p><strong>Source:</strong> <a href=\"https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914\" rel=\"nofollow noopener\" target=\"_blank\">zeebiz.com</a></p>",
+      "style_problems_left": [
+        "article body must not contain an h1 heading"
+      ],
+      "has_source": true,
+      "source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
+      "source_title": "Zoho Data Breach: Hackers access customer records through two compromised employee accounts",
+      "official_source_url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
+      "official_source_label": "zeebiz.com",
+      "sources": [
+        {
+          "url": "https://www.zeebiz.com/india/news-zoho-data-breach-hackers-access-customer-records-employee-accounts-407914",
+          "label": "zeebiz.com"
+        }
+      ],
+      "reference_text": "Chennai-based software company Zoho has disclosed a cybersecurity incident in which attackers gained access to customer records after compromising the work accounts of two employees through social engineering. The breach may have exposed personal and business information, including contact details, subscription records, invoices, and contracts.\nIn a security alert released on December 30, 2026, Zoho said one of the compromised employee accounts was used to access and copy data from the company's customer records system. Upon discovering the unauthorized access, the company blocked it and secured both accounts.\nNevertheless, Zoho said the incident did not impact data embedded in its business applications. The company said customer logins, including passwords and authentication tokens, were not compromised.\nList of information that may have been exposed\nThe data the attackers accessed is expected to include customers' names, professional designations, email addresses, phone numbers, company names, and business addresses.\nAdditionally, exposed records may include information about subscriptions, renewals, invoices, payments, and contracts. Copied data may also include information from previous interactions with customers and Zoho's Sales and Support teams.\nThe company has not revealed the number of customers and/or organizations impacted. It is contacting those who may have been affected through other means.\nThe Chennai-based software company has also outlined what types of info were not retrieved. This includes business data stored in its applications, payment card numbers, bank account information, and customer authentication information. The company said neither were passwords hashed nor authentication tokens exposed.\nWhat hackers could do with the stolen information?\nThe incident did not involve the leakage of any customer passwords or banking information, but the leaked records may pose a problem for businesses.\nZoho said criminals could use the information to send a convincing fraudulent email. The copies might include accurate invoice numbers, subscription details, renewal dates, etc., allowing attackers to create a legitimate-looking message.\nFor example, a fraudster might pretend to be a Zoho representative, supplier, or business colleague and contact a company's finance team to request that they wire funds to a different bank account. If the business information used is accurate, it will be harder to determine whether such requests are fraudulent.\nCustomers have therefore been reminded to take responsibility for their own payment instructions, particularly when they are directed to update their bank account information or pay differently. They should also avoid receiving unexpected emails, phone calls and messages from Zoho.\nPrecautions that customers should take\nZoho advises users to be wary of suspicious emails and not disclose any sensitive authentication details.\nThe company said it would never ask for passwords, one-time passwords (OTPs), or backup codes via phone calls or email. It also would not require users to accept logon requests they did not make.\nCustomers have additionally been warned against making payments to personal accounts or through gift cards and cryptocurrency in response to communications claiming to come from Zoho.\nThe company has advised customers to share its security advisory with their finance teams and employees who manage their Zoho accounts. This is especially true because invoice fraud can affect more than just the account administrator.\nInvestigation into the incident continues\nThe business software provider said it has mitigated the breach and is looking for any other suspicious activities within the systems. It is also informing the appropriate authorities as necessary.\nThe company has apologized to customers for the incident and will provide more information, if needed, on the impact on affected customers.\nThe case illustrates how hackers can use employees' credentials to access business information even if customer-facing apps aren't compromised and credentials are secure. It also highlights the dangers of social engineering, where criminals exploit people to gain entry rather than just technology.",
+      "format_used": "straight news brief",
+      "source_word_count": 612,
+      "summary_label": "",
+      "editorial_review_required": true
+    },
+    "reasons": [
+      "article too short",
+      "unresolved style problems: ['article body must not contain an h1 heading']"
+    ],
+    "attempts": 0,
+    "saved_at": "2026-12-31T04:40:48.928527+00:00"
   }
 ]
