@@ -54,11 +54,11 @@
       "editorial_review_required": true
     },
     "reasons": [
-      "unsupported claims: [\"The article claims Manchester City climbed from fifth place to finish first in 2023/24; the reference table for 'Teams who were not top at Christmas but won the title' lists Man City as 5th in 2023/24, but the reference text for 'Don't write anyone off' states they were trailing leaders Arsenal by six points at Christmas in 2023/24, and the 'Fate of Christmas leaders' table shows Arsenal were 1st at Christmas in 23/24, not that Man City climbed from 5th to 1st (the table shows they were 2nd at Christmas in 23/24).\", \"The article claims Manchester City won the title in 2022/23 after trailing by five points at Christmas; the reference table 'Teams who were not top at Christmas but won the title' lists Man City as 2nd at Christmas in 22/23, 5 points behind.\"]",
-      "repetition score 4"
+      "judge failed: Gemini gemini-3.6-flash output rejected: invalid or truncated JSON"
     ],
-    "attempts": 0,
-    "saved_at": "2026-12-30T22:32:47.070296+00:00"
+    "attempts": 1,
+    "saved_at": "2026-12-30T22:32:47.070296+00:00",
+    "next_retry_at": "2026-12-31T02:39:10.925330+00:00"
   },
   {
     "plan": {
