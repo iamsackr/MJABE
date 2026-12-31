@@ -34,7 +34,7 @@
       "search_description": "Early HyperOS 4 builds suggest the Xiaomi 18 Pro will use Google\u2019s Gemini Nano for AI notification summaries, a first for non-Pixel phones in India.",
       "image_prompt": "A modern Indian electronics showroom with a sleek Xiaomi 18 Pro box on a polished counter. Behind it, a large digital display shows the Google logo and a mockup of an AI\u2011generated notification summary UI, with short bullet points replacing a long chat thread. Soft ambient lighting highlights the phone packaging, while a subtle reflection on the floor adds depth. The scene feels premium and tech\u2011focused, without any readable text on the screen.",
       "image_alt": "Xiaomi 18 Pro with Google AI notification summary UI on screen",
-      "html_body": "<p>Early software builds for the upcoming Xiaomi 18 Pro suggest that the handset could become the first non-Pixel smartphone to feature Google's artificial intelligence notification summaries. <p><strong>Source:</strong> <a href=\"https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
+      "html_body": "<p>Early software builds for the Xiaomi 18 Pro suggest that the handset could become the first non-Pixel smartphone to offer Google's artificial intelligence notification summaries. The tool was\n<p><strong>Source:</strong> <a href=\"https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html\" rel=\"nofollow noopener\" target=\"_blank\">Mint</a></p>",
       "style_problems_left": [],
       "has_source": true,
       "source_url": "https://www.livemint.com/technology/tech-news/xiaomi-18-pro-may-be-the-first-non-pixel-phone-with-google-ai-summaries-11798695018397.html",
@@ -56,9 +56,9 @@
     "reasons": [
       "article too short"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "saved_at": "2026-12-31T06:42:04.958548+00:00",
-    "next_retry_at": "2026-12-31T14:31:29.940450+00:00"
+    "next_retry_at": "2026-12-31T16:32:24.995644+00:00"
   },
   {
     "plan": {
