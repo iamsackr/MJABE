@@ -61,9 +61,9 @@
       "repetition: 3 sentence pairs restate the same fact",
       "repetition: key phrases repeated across sections: anand vihar, daily service, time table, train number"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "saved_at": "2027-01-01T18:37:59.743588+00:00",
-    "next_retry_at": "2027-01-02T00:31:25.719932+00:00"
+    "next_retry_at": "2027-01-02T08:34:33.141905+00:00"
   },
   {
     "plan": {
